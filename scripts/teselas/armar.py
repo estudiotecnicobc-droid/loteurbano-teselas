@@ -117,13 +117,46 @@ def en_alcance(clave, prefijos, todo):
 
 
 # ───────── lectura ─────────
+PREFERIDOS = (".shp", ".gpkg", ".geojson", ".json", ".csv")
+
+
+def desde_zip(archivo, trabajo, nivel=0):
+    """Descomprime un ZIP de BA Data y devuelve la ruta del archivo de datos que tiene adentro.
+
+    Los ZIP no siempre traen los datos en la raíz: pueden venir en una subcarpeta, con varios archivos o con otro ZIP
+    adentro. Se descomprime en <trabajo>/zip/<nombre>/ (con zipfile o, si usa un método que Python no lee, con unzip)
+    y se elige el archivo por extensión, en el orden de PREFERIDOS; si hay varios, el más grande."""
+    import zipfile
+    carpeta = os.path.join(trabajo, "zip", re.sub(r"[^\w.-]+", "_", os.path.basename(archivo)))
+    shutil.rmtree(carpeta, ignore_errors=True)
+    os.makedirs(carpeta, exist_ok=True)
+    try:
+        with zipfile.ZipFile(archivo) as z:
+            z.extractall(carpeta)
+    except (NotImplementedError, zipfile.BadZipFile) as e:
+        if not shutil.which("unzip"):
+            raise SystemExit(f"No se pudo abrir {archivo}: {e}")
+        print(f"  [zip] {e}: se usa unzip", flush=True)
+        subprocess.run(["unzip", "-o", "-q", archivo, "-d", carpeta], check=True)
+    todos = [os.path.join(r, n) for r, _, ns in os.walk(carpeta) for n in ns if not n.startswith(("._", "."))]
+    print(f"  [zip] {os.path.basename(archivo)}: {', '.join(sorted(os.path.relpath(t, carpeta) for t in todos)[:12])}", flush=True)
+    for ext in PREFERIDOS:
+        c = [t for t in todos if t.lower().endswith(ext)]
+        if c:
+            return max(c, key=os.path.getsize)
+    anidados = [t for t in todos if t.lower().endswith(".zip")]
+    if anidados and nivel < 2:
+        return desde_zip(max(anidados, key=os.path.getsize), trabajo, nivel + 1)
+    raise SystemExit(f"{archivo}: no hay un archivo de datos adentro ({len(todos)} archivos)")
+
+
 def a_geojsonl(archivo, destino):
     """Cualquier formato de BA Data (GeoJSON, SHP en ZIP, CSV con WKT) → GeoJSONSeq EPSG:4326."""
     if archivo.endswith((".geojsonl", ".geojsons", ".jsonl")):
         return archivo
     if not shutil.which("ogr2ogr"):
         raise SystemExit("Falta ogr2ogr (GDAL)")
-    origen = f"/vsizip/{archivo}" if archivo.lower().endswith(".zip") else archivo
+    origen = desde_zip(archivo, os.path.dirname(destino)) if archivo.lower().endswith(".zip") else archivo
     cmd = ["ogr2ogr", "-f", "GeoJSONSeq", "-t_srs", "EPSG:4326", "-lco", "RS=NO", "-lco", "COORDINATE_PRECISION=7", destino, origen]
     if archivo.lower().endswith(".csv"):
         cmd[1:1] = ["-oo", "GEOM_POSSIBLE_NAMES=geometry,geom,wkt,the_geom", "-oo", "KEEP_GEOM_COLUMNS=NO", "-s_srs", "EPSG:4326"]
