@@ -16,7 +16,8 @@
     },
     "codigo": {
       "paquete": "codigo-urbanistico",
-      "elegir": { "tiene": ["parcela"], "no_tiene": ["documentacion", "metadata", "pdf"], "formatos": ["geojson", "zip", "shp", "csv"] },
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
+      "_nota_url": "SHP del Código Urbanístico por parcela (texto al 31/12/2024); el SMP viene en el campo smp1. Los demás recursos del conjunto son PDF, CSV, GeoJSON y XLSX.",
       "nivel": "parcela",
       "unir_a": "parcelas",
       "prefijo": "cu_",

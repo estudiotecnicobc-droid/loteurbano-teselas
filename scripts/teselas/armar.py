@@ -64,7 +64,7 @@ def _campo(props, *nombres):
 
 
 def clave_parcela(props):
-    v = _campo(props, "smp", "smp_norm", "nomenclatura")
+    v = _campo(props, "smp", "smp1", "smp_norm", "nomenclatura")
     if v is not None:
         s = normalizar_smp(v)
         if s:
@@ -246,7 +246,7 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
             if k in cu:
                 cu_dup += 1
                 continue
-            cu[k] = elegir_campos(f["properties"], t.get("campos"), t.get("prefijo", "cu_"), excluir=("smp",))
+            cu[k] = elegir_campos(f["properties"], t.get("campos"), t.get("prefijo", "cu_"), excluir=("smp", "smp1"))
         e_cu["en_alcance"] = len(cu)
         e_cu["duplicados"] = cu_dup
         rep["temas"]["codigo"] = {**e_cu, "campos": esquema(rutas["codigo"])}

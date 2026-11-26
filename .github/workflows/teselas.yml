@@ -29,11 +29,13 @@ jobs:
       - name: Semana (clave de la caché de descargas)
         id: semana
         run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
-      - name: Caché de descargas de BA Data
-        uses: actions/cache@v4
+      - name: Caché de descargas de BA Data (lectura)
+        uses: actions/cache/restore@v4
         with:
           path: .cache/teselas
           key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}
+          restore-keys: |
+            teselas-fuentes-${{ steps.semana.outputs.s }}-
       - name: Caché de Tippecanoe
         id: cache-tc
         uses: actions/cache@v4
@@ -62,6 +64,12 @@ jobs:
         run: python3 scripts/teselas/probar.py
       - name: 1. Inventario y descarga de BA Data
         run: python3 scripts/teselas/bajar.py --cache .cache/teselas --salida trabajo/teselas
+      - name: Caché de descargas de BA Data (se guarda aunque falle un paso posterior)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/teselas
+          key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}-${{ github.run_id }}
       - name: 2. Recorte, unión por SMP y PMTiles
         run: python3 scripts/teselas/armar.py --trabajo trabajo/teselas --tippecanoe
       - name: 3. Verificación de los PMTiles
