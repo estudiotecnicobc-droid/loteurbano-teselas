@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Teselas propias, paso 4: dejar los PMTiles donde los lee la vista previa.
+
+Copia <trabajo>/pmtiles/*.pmtiles a la carpeta de salida (por defecto salida/, que el workflow sube como release
+«ultima» del repositorio público loteurbano-teselas) con un manifiesto público (alcance, fuentes, licencias,
+fechas y hashes; sin resultados del motor) y guarda el detalle completo de la corrida en teselas/ultima-corrida.json.
+Si el total pasa el tope (20 MB por defecto) no copia los PMTiles al repositorio: quedan solo como artefacto de la
+corrida y hay que pasar a un almacenamiento externo (ver teselas/README.md).
+
+Uso: python3 scripts/teselas/publicar.py --trabajo trabajo/teselas [--destino salida] [--tope-mb 20]
+"""
+import argparse, json, os, shutil, sys
+from datetime import datetime, timezone
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
+ATRIBUCION = "Datos: GCBA – BA Data, CC BY 2.5 AR"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--trabajo", default="trabajo/teselas")
+    ap.add_argument("--tope-mb", type=float, default=20)
+    ap.add_argument("--destino", default=os.path.join(RAIZ, "salida"))
+    ap.add_argument("--corrida", default=os.environ.get("GITHUB_RUN_ID", "local"))
+    a = ap.parse_args()
+    cargar = lambda n: json.load(open(os.path.join(a.trabajo, n), encoding="utf-8")) if os.path.exists(os.path.join(a.trabajo, n)) else {}  # noqa: E731
+    fuentes, reporte, verif = cargar("fuentes.json"), cargar("reporte.json"), cargar("verificacion.json")
+    alc = json.load(open(os.path.join(RAIZ, "teselas", "alcance.json"), encoding="utf-8"))
+    pm = os.path.join(a.trabajo, "pmtiles")
+    archivos = sorted(n for n in os.listdir(pm) if n.endswith(".pmtiles")) if os.path.isdir(pm) else []
+    total = sum(os.path.getsize(os.path.join(pm, n)) for n in archivos)
+    en_repo = total <= a.tope_mb * 1e6 and not verif.get("fallas")
+    destino = os.path.abspath(a.destino)
+    if en_repo:
+        shutil.rmtree(destino, ignore_errors=True)
+        os.makedirs(destino, exist_ok=True)
+        for n in archivos:
+            shutil.copy2(os.path.join(pm, n), os.path.join(destino, n))
+    temas = fuentes.get("temas", {})
+    manifiesto = {
+        "etapa": alc.get("etapa"), "alcance": alc.get("alcance"), "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "corrida": a.corrida,
+        "atribucion": ATRIBUCION,
+        "archivos": {n[:-8]: {"bytes": os.path.getsize(os.path.join(pm, n)), "zoom": verif.get("temas", {}).get(n[:-8], {}).get("zoom")} for n in archivos},
+        "fuentes": {t: {"conjunto": v.get("titulo"), "catalogo": v.get("catalogo"), "url": (v.get("recurso") or {}).get("url"), "fecha_recurso": (v.get("recurso") or {}).get("modificado"),
+                        "descargado": v.get("descargado"), "licencia": v.get("licencia"), "sha256": v.get("sha256")} for t, v in temas.items()},
+        "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano.",
+    }
+    if en_repo:
+        json.dump(manifiesto, open(os.path.join(destino, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    sin_rutas = {t: {k: v for k, v in e.items() if k != "archivo"} for t, e in temas.items()}
+    json.dump({"manifiesto": manifiesto, "en_repositorio": en_repo, "total_mb": round(total / 1e6, 2), "fuentes": sin_rutas, "reporte": reporte, "verificacion": verif},
+              open(os.path.join(RAIZ, "teselas", "ultima-corrida.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"[publicar] {len(archivos)} archivos, {total / 1e6:.2f} MB → {destino if en_repo else 'solo artefacto (pasa el tope o hubo fallas)'}", flush=True)
+    sys.exit(0)
+
+
+if __name__ == "__main__":
+    main()

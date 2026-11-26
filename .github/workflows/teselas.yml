@@ -1,0 +1,105 @@
+# Teselas abiertas de la Ciudad de Buenos Aires, hechas con datos de BA Data (CC BY 2.5 AR).
+# Baja los conjuntos (un archivo completo por conjunto, con caché semanal), los recorta al alcance de teselas/alcance.json,
+# genera PMTiles con Tippecanoe y los publica como release «ultima» de este repositorio, con un manifiesto de fuentes,
+# fechas, licencias y hashes. Repositorio público: GitHub Actions no consume minutos de la cuenta.
+name: Teselas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - teselas/alcance.json
+      - scripts/teselas/**
+      - .github/workflows/teselas.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teselas
+  cancel-in-progress: false
+
+jobs:
+  teselas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30 # tope por corrida
+    steps:
+      - uses: actions/checkout@v4
+      - name: Semana (clave de la caché de descargas)
+        id: semana
+        run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Caché de descargas de BA Data
+        uses: actions/cache@v4
+        with:
+          path: .cache/teselas
+          key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}
+      - name: Caché de Tippecanoe
+        id: cache-tc
+        uses: actions/cache@v4
+        with:
+          path: ~/tippecanoe-bin
+          key: tippecanoe-2.79.0-ubuntu24
+      - name: Herramientas (GDAL, Python)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gdal-bin libsqlite3-dev zlib1g-dev build-essential
+          pip install --quiet shapely pmtiles mapbox-vector-tile
+          ogr2ogr --version
+      - name: Tippecanoe (felt/tippecanoe 2.79.0, compilado una vez y guardado en caché)
+        if: steps.cache-tc.outputs.cache-hit != 'true'
+        run: |
+          git clone --depth 1 --branch 2.79.0 https://github.com/felt/tippecanoe.git /tmp/tippecanoe \
+            || git clone --depth 1 https://github.com/felt/tippecanoe.git /tmp/tippecanoe
+          make -C /tmp/tippecanoe -j"$(nproc)"
+          mkdir -p ~/tippecanoe-bin
+          cp /tmp/tippecanoe/tippecanoe /tmp/tippecanoe/tile-join /tmp/tippecanoe/tippecanoe-decode ~/tippecanoe-bin/
+      - name: Tippecanoe en el PATH
+        run: |
+          echo "$HOME/tippecanoe-bin" >> "$GITHUB_PATH"
+          "$HOME/tippecanoe-bin/tippecanoe" --version
+      - name: 0. Prueba de la tubería con datos sintéticos
+        run: python3 scripts/teselas/probar.py
+      - name: 1. Inventario y descarga de BA Data
+        run: python3 scripts/teselas/bajar.py --cache .cache/teselas --salida trabajo/teselas
+      - name: 2. Recorte, unión por SMP y PMTiles
+        run: python3 scripts/teselas/armar.py --trabajo trabajo/teselas --tippecanoe
+      - name: 3. Verificación de los PMTiles
+        run: python3 scripts/teselas/verificar.py --trabajo trabajo/teselas
+      - name: 4. Preparar la salida (PMTiles y manifiesto)
+        if: always()
+        run: python3 scripts/teselas/publicar.py --trabajo trabajo/teselas --destino salida
+      - name: 5. Publicar la release «ultima»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f salida/manifiesto.json ]; then echo "Sin manifiesto (fallas o pasa el tope): no se publica."; exit 0; fi
+          if ! gh release view ultima >/dev/null 2>&1; then
+            gh release create ultima --title "Teselas — última corrida" --notes "PMTiles generados con datos de BA Data (CC BY 2.5 AR). Ver manifiesto.json."
+          fi
+          # Saca los archivos que ya no están en la salida y sube los nuevos (reemplaza los que tienen el mismo nombre).
+          for viejo in $(gh release view ultima --json assets -q '.assets[].name'); do
+            [ -f "salida/$viejo" ] || gh release delete-asset ultima "$viejo" --yes
+          done
+          gh release upload ultima salida/* --clobber
+          etapa=$(python3 -c "import json;print(json.load(open('teselas/alcance.json'))['etapa'])")
+          gh release edit ultima --notes "Etapa ${etapa} · corrida ${{ github.run_id }} · $(date -u +%Y-%m-%d). Datos: GCBA – BA Data, CC BY 2.5 AR. Ver manifiesto.json."
+      - name: Reporte de la corrida (artefacto)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: teselas-${{ github.run_id }}
+          path: |
+            trabajo/teselas/*.json
+            trabajo/teselas/pmtiles/*.pmtiles
+          retention-days: 30
+      - name: Guardar el avance en el repositorio
+        if: always()
+        run: |
+          git config user.name "loteurbano-teselas"
+          git config user.email "teselas@loteurbano.com.ar"
+          git add teselas/avance.json teselas/AVANCE.md teselas/ultima-corrida.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Corrida ${{ github.run_id }} ($(python3 -c "import json;print(json.load(open('teselas/alcance.json'))['etapa'])"))"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,33 @@
+{
+  "_nota": "Conjuntos de BA Data (licencia CC-BY-2.5-AR) para las teselas propias. «paquete» es el id del conjunto en data.buenosaires.gob.ar; «elegir» ordena qué recurso se baja (palabras que debe tener la URL o el nombre, y formatos en orden de preferencia). «url» fija un recurso conocido y salta la búsqueda. «campos»: null = se pasan todos los campos cortos (solo para la etapa de prueba; antes de la ciudad completa se fija la lista con el esquema del reporte).",
+  "catalogo": "https://data.buenosaires.gob.ar",
+  "temas": {
+    "parcelas": {
+      "paquete": "parcelas",
+      "elegir": { "tiene": ["parcela"], "no_tiene": ["frente", "documentacion", "metadata"], "formatos": ["geojson", "zip", "shp", "csv"] },
+      "nivel": "parcela",
+      "campos": null
+    },
+    "manzanas": {
+      "paquete": "manzanas",
+      "elegir": { "tiene": ["manzana"], "no_tiene": ["documentacion", "metadata"], "formatos": ["geojson", "zip", "shp", "csv"] },
+      "nivel": "manzana",
+      "campos": null
+    },
+    "codigo": {
+      "paquete": "codigo-urbanistico",
+      "elegir": { "tiene": ["parcela"], "no_tiene": ["documentacion", "metadata", "pdf"], "formatos": ["geojson", "zip", "shp", "csv"] },
+      "nivel": "parcela",
+      "unir_a": "parcelas",
+      "prefijo": "cu_",
+      "campos": null
+    },
+    "tejido": {
+      "paquete": "tejido-urbano",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
+      "nivel": "parcela",
+      "campos": ["smp", "altura", "consolidad"]
+    }
+  },
+  "opcionales_no_se_bajan_todavia": ["superficie edificable en planta (4/11/2024)", "línea de frente interno", "frentes de parcelas"]
+}

@@ -1,0 +1,427 @@
+#!/usr/bin/env python3
+"""Teselas propias, paso 2: recortar al alcance, unir por SMP, validar y generar los PMTiles.
+
+Lee <trabajo>/fuentes.json (lo deja bajar.py), pasa cada archivo a GeoJSONSeq en EPSG:4326 con ogr2ogr, recorta al
+alcance de teselas/alcance.json, une el Código Urbanístico a las parcelas por SMP, corrige o descarta geometrías
+inválidas y deja:
+  <trabajo>/geo/<tema>.geojsonl        lo que entra en las teselas
+  <trabajo>/reporte.json               conteos, parcelas sin datos y esquema de cada conjunto
+  <trabajo>/pmtiles/<tema>.pmtiles     con --tippecanoe (una capa «default» por tema, zoom 13 a 17)
+  teselas/avance.json y AVANCE.md      el avance por sección (se guarda en la rama)
+
+En las teselas solo van datos públicos de BA Data: nunca resultados del motor de LoteUrbano.
+
+Uso: python3 scripts/teselas/armar.py --trabajo trabajo/teselas [--tippecanoe] [--entrada-geojsonl DIR]
+"""
+import argparse, json, os, re, shutil, subprocess, sys
+from collections import Counter, defaultdict
+from datetime import datetime, timezone
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
+CABA = (-58.56, -34.72, -58.32, -34.52)  # caja de control de coordenadas (lon/lat)
+ATRIBUCION = "Datos: GCBA – BA Data, CC BY 2.5 AR"
+
+try:
+    from shapely.geometry import shape, mapping
+    from shapely.validation import make_valid
+    from shapely import set_precision
+except Exception:  # noqa: BLE001
+    shape = None
+
+# ───────── nomenclatura ─────────
+_PARTE = re.compile(r"^0*(\d+)([A-Z]?)$")
+
+
+def _pad(x):
+    m = _PARTE.match(str(x).strip().upper())
+    return (m.group(1).zfill(3) + m.group(2)) if m else None
+
+
+def normalizar_smp(v):
+    """«13-17-21», «013-017-021», «013-017-021a» → «013-017-021»/«013-017-021A»; otra cosa → None."""
+    partes = re.split(r"[-/ ]+", str(v or "").strip().upper())
+    if len(partes) != 3:
+        return None
+    p = [_pad(x) for x in partes]
+    return "-".join(p) if all(p) else None
+
+
+def normalizar_sm(v):
+    partes = re.split(r"[-/ ]+", str(v or "").strip().upper())
+    if len(partes) < 2:
+        return None
+    p = [_pad(x) for x in partes[:2]]
+    return "-".join(p) if all(p) else None
+
+
+def _campo(props, *nombres):
+    low = {k.lower(): k for k in props}
+    for n in nombres:
+        if n in low and props[low[n]] not in (None, ""):
+            return props[low[n]]
+    return None
+
+
+def clave_parcela(props):
+    v = _campo(props, "smp", "smp_norm", "nomenclatura")
+    if v is not None:
+        s = normalizar_smp(v)
+        if s:
+            return s
+    s, m, p = _campo(props, "seccion", "secc", "sec"), _campo(props, "manzana", "manz", "mza"), _campo(props, "parcela", "parc")
+    if s is not None and m is not None and p is not None:
+        return normalizar_smp(f"{s}-{m}-{p}")
+    return None
+
+
+def clave_manzana(props):
+    v = _campo(props, "sm", "smp", "seccion_manzana", "nomenclatura")
+    if v is not None:
+        s = normalizar_sm(v)
+        if s:
+            return s
+    s, m = _campo(props, "seccion", "secc", "sec"), _campo(props, "manzana", "manz", "mza")
+    if s is not None and m is not None:
+        return normalizar_sm(f"{s}-{m}")
+    return None
+
+
+# ───────── alcance ─────────
+def leer_alcance(lista):
+    """Devuelve (prefijos de manzana o sección, lotes foco, ciudad completa)."""
+    prefijos, focos, todo = set(), set(), False
+    for e in lista:
+        e = str(e).strip().upper()
+        if e == "*":
+            todo = True
+        elif e.startswith("("):
+            continue  # nota, no es un alcance
+        elif normalizar_smp(e):
+            s = normalizar_smp(e)
+            focos.add(s)
+            prefijos.add(s[:7])  # la manzana entera del lote
+        elif normalizar_sm(e) and e.count("-") == 1:
+            prefijos.add(normalizar_sm(e))
+        elif _pad(e):
+            prefijos.add(_pad(e))
+        else:
+            raise SystemExit(f"Alcance no reconocido: «{e}»")
+    return prefijos, focos, todo
+
+
+def en_alcance(clave, prefijos, todo):
+    if not clave:
+        return False
+    return todo or any(clave == p or clave.startswith(p + "-") for p in prefijos)
+
+
+# ───────── lectura ─────────
+def a_geojsonl(archivo, destino):
+    """Cualquier formato de BA Data (GeoJSON, SHP en ZIP, CSV con WKT) → GeoJSONSeq EPSG:4326."""
+    if archivo.endswith((".geojsonl", ".geojsons", ".jsonl")):
+        return archivo
+    if not shutil.which("ogr2ogr"):
+        raise SystemExit("Falta ogr2ogr (GDAL)")
+    origen = f"/vsizip/{archivo}" if archivo.lower().endswith(".zip") else archivo
+    cmd = ["ogr2ogr", "-f", "GeoJSONSeq", "-t_srs", "EPSG:4326", "-lco", "RS=NO", "-lco", "COORDINATE_PRECISION=7", destino, origen]
+    if archivo.lower().endswith(".csv"):
+        cmd[1:1] = ["-oo", "GEOM_POSSIBLE_NAMES=geometry,geom,wkt,the_geom", "-oo", "KEEP_GEOM_COLUMNS=NO", "-s_srs", "EPSG:4326"]
+    print("  " + " ".join(cmd), flush=True)
+    subprocess.run(cmd, check=True)
+    return destino
+
+
+def recorrer(ruta):
+    with open(ruta, encoding="utf-8", errors="replace") as f:
+        for linea in f:
+            linea = linea.strip().lstrip("\x1e")
+            if linea:
+                yield json.loads(linea)
+
+
+def corto(v):
+    return isinstance(v, (int, float, bool)) or (isinstance(v, str) and len(v) <= 80)
+
+
+def elegir_campos(props, campos, prefijo="", excluir=()):
+    out = {}
+    low = {k.lower(): k for k in props}
+    claves = [low[c.lower()] for c in campos if c.lower() in low] if campos is not None else list(props)
+    for k in claves:
+        v = props[k]
+        if v is None or v == "" or not corto(v) or k.lower() in excluir:
+            continue
+        out[prefijo + k.lower()] = v
+    return out
+
+
+def geometria(g, est):
+    """Valida y corrige la geometría; None si queda vacía o no es un polígono."""
+    if not g or g.get("type") not in ("Polygon", "MultiPolygon"):
+        est["no_poligono"] += 1
+        return None
+    if shape is None:
+        return g
+    try:
+        s = shape(g)
+        if s.is_empty:
+            est["vacias"] += 1
+            return None
+        if not s.is_valid:
+            s = make_valid(s)
+            if s.geom_type == "GeometryCollection":
+                from shapely.geometry import MultiPolygon
+                polis = [x for x in s.geoms if x.geom_type in ("Polygon", "MultiPolygon")]
+                s = MultiPolygon([p for x in polis for p in (x.geoms if x.geom_type == "MultiPolygon" else [x])]) if polis else None
+            if s is None or s.is_empty or s.geom_type not in ("Polygon", "MultiPolygon"):
+                est["invalidas_descartadas"] += 1
+                return None
+            est["invalidas_corregidas"] += 1
+        return mapping(set_precision(s, 1e-7))
+    except Exception:  # noqa: BLE001
+        est["invalidas_descartadas"] += 1
+        return None
+
+
+def caja_ok(g):
+    def puntos(c):
+        if isinstance(c[0], (int, float)):
+            yield c
+        else:
+            for x in c:
+                yield from puntos(x)
+    for x, y in puntos(g["coordinates"]):
+        return CABA[0] <= x <= CABA[2] and CABA[1] <= y <= CABA[3]
+    return False
+
+
+def esquema(ruta, n=3000):
+    """Campos del conjunto con hasta tres valores de muestra (para fijar la lista de campos antes de la ciudad completa)."""
+    vistos = defaultdict(list)
+    for i, f in enumerate(recorrer(ruta)):
+        if i >= n:
+            break
+        for k, v in (f.get("properties") or {}).items():
+            if v not in (None, "") and len(vistos[k]) < 3 and v not in vistos[k]:
+                vistos[k].append(v if corto(v) else str(v)[:80] + "…")
+            vistos.setdefault(k, [])
+    return dict(vistos)
+
+
+# ───────── armado ─────────
+def armar(trabajo, alcance_json, entradas, tippecanoe):
+    cfg = json.load(open(os.path.join(AQUI, "fuentes.json"), encoding="utf-8"))
+    alc = json.load(open(alcance_json, encoding="utf-8"))
+    prefijos, focos, todo = leer_alcance(alc["alcance"])
+    geo = os.path.join(trabajo, "geo")
+    os.makedirs(geo, exist_ok=True)
+    rutas = {}
+    for tema in cfg["temas"]:
+        if entradas and os.path.exists(os.path.join(entradas, f"{tema}.geojsonl")):
+            rutas[tema] = os.path.join(entradas, f"{tema}.geojsonl")
+            continue
+        info = json.load(open(os.path.join(trabajo, "fuentes.json"), encoding="utf-8"))["temas"].get(tema, {})
+        if not info.get("archivo"):
+            print(f"[{tema}] sin archivo: se omite", flush=True)
+            continue
+        print(f"[{tema}] convirtiendo", flush=True)
+        rutas[tema] = a_geojsonl(info["archivo"], os.path.join(trabajo, f"{tema}.origen.geojsonl"))
+
+    rep = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "etapa": alc.get("etapa"), "alcance": alc["alcance"], "temas": {}, "avisos": []}
+    est = lambda: Counter()  # noqa: E731
+
+    # Código Urbanístico por parcela (solo atributos; se une a las parcelas)
+    cu, cu_dup, e_cu = {}, 0, est()
+    if "codigo" in rutas:
+        t = cfg["temas"]["codigo"]
+        for f in recorrer(rutas["codigo"]):
+            e_cu["leidos"] += 1
+            k = clave_parcela(f.get("properties") or {})
+            if not k:
+                e_cu["sin_smp"] += 1
+                continue
+            if not en_alcance(k, prefijos, todo):
+                continue
+            if k in cu:
+                cu_dup += 1
+                continue
+            cu[k] = elegir_campos(f["properties"], t.get("campos"), t.get("prefijo", "cu_"), excluir=("smp",))
+        e_cu["en_alcance"] = len(cu)
+        e_cu["duplicados"] = cu_dup
+        rep["temas"]["codigo"] = {**e_cu, "campos": esquema(rutas["codigo"])}
+
+    # Tejido: edificios existentes (uno o varios volúmenes por parcela)
+    con_tejido, e_te = Counter(), est()
+    if "tejido" in rutas:
+        t = cfg["temas"]["tejido"]
+        with open(os.path.join(geo, "tejido.geojsonl"), "w", encoding="utf-8") as sal:
+            for f in recorrer(rutas["tejido"]):
+                e_te["leidos"] += 1
+                p = f.get("properties") or {}
+                k = clave_parcela(p)
+                if not k:
+                    e_te["sin_smp"] += 1
+                    continue
+                if not en_alcance(k, prefijos, todo):
+                    continue
+                try:
+                    h = float(str(_campo(p, "altura") or "").replace(",", "."))
+                except ValueError:
+                    h = float("nan")
+                if not (0 < h <= 400):
+                    e_te["sin_altura"] += 1
+                    continue
+                g = geometria(f.get("geometry"), e_te)
+                if g is None:
+                    continue
+                if not caja_ok(g):
+                    e_te["fuera_de_caba"] += 1
+                    continue
+                cons = 1 if str(_campo(p, "consolidad", "consolidado") or "") in ("1", "1.0", "True", "true", "S", "SI") else 0
+                sal.write(json.dumps({"type": "Feature", "properties": {"smp": k, "altura": round(h, 2), "consolidado": cons, **({"foco": 1} if k in focos else {})}, "geometry": g}, ensure_ascii=False) + "\n")
+                e_te["en_alcance"] += 1
+                con_tejido[k] += 1
+        rep["temas"]["tejido"] = {**e_te, "parcelas_con_edificio": len(con_tejido), "campos": esquema(rutas["tejido"])}
+
+    # Parcelas, con el Código Urbanístico unido
+    vistas, e_pa, por_sec = set(), est(), defaultdict(Counter)
+    if "parcelas" in rutas:
+        t = cfg["temas"]["parcelas"]
+        with open(os.path.join(geo, "parcelas.geojsonl"), "w", encoding="utf-8") as sal:
+            for f in recorrer(rutas["parcelas"]):
+                e_pa["leidos"] += 1
+                p = f.get("properties") or {}
+                k = clave_parcela(p)
+                if not k:
+                    e_pa["sin_smp"] += 1
+                    continue
+                if not en_alcance(k, prefijos, todo):
+                    continue
+                g = geometria(f.get("geometry"), e_pa)
+                if g is None:
+                    continue
+                if not caja_ok(g):
+                    e_pa["fuera_de_caba"] += 1
+                    continue
+                if k in vistas:
+                    e_pa["smp_repetido"] += 1
+                props = {"smp": k, "s": k[:3], "sm": k[:7], **elegir_campos(p, t.get("campos"), "p_", excluir=("smp",)), **cu.get(k, {}),
+                         "con_cu": 1 if k in cu else 0, "con_tejido": 1 if k in con_tejido else 0}
+                if k in focos:
+                    props["foco"] = 1
+                sal.write(json.dumps({"type": "Feature", "properties": props, "geometry": g}, ensure_ascii=False) + "\n")
+                vistas.add(k)
+                e_pa["en_alcance"] += 1
+                s = por_sec[k[:3]]
+                s["parcelas"] += 1
+                s["con_cu"] += k in cu
+                s["con_tejido"] += k in con_tejido
+        sin_cu = sorted(vistas - set(cu))
+        sin_te = sorted(vistas - set(con_tejido))
+        rep["temas"]["parcelas"] = {**e_pa, "sin_codigo": len(sin_cu), "sin_codigo_lista": sin_cu[:200], "sin_tejido": len(sin_te), "sin_tejido_lista": sin_te[:200],
+                                    "codigo_sin_parcela": sorted(set(cu) - vistas)[:200], "tejido_sin_parcela": sorted(set(con_tejido) - vistas)[:200],
+                                    "campos": esquema(rutas["parcelas"])}
+        for fo in focos:
+            if fo not in vistas:
+                rep["avisos"].append(f"El lote {fo} no está en el conjunto de parcelas.")
+
+    # Manzanas
+    e_mz = est()
+    if "manzanas" in rutas:
+        t = cfg["temas"]["manzanas"]
+        with open(os.path.join(geo, "manzanas.geojsonl"), "w", encoding="utf-8") as sal:
+            for f in recorrer(rutas["manzanas"]):
+                e_mz["leidos"] += 1
+                p = f.get("properties") or {}
+                k = clave_manzana(p)
+                if not k:
+                    e_mz["sin_sm"] += 1
+                    continue
+                if not en_alcance(k, prefijos, todo):
+                    continue
+                g = geometria(f.get("geometry"), e_mz)
+                if g is None:
+                    continue
+                if not caja_ok(g):
+                    e_mz["fuera_de_caba"] += 1
+                    continue
+                sal.write(json.dumps({"type": "Feature", "properties": {"sm": k, "s": k[:3], **elegir_campos(p, t.get("campos"), "m_", excluir=("sm",))}, "geometry": g}, ensure_ascii=False) + "\n")
+                e_mz["en_alcance"] += 1
+                por_sec[k[:3]]["manzanas"] += 1
+        rep["temas"]["manzanas"] = {**e_mz, "campos": esquema(rutas["manzanas"])}
+
+    for tema, r in rep["temas"].items():
+        if tema != "codigo" and r.get("leidos") and not r.get("en_alcance"):
+            rep["avisos"].append(f"{tema}: no quedó nada dentro del alcance (revisar el campo SMP en el esquema).")
+        if r.get("fuera_de_caba"):
+            rep["avisos"].append(f"{tema}: {r['fuera_de_caba']} geometrías fuera de la Ciudad (¿sistema de coordenadas?).")
+    if shape is None:
+        rep["avisos"].append("Sin shapely: no se validaron las geometrías.")
+
+    # PMTiles
+    if tippecanoe:
+        rep["pmtiles"] = generar_pmtiles(trabajo, alc)
+    json.dump(rep, open(os.path.join(trabajo, "reporte.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    escribir_avance(alc, por_sec, rep)
+    for a in rep["avisos"]:
+        print(f"AVISO {a}", flush=True)
+    return rep
+
+
+def generar_pmtiles(trabajo, alc):
+    sal = os.path.join(trabajo, "pmtiles")
+    os.makedirs(sal, exist_ok=True)
+    version = subprocess.run(["tippecanoe", "--version"], capture_output=True, text=True)
+    out = {"tippecanoe": (version.stdout + version.stderr).strip()}
+    for tema in ("parcelas", "manzanas", "tejido"):
+        entrada = os.path.join(trabajo, "geo", f"{tema}.geojsonl")
+        if not os.path.exists(entrada) or os.path.getsize(entrada) == 0:
+            continue
+        destino = os.path.join(sal, f"{tema}.pmtiles")
+        cmd = ["tippecanoe", "-o", destino, "--force", "-l", "default", "-P", "-Z13", "-z17",
+               "--drop-densest-as-needed", "--extend-zooms-if-still-dropping", "--simplify-only-low-zooms",
+               "--name", f"LoteUrbano – {tema}", "--description", f"Teselas propias, etapa {alc.get('etapa')}",
+               "--attribution", ATRIBUCION, entrada]
+        if tema != "tejido":
+            cmd.insert(-1, "--detect-shared-borders")
+        print("  " + " ".join(cmd), flush=True)
+        subprocess.run(cmd, check=True)
+        out[tema] = {"bytes": os.path.getsize(destino)}
+    return out
+
+
+def escribir_avance(alc, por_sec, rep):
+    ruta = os.path.join(RAIZ, "teselas", "avance.json")
+    previo = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {"secciones": {}}
+    secs = previo.get("secciones", {})
+    for s, c in por_sec.items():
+        secs[s] = {**dict(c), "actualizado": rep["generado"][:10], "etapa": alc.get("etapa")}
+    av = {"etapa": alc.get("etapa"), "alcance": alc["alcance"], "generado": rep["generado"], "secciones": dict(sorted(secs.items())),
+          "total": {k: sum(v.get(k, 0) for v in secs.values()) for k in ("parcelas", "con_cu", "con_tejido", "manzanas")}}
+    json.dump(av, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    filas = ["# Avance de las teselas propias", "", f"Etapa: **{av['etapa']}** · alcance: {', '.join(av['alcance'])} · generado {av['generado']}", "",
+             "| Sección | Parcelas | Con Código Urbanístico | Con edificio (Tejido) | Manzanas | Etapa | Fecha |", "|---|---:|---:|---:|---:|---|---|"]
+    for s, v in av["secciones"].items():
+        filas.append(f"| {s} | {v.get('parcelas', 0)} | {v.get('con_cu', 0)} | {v.get('con_tejido', 0)} | {v.get('manzanas', 0)} | {v.get('etapa', '')} | {v.get('actualizado', '')} |")
+    t = av["total"]
+    filas += [f"| **Total** | {t['parcelas']} | {t['con_cu']} | {t['con_tejido']} | {t['manzanas']} | | |", "",
+              "La Ciudad tiene 99 secciones. Una sección pasa a «verificada» cuando se compara en la vista previa con el mapa de USIG (ver teselas/README.md).", ""]
+    open(os.path.join(RAIZ, "teselas", "AVANCE.md"), "w", encoding="utf-8").write("\n".join(filas))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--trabajo", default="trabajo/teselas")
+    ap.add_argument("--alcance", default=os.path.join(RAIZ, "teselas", "alcance.json"))
+    ap.add_argument("--entrada-geojsonl", default=None, help="carpeta con <tema>.geojsonl ya convertidos (pruebas)")
+    ap.add_argument("--tippecanoe", action="store_true")
+    a = ap.parse_args()
+    rep = armar(a.trabajo, a.alcance, a.entrada_geojsonl, a.tippecanoe)
+    pa = rep["temas"].get("parcelas", {})
+    print(f"[listo] parcelas {pa.get('en_alcance', 0)} · sin Código {pa.get('sin_codigo', '-')} · sin edificio {pa.get('sin_tejido', '-')} · avisos {len(rep['avisos'])}", flush=True)
+    sys.exit(1 if not pa.get("en_alcance") else 0)
+
+
+if __name__ == "__main__":
+    main()
