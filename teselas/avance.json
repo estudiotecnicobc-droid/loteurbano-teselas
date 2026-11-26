@@ -1,0 +1,23 @@
+{
+ "etapa": "1-lote",
+ "alcance": [
+  "013-017-021"
+ ],
+ "generado": "2026-11-26T22:36:38+00:00",
+ "secciones": {
+  "013": {
+   "parcelas": 21,
+   "con_cu": 21,
+   "con_tejido": 20,
+   "manzanas": 1,
+   "actualizado": "2026-11-26",
+   "etapa": "1-lote"
+  }
+ },
+ "total": {
+  "parcelas": 21,
+  "con_cu": 21,
+  "con_tejido": 20,
+  "manzanas": 1
+ }
+}

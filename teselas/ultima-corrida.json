@@ -1,0 +1,779 @@
+{
+ "manifiesto": {
+  "etapa": "1-lote",
+  "alcance": [
+   "013-017-021"
+  ],
+  "generado": "2026-11-26T22:36:59+00:00",
+  "corrida": "45905585133",
+  "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
+  "archivos": {
+   "manzanas": {
+    "bytes": 1481,
+    "zoom": [
+     13,
+     17
+    ]
+   },
+   "parcelas": {
+    "bytes": 12880,
+    "zoom": [
+     13,
+     17
+    ]
+   },
+   "tejido": {
+    "bytes": 16780,
+    "zoom": [
+     13,
+     17
+    ]
+   }
+  },
+  "fuentes": {
+   "parcelas": {
+    "conjunto": "Parcelas",
+    "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
+    "fecha_recurso": "2019-04-23T16:54:33.315968",
+    "descargado": "2026-11-26T22:35:32+00:00",
+    "licencia": "CC-BY-2.5-AR",
+    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
+   },
+   "manzanas": {
+    "conjunto": "Manzanas",
+    "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
+    "fecha_recurso": "2026-11-04T18:13:14.109799",
+    "descargado": "2026-11-26T22:35:36+00:00",
+    "licencia": "CC-BY-2.5-AR",
+    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
+   },
+   "codigo": {
+    "conjunto": "Código Urbanístico",
+    "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
+    "fecha_recurso": "2025-05-14T00:00:00",
+    "descargado": "2026-11-26T22:35:40+00:00",
+    "licencia": "CC-BY-2.5-AR",
+    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
+   },
+   "tejido": {
+    "conjunto": "Tejido Urbano",
+    "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
+    "fecha_recurso": "2020-12-22T00:00:00",
+    "descargado": "2026-11-26T22:35:44+00:00",
+    "licencia": "CC-BY-2.5-AR",
+    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
+   }
+  },
+  "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano."
+ },
+ "en_repositorio": true,
+ "total_mb": 0.03,
+ "fuentes": {
+  "parcelas": {
+   "paquete": "parcelas",
+   "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
+   "via": "ckan",
+   "titulo": "Parcelas",
+   "licencia": "CC-BY-2.5-AR",
+   "licencia_id": "CC-BY-2.5-AR",
+   "organizacion": "Subsecretaría de Planeamiento",
+   "recurso": {
+    "nombre": "Parcelas (SHP)",
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
+    "formato": "zip",
+    "modificado": "2019-04-23T16:54:33.315968",
+    "descripcion": "Archivo shapefile con los polígonos de las parcelas de la Ciudad."
+   },
+   "inventario": [
+    {
+     "nombre": "Parcelas",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.csv",
+     "formato": "csv",
+     "modificado": "2019-05-22T15:47:22.338460",
+     "descripcion": "Polígonos de las parcelas de la Ciudad Autónoma de Buenos Aires."
+    },
+    {
+     "nombre": "Parcelas (XLSX)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.xlsx",
+     "formato": "xlsx",
+     "modificado": "2019-05-22T15:47:22.338460",
+     "descripcion": "Polígonos de las parcelas de la Ciudad Autónoma de Buenos Aires."
+    },
+    {
+     "nombre": "Parcelas (SHP)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
+     "formato": "zip",
+     "modificado": "2019-04-23T16:54:33.315968",
+     "descripcion": "Archivo shapefile con los polígonos de las parcelas de la Ciudad."
+    },
+    {
+     "nombre": "Parcelas (GeoJSON)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.geojson",
+     "formato": "json",
+     "modificado": "2019-10-07T16:10:08.757814",
+     "descripcion": "Archivo GeoJSON de las Parcelas de la Ciudad"
+    },
+    {
+     "nombre": "Frentes parcelas",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/frentes-parcelas.csv",
+     "formato": "csv",
+     "modificado": "2019-10-07T16:04:08.749611",
+     "descripcion": "Frente de las parcelas de la Ciudad Autónoma de Buenos Aires, se encuentran los nombres de las calles, los números de puerta correspondientes a cada parcela, la manzana y la sección, entre otros."
+    },
+    {
+     "nombre": "Frentes parcelas (XLSX)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/frentes-parcelas.xlsx",
+     "formato": "xlsx",
+     "modificado": "2019-10-07T16:04:08.749611",
+     "descripcion": "Frente de las parcelas de la Ciudad Autónoma de Buenos Aires, se encuentran los nombres de las calles, los números de puerta correspondientes a cada parcela, la manzana y la sección, entre otros."
+    },
+    {
+     "nombre": "Frentes de parcelas (SHP)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/frentes-parcelas.zip",
+     "formato": "zip",
+     "modificado": "2019-04-23T16:54:48.704175",
+     "descripcion": "Archivo shapefile con las líneas de los frentes de las parcelas de la Ciudad."
+    },
+    {
+     "nombre": "Frentes parcelas (GeoJSON)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/frentes-parcelas.geojson",
+     "formato": "json",
+     "modificado": "2019-10-07T16:11:14.278988",
+     "descripcion": "Archivo GeoJSON de los frentes de parcelas de la Ciudad."
+    }
+   ],
+   "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
+   "bytes": 76993410,
+   "descargado": "2026-11-26T22:35:32+00:00",
+   "licencia_ok": true
+  },
+  "manzanas": {
+   "paquete": "manzanas",
+   "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
+   "via": "ckan",
+   "titulo": "Manzanas",
+   "licencia": "CC-BY-2.5-AR",
+   "licencia_id": "CC-BY-2.5-AR",
+   "organizacion": "Subsecretaría de Planeamiento",
+   "recurso": {
+    "nombre": "Manzanas Catastrales (SHP)",
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
+    "formato": "zip",
+    "modificado": "2026-11-04T18:13:14.109799",
+    "descripcion": "Archivo shapefile con los límites y ubicación geográfica de las manzanas de la ciudad. "
+   },
+   "inventario": [
+    {
+     "nombre": "Manzanas Catastrales (CSV)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.csv",
+     "formato": "csv",
+     "modificado": "2019-05-22T15:47:07.310762",
+     "descripcion": "Límites y ubicación geográfica de las manzanas de la Ciudad. "
+    },
+    {
+     "nombre": "Manzanas Catastrales (SHP)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
+     "formato": "zip",
+     "modificado": "2026-11-04T18:13:14.109799",
+     "descripcion": "Archivo shapefile con los límites y ubicación geográfica de las manzanas de la ciudad. "
+    },
+    {
+     "nombre": "Manzanas Catastrales (GEOJSON)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.geojson",
+     "formato": "json",
+     "modificado": "2019-05-03T10:33:20.817716",
+     "descripcion": "Archivo GeoJSON los límites y ubicación geográficas de las manzanas de la ciudad.   "
+    },
+    {
+     "nombre": "Manzanas Catastrales (XLSX)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.xlsx",
+     "formato": "xlsx",
+     "modificado": "2019-05-22T15:47:07.310762",
+     "descripcion": "Límites y ubicación geográfica de las manzanas de la Ciudad. "
+    }
+   ],
+   "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
+   "bytes": 1674988,
+   "descargado": "2026-11-26T22:35:36+00:00",
+   "licencia_ok": true
+  },
+  "codigo": {
+   "paquete": "codigo-urbanistico",
+   "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
+   "via": "ckan",
+   "titulo": "Código Urbanístico",
+   "licencia": "CC-BY-2.5-AR",
+   "licencia_id": "CC-BY-2.5-AR",
+   "organizacion": "Subsecretaría de Planeamiento",
+   "recurso": {
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
+    "nombre": "codigo-urbanistico.zip",
+    "formato": "zip",
+    "modificado": "2025-05-14T00:00:00"
+   },
+   "inventario": [
+    {
+     "nombre": "Anexo I – Inmuebles Catalogados (PDF)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico-anexo-I.pdf",
+     "formato": "pdf",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Listado completo de inmuebles con protección patrimonial según el Código Urbanístico. Contiene clasificaciones y niveles de protección asignados."
+    },
+    {
+     "nombre": "Anexo II – Áreas Especiales Individualizadas (PDF)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico-anexo-II.pdf",
+     "formato": "pdf",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Detalle normativo de áreas con condiciones urbanísticas particulares, incluyendo equipamientos especiales, urbanizaciones y áreas históricas."
+    },
+    {
+     "nombre": "Codigo Urbanistico - Anexo III (PDF)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico-anexo-III.pdf",
+     "formato": "pdf",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Conjunto de planos y mapas del Código Urbanístico que delimitan áreas, usos del suelo, protecciones y riesgos específicos. "
+    },
+    {
+     "nombre": "Anexo IV – Planchetas de Edificabilidad y Usos (PDF)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico-anexo-IV-planchetas.pdf",
+     "formato": "pdf",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Mapas técnicos que indican los niveles de edificabilidad y los usos permitidos para cada zona según el Código Urbanístico."
+    },
+    {
+     "nombre": "Cuerpo Principal del Código Urbanístico (PDF)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico-cuerpo-principal.pdf",
+     "formato": "pdf",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Texto consolidado del Código Urbanístico, incluyendo definiciones, normas generales, usos del suelo y procedimientos aplicables. Versión actualizada al 31 de diciembre de 2024."
+    },
+    {
+     "nombre": "Código Urbanístico actualizado al 31 de diciembre de 2024 (CSV)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.csv",
+     "formato": "csv",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Código urbanístico de la Ciudad de Buenos Aires clasificada por distrito de zonificación actualizados a la fecha 31 de diciembre de 2024"
+    },
+    {
+     "nombre": "Código Urbanístico actualizado al 31 de diciembre de 2024 (GEOJSON)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.geojson",
+     "formato": "geojson",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Código urbanístico de la Ciudad de Buenos Aires clasificada por distrito de zonificación actualizados a la fecha 31 de diciembre de 2024"
+    },
+    {
+     "nombre": "Código Urbanístico actualizado al 31 de diciembre de 2024 (XLSX)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.xlsx",
+     "formato": "xlsx",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "ódigo urbanístico de la Ciudad de Buenos Aires clasificada por distrito de zonificación actualizados a la fecha 31 de diciembre de 2024"
+    },
+    {
+     "nombre": "Código Urbanístico actualizado al 31 de diciembre de 2024 (SHP)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
+     "formato": "zip",
+     "modificado": "2025-05-14T00:00:00",
+     "descripcion": "Código urbanístico de la Ciudad de Buenos Aires clasificada por distrito de zonificación actualizados a la fecha 31 de diciembre de 2024"
+    }
+   ],
+   "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
+   "bytes": 78949924,
+   "descargado": "2026-11-26T22:35:40+00:00",
+   "licencia_ok": true
+  },
+  "tejido": {
+   "paquete": "tejido-urbano",
+   "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
+   "via": "ckan",
+   "titulo": "Tejido Urbano",
+   "licencia": "CC-BY-2.5-AR",
+   "licencia_id": "CC-BY-2.5-AR",
+   "organizacion": "Subsecretaría de Planeamiento",
+   "recurso": {
+    "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
+    "nombre": "tejido.zip",
+    "formato": "zip",
+    "modificado": "2020-12-22T00:00:00"
+   },
+   "inventario": [
+    {
+     "nombre": "Tejido (SHP)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
+     "formato": "zip",
+     "modificado": "2020-12-22T00:00:00",
+     "descripcion": "Edificación de la Ciudad especificada según altura y dividida por barrios."
+    },
+    {
+     "nombre": "Tejido (CSV)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.csv",
+     "formato": "csv",
+     "modificado": "2021-05-10T00:00:00",
+     "descripcion": "Edificación de la Ciudad especificada según altura y dividida por barrios."
+    },
+    {
+     "nombre": "Tejido (GEOJSON)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.geojson",
+     "formato": "json",
+     "modificado": "2021-05-10T00:00:00",
+     "descripcion": "Edificación de la Ciudad especificada según altura y dividida por barrios."
+    },
+    {
+     "nombre": "Tejido (XLSX)",
+     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.xlsx",
+     "formato": "xlsx",
+     "modificado": "2021-05-10T00:00:00",
+     "descripcion": "Edificación de la Ciudad especificada según altura y dividida por barrios."
+    }
+   ],
+   "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
+   "bytes": 168706392,
+   "descargado": "2026-11-26T22:35:44+00:00",
+   "licencia_ok": true
+  }
+ },
+ "reporte": {
+  "generado": "2026-11-26T22:36:38+00:00",
+  "etapa": "1-lote",
+  "alcance": [
+   "013-017-021"
+  ],
+  "temas": {
+   "codigo": {
+    "leidos": 318127,
+    "sin_smp": 114,
+    "en_alcance": 21,
+    "duplicados": 0,
+    "campos": {
+     "gid": [
+      333267,
+      333302,
+      333417
+     ],
+     "smp": [
+      "016-044-038",
+      "016-081B-001",
+      "016-003-020"
+     ],
+     "seccion": [
+      "016",
+      "017",
+      "072"
+     ],
+     "manzana": [
+      "044",
+      "081B",
+      "003"
+     ],
+     "parcela": [
+      "038",
+      "001",
+      "020"
+     ],
+     "uni_edif_1": [
+      17.2,
+      14.6,
+      22.8
+     ],
+     "uni_edif_2": [
+      0.0,
+      22.8,
+      31.2
+     ],
+     "uni_edif_3": [
+      0.0
+     ],
+     "uni_edif_4": [
+      0.0
+     ],
+     "uso_1": [
+      3.0,
+      1.0,
+      2.0
+     ],
+     "uso_2": [
+      0.0,
+      3.0,
+      2.0
+     ],
+     "uso_3": [
+      0.0
+     ],
+     "dist_1_grp": [
+      "AE",
+      "U",
+      "UF"
+     ],
+     "dist_1_esp": [
+      "AE 26",
+      "U3 a",
+      "U 52"
+     ],
+     "dist_2_grp": [
+      "AE",
+      "UP",
+      "APH"
+     ],
+     "dist_2_esp": [
+      "AE 19",
+      "AE13/14",
+      "AE 4"
+     ],
+     "dist_3_grp": [],
+     "dist_3_esp": [],
+     "dist_4_grp": [],
+     "dist_4_esp": [],
+     "zona_1": [
+      "TELLIER-LINIERS",
+      "Barrio Calecita",
+      "BARRIO SEGUROLA"
+     ],
+     "zona_2": [
+      "Zona III"
+     ],
+     "anac": [
+      0.0,
+      1.0
+     ],
+     "ci_digital": [
+      0.0,
+      1.0
+     ],
+     "rh": [
+      0.0,
+      1.0
+     ],
+     "lep": [
+      0.0,
+      1.0
+     ],
+     "ensanche": [
+      0.0,
+      1.0
+     ],
+     "apertura": [
+      0.0,
+      1.0
+     ],
+     "catalogado": [
+      0.0,
+      2.0,
+      1.0
+     ],
+     "tipo_mza": [
+      "TIPICA",
+      "ATIPICA",
+      "ATIPICO"
+     ],
+     "rivolta": [
+      0.0,
+      1.0,
+      2.0
+     ],
+     "barrio": [
+      "CONSTITUCION",
+      "BARRACAS",
+      "ALMAGRO"
+     ],
+     "comuna": [
+      "1",
+      "4",
+      "5"
+     ],
+     "plano_l": [
+      24.2,
+      0.0,
+      29.8
+     ],
+     "plano_l_ob": [
+      "12 m. para parcelas mayores a 500 m2",
+      "Plano Límite sujeto a verificación",
+      "USAB"
+     ],
+     "dist_cpu_1": [
+      "E3",
+      "AE 26",
+      "R2a II"
+     ],
+     "dist_cpu_2": [
+      "UF"
+     ],
+     "fot_em_1": [
+      3.0,
+      5.0,
+      3.48
+     ],
+     "fot_em_2": [
+      0.0
+     ],
+     "fot_pl_1": [
+      3.0,
+      7.0,
+      3.48
+     ],
+     "fot_pl_2": [
+      0.0
+     ],
+     "fot_sl_1": [
+      3.0,
+      5.0,
+      3.48
+     ],
+     "fot_sl_2": [
+      0.0
+     ],
+     "cpu_base": [
+      "C2",
+      "R2a II",
+      "R2b II"
+     ],
+     "ae_fot_bas": [
+      0.0,
+      5.0,
+      3.96
+     ],
+     "cpu_obs": [
+      "C3 II_Calcular FOT con basamento",
+      "C3 II_ Cálculo FOT Teórico",
+      "Distrito RUA: se asignó fot del distrito lindero"
+     ],
+     "alicuota": [
+      0.18,
+      0.27,
+      0.1
+     ],
+     "inc_uva_21": [
+      50,
+      180,
+      240
+     ],
+     "sm": [
+      "016-044",
+      "016-081B",
+      "016-003"
+     ],
+     "adps": [
+      "SI"
+     ],
+     "memo": [
+      "2",
+      "1"
+     ],
+     "microcentr": [
+      "SI"
+     ]
+    }
+   },
+   "tejido": {
+    "leidos": 1386616,
+    "sin_smp": 42978,
+    "en_alcance": 154,
+    "parcelas_con_edificio": 21,
+    "campos": {
+     "id": [
+      1758328,
+      1758329,
+      1758330
+     ],
+     "smp": [
+      "87-006A-015",
+      "87-006A-014",
+      "87-006A-013"
+     ],
+     "consolidad": [
+      0,
+      1
+     ],
+     "altura": [
+      2.8,
+      5.6,
+      8.4
+     ],
+     "altos": [
+      0
+     ],
+     "origen": [
+      "Fotogrametría"
+     ],
+     "tipo": [
+      "Edificio"
+     ],
+     "fuente": [
+      "Sec Planeamiento"
+     ]
+    }
+   },
+   "parcelas": {
+    "leidos": 318046,
+    "sin_smp": 110,
+    "en_alcance": 21,
+    "sin_codigo": 0,
+    "sin_codigo_lista": [],
+    "sin_tejido": 1,
+    "sin_tejido_lista": [
+     "013-017-026A"
+    ],
+    "codigo_sin_parcela": [],
+    "tejido_sin_parcela": [
+     "013-017-026"
+    ],
+    "campos": {
+     "id": [
+      1,
+      2,
+      3
+     ],
+     "seccion": [
+      "055",
+      "060",
+      "061"
+     ],
+     "manzana": [
+      "200",
+      "004",
+      "130"
+     ],
+     "parcela": [
+      "005",
+      "028",
+      "021"
+     ],
+     "smp": [
+      "055 - 200 - 005",
+      "060 - 004 - 028",
+      "060 - 004 - 021"
+     ],
+     "partida_ma": [
+      "369869",
+      "11979",
+      "11972"
+     ],
+     "barrio": [
+      "Saavedra",
+      "Mataderos",
+      "Parque Chas"
+     ],
+     "comuna": [
+      "Comuna 12",
+      "Comuna 9",
+      "Comuna 15"
+     ]
+    }
+   },
+   "manzanas": {
+    "leidos": 12640,
+    "sin_sm": 9,
+    "en_alcance": 1,
+    "campos": {
+     "id": [
+      1,
+      2,
+      3
+     ],
+     "nombre": [
+      "006J",
+      "025",
+      "071B"
+     ],
+     "sm": [
+      "006 - 006J",
+      "055 - 025",
+      "050 - 071B"
+     ]
+    }
+   }
+  },
+  "avisos": [],
+  "pmtiles": {
+   "tippecanoe": "tippecanoe v2.79.0",
+   "parcelas": {
+    "bytes": 12880
+   },
+   "manzanas": {
+    "bytes": 1481
+   },
+   "tejido": {
+    "bytes": 16780
+   }
+  }
+ },
+ "verificacion": {
+  "temas": {
+   "manzanas": {
+    "bytes": 1481,
+    "teselas": 6,
+    "zoom": [
+     13,
+     17
+    ],
+    "limites": [
+     -58.41684,
+     -34.604745,
+     -58.415772,
+     -34.603735
+    ],
+    "capas": [
+     "default"
+    ],
+    "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR"
+   },
+   "parcelas": {
+    "bytes": 12880,
+    "teselas": 6,
+    "zoom": [
+     13,
+     17
+    ],
+    "limites": [
+     -58.416839,
+     -34.60474,
+     -58.41578,
+     -34.603743
+    ],
+    "capas": [
+     "default"
+    ],
+    "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
+    "foco": {
+     "013-017-021": {
+      "en_tesela_z17": 21,
+      "del_lote": 1,
+      "alturas": []
+     }
+    }
+   },
+   "tejido": {
+    "bytes": 16780,
+    "teselas": 6,
+    "zoom": [
+     13,
+     17
+    ],
+    "limites": [
+     -58.41684,
+     -34.604745,
+     -58.415781,
+     -34.603775
+    ],
+    "capas": [
+     "default"
+    ],
+    "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
+    "foco": {
+     "013-017-021": {
+      "en_tesela_z17": 154,
+      "del_lote": 4,
+      "alturas": [
+       2.8,
+       5.6
+      ]
+     }
+    }
+   }
+  },
+  "fallas": []
+ }
+}
