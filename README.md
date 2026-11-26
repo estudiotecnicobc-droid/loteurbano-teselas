@@ -14,7 +14,8 @@ La última corrida está en la release [`ultima`](../../releases/tag/ultima): un
 ## Cómo funciona
 
 1. `teselas/alcance.json` dice qué se arma: `"013-017-021"` (un lote con su manzana), `"013-017"` (una manzana),
-   `"013"` (una sección) o `"*"` (toda la Ciudad). El campo `plan` tiene las etapas previstas.
+   `"013"` (una sección), `"*"` (toda la Ciudad) o `"041-135-021@250"` (el lote y todas
+   las manzanas a menos de 250 m: sus inmediaciones). El campo `plan` tiene las etapas previstas.
 2. Cada push a `main` que cambie `alcance.json`, `scripts/teselas/` o el workflow dispara GitHub Actions («Teselas»):
    - `probar.py`: prueba la tubería con datos sintéticos, sin bajar nada.
    - `bajar.py`: inventario de cada conjunto en el catálogo de BA Data y descarga de un archivo completo por conjunto

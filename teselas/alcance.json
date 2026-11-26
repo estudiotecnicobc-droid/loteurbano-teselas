@@ -1,12 +1,53 @@
 {
-  "_nota": "Alcance de las teselas propias. Para crecer, se suma una entrada a «alcance» y se hace push a la rama teselas-propias: GitHub Actions vuelve a generar todo. Formatos: «SSS-MMM-PPP» = un lote (se arma su manzana completa y el lote queda marcado), «SSS-MMM» = una manzana, «SSS» = una sección, «*» = toda la ciudad.",
-  "etapa": "1-lote",
-  "alcance": ["013-017-021"],
+  "_nota": "Alcance de las teselas propias. Para crecer, se suma una entrada a «alcance» y se hace push a la rama teselas-propias: GitHub Actions vuelve a generar todo. Formatos: «SSS-MMM-PPP» = un lote (se arma su manzana completa y el lote queda marcado), «SSS-MMM» = una manzana, «SSS» = una sección, «*» = toda la ciudad; «SSS-MMM-PPP@metros» = el lote y todas las manzanas a menos de esa distancia (inmediaciones).",
+  "etapa": "1b-inmediaciones-quesada-2651",
+  "alcance": [
+    "013-017-021",
+    "041-135-021@250"
+  ],
   "plan": [
-    { "etapa": "1-lote", "alcance": ["013-017-021"], "objetivo": "Valentín Gómez 3699 (esquina ya auditada): validar la unión por SMP, la geometría, las alturas y que la parcela se elija igual que con USIG." },
-    { "etapa": "2-manzana", "alcance": ["013-017"], "objetivo": "Manzana completa con linderos y centro de manzana; comparar el croquis de manzana." },
-    { "etapa": "3-seccion", "alcance": ["013"], "objetivo": "Sección 013 (Almagro): parcelas típicas, esquinas y pasantes; medir peso y velocidad." },
-    { "etapa": "4-secciones-linderas", "alcance": ["013", "(secciones linderas, a definir con el plano de secciones)"], "objetivo": "Bordes entre secciones y peso con varias secciones; elegir el almacenamiento definitivo." },
-    { "etapa": "5-ciudad", "alcance": ["*"], "objetivo": "Toda la Ciudad, servida desde el almacenamiento externo." }
+    {
+      "etapa": "1-lote",
+      "alcance": [
+        "013-017-021"
+      ],
+      "objetivo": "Valentín Gómez 3699 (esquina ya auditada): validar la unión por SMP, la geometría, las alturas y que la parcela se elija igual que con USIG."
+    },
+    {
+      "etapa": "1b-inmediaciones-quesada-2651",
+      "alcance": [
+        "041-135-021@250"
+      ],
+      "objetivo": "Quesada 2651 (Coghlan) y todas las manzanas a menos de 250 m: reconstruir la zona con parcelas, Código Urbanístico y edificios existentes."
+    },
+    {
+      "etapa": "2-manzana",
+      "alcance": [
+        "013-017"
+      ],
+      "objetivo": "Manzana completa con linderos y centro de manzana; comparar el croquis de manzana."
+    },
+    {
+      "etapa": "3-seccion",
+      "alcance": [
+        "013"
+      ],
+      "objetivo": "Sección 013 (Almagro): parcelas típicas, esquinas y pasantes; medir peso y velocidad."
+    },
+    {
+      "etapa": "4-secciones-linderas",
+      "alcance": [
+        "013",
+        "(secciones linderas, a definir con el plano de secciones)"
+      ],
+      "objetivo": "Bordes entre secciones y peso con varias secciones; elegir el almacenamiento definitivo."
+    },
+    {
+      "etapa": "5-ciudad",
+      "alcance": [
+        "*"
+      ],
+      "objetivo": "Toda la Ciudad, servida desde el almacenamiento externo."
+    }
   ]
 }

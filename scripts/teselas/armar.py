@@ -89,10 +89,25 @@ def clave_manzana(props):
 
 # ───────── alcance ─────────
 def leer_alcance(lista):
-    """Devuelve (prefijos de manzana o sección, lotes foco, ciudad completa)."""
-    prefijos, focos, todo = set(), set(), False
+    """Devuelve (prefijos de manzana o sección, lotes foco, ciudad completa, radios).
+
+    «SSS-MMM-PPP@250» = el lote, su manzana y todas las manzanas a menos de 250 m del lote (inmediaciones)."""
+    prefijos, focos, todo, radios = set(), set(), False, {}
     for e in lista:
         e = str(e).strip().upper()
+        if "@" in e and not e.startswith("("):
+            lote, _, metros = e.partition("@")
+            s = normalizar_smp(lote.strip())
+            try:
+                r = float(metros.strip().rstrip("M"))
+            except ValueError:
+                r = 0
+            if not s or not 0 < r <= 2000:
+                raise SystemExit(f"Alcance no reconocido: «{e}» (formato SSS-MMM-PPP@metros, hasta 2000 m)")
+            focos.add(s)
+            prefijos.add(s[:7])
+            radios[s] = r
+            continue
         if e == "*":
             todo = True
         elif e.startswith("("):
@@ -107,7 +122,43 @@ def leer_alcance(lista):
             prefijos.add(_pad(e))
         else:
             raise SystemExit(f"Alcance no reconocido: «{e}»")
-    return prefijos, focos, todo
+    return prefijos, focos, todo, radios
+
+
+def ampliar_por_radio(rutas, radios, prefijos):
+    """Suma a los prefijos las manzanas a menos de r metros de cada lote foco con radio. Devuelve el detalle."""
+    import math
+    if not radios or "parcelas" not in rutas or "manzanas" not in rutas:
+        return {}
+    centros = {}
+    for f in recorrer(rutas["parcelas"]):
+        k = clave_parcela(f.get("properties") or {})
+        if k in radios and k not in centros and f.get("geometry"):
+            try:
+                c = shape(f["geometry"]).representative_point()
+            except Exception:  # noqa: BLE001
+                c = shape(f["geometry"]).centroid
+            centros[k] = (c.x, c.y)
+            if len(centros) == len(radios):
+                break
+    detalle = {k: {"radio_m": r, "centro": [round(v, 6) for v in centros[k]] if k in centros else None, "manzanas": []} for k, r in radios.items()}
+    if not centros:
+        return detalle
+    for f in recorrer(rutas["manzanas"]):
+        sm = clave_manzana(f.get("properties") or {})
+        if not sm or not f.get("geometry"):
+            continue
+        minx, miny, maxx, maxy = shape(f["geometry"]).bounds
+        for k, (x, y) in centros.items():
+            kx, ky = 111320 * math.cos(math.radians(y)), 110540
+            dx, dy = max(minx - x, 0, x - maxx) * kx, max(miny - y, 0, y - maxy) * ky
+            if math.hypot(dx, dy) <= radios[k]:
+                prefijos.add(sm)
+                detalle[k]["manzanas"].append(sm)
+    for d in detalle.values():
+        d["manzanas"] = sorted(set(d["manzanas"]))
+        print(f"[alcance] radio {d['radio_m']:.0f} m: {len(d['manzanas'])} manzanas", flush=True)
+    return detalle
 
 
 def en_alcance(clave, prefijos, todo):
@@ -246,7 +297,7 @@ def esquema(ruta, n=3000):
 def armar(trabajo, alcance_json, entradas, tippecanoe):
     cfg = json.load(open(os.path.join(AQUI, "fuentes.json"), encoding="utf-8"))
     alc = json.load(open(alcance_json, encoding="utf-8"))
-    prefijos, focos, todo = leer_alcance(alc["alcance"])
+    prefijos, focos, todo, radios = leer_alcance(alc["alcance"])
     geo = os.path.join(trabajo, "geo")
     os.makedirs(geo, exist_ok=True)
     rutas = {}
@@ -263,6 +314,9 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
 
     rep = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "etapa": alc.get("etapa"), "alcance": alc["alcance"], "temas": {}, "avisos": []}
     est = lambda: Counter()  # noqa: E731
+
+    if radios:
+        rep["radios"] = ampliar_por_radio(rutas, radios, prefijos)
 
     # Código Urbanístico por parcela (solo atributos; se une a las parcelas)
     cu, cu_dup, e_cu = {}, 0, est()
