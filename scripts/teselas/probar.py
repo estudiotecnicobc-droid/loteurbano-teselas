@@ -31,10 +31,10 @@ def main():
         ({"smp": "013-017-099"}, cuadro(100000.0, 200000.0)),            # coordenadas sin reproyectar
     ])
     escribir(os.path.join(ent, "codigo.geojsonl"), [
-        ({"smp": "013-017-021", "distrito": "USAM", "altura": 17.2, "texto": "x" * 200}, None),
-        ({"smp": "013-017-003A", "distrito": "USAB2"}, None),
-        ({"smp": "013-017-021", "distrito": "repetido"}, None),
-        ({"smp": "013-017-050", "distrito": "USAM"}, None),              # Código sin parcela
+        ({"smp": "013-017-021", "uni_edif_1": 17.2, "dist_1_esp": "APH 1", "gid": 99, "plano_l_ob": "x" * 200}, None),
+        ({"smp": "013-017-003A", "uni_edif_1": 11.2}, None),
+        ({"smp": "013-017-021", "uni_edif_1": 99}, None),
+        ({"smp": "013-017-050", "uni_edif_1": 22.8}, None),              # Código sin parcela
     ])
     escribir(os.path.join(ent, "tejido.geojsonl"), [
         ({"smp": "013-017-021", "altura": "9.5", "consolidad": "1"}, cuadro(x0, y0, 0.0001)),
@@ -63,8 +63,9 @@ def main():
     chequeos = {
         "3 parcelas en la manzana": pa["en_alcance"] == 3,
         "SMP corto normalizado y lote marcado": foco.get("foco") == 1,
-        "Código unido al lote": foco.get("cu_distrito") == "USAM" and foco.get("con_cu") == 1,
-        "texto largo fuera de la tesela": "cu_texto" not in foco,
+        "Código unido al lote": foco.get("cu_uni_edif_1") == 17.2 and foco.get("cu_dist_1_esp") == "APH 1" and foco.get("con_cu") == 1,
+        "campos fuera de la lista excluidos": "cu_gid" not in foco,
+        "texto largo fuera de la tesela": "cu_plano_l_ob" not in foco,
         "Código repetido contado": cu["duplicados"] == 1,
         "SMP en tres campos y con letra": any(p["properties"]["smp"] == "013-017-003A" for p in parcelas),
         "moño corregido": pa["invalidas_corregidas"] == 1,

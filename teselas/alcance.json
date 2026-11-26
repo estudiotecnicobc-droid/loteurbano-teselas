@@ -1,7 +1,8 @@
 {
   "_nota": "Alcance de las teselas propias. Para crecer, se suma una entrada a «alcance» y se hace push a la rama teselas-propias: GitHub Actions vuelve a generar todo. Formatos: «SSS-MMM-PPP» = un lote (se arma su manzana completa y el lote queda marcado), «SSS-MMM» = una manzana, «SSS» = una sección, «*» = toda la ciudad; «SSS-MMM-PPP@metros» = el lote y todas las manzanas a menos de esa distancia (inmediaciones).",
-  "etapa": "1b-inmediaciones-quesada-2651",
+  "etapa": "3-seccion-013",
   "alcance": [
+    "013",
     "013-017-021",
     "041-135-021@250"
   ],

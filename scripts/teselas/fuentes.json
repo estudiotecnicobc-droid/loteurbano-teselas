@@ -4,15 +4,47 @@
   "temas": {
     "parcelas": {
       "paquete": "parcelas",
-      "elegir": { "tiene": ["parcela"], "no_tiene": ["frente", "documentacion", "metadata"], "formatos": ["geojson", "zip", "shp", "csv"] },
+      "elegir": {
+        "tiene": [
+          "parcela"
+        ],
+        "no_tiene": [
+          "frente",
+          "documentacion",
+          "metadata"
+        ],
+        "formatos": [
+          "geojson",
+          "zip",
+          "shp",
+          "csv"
+        ]
+      },
       "nivel": "parcela",
-      "campos": null
+      "campos": [
+        "barrio",
+        "comuna"
+      ]
     },
     "manzanas": {
       "paquete": "manzanas",
-      "elegir": { "tiene": ["manzana"], "no_tiene": ["documentacion", "metadata"], "formatos": ["geojson", "zip", "shp", "csv"] },
+      "elegir": {
+        "tiene": [
+          "manzana"
+        ],
+        "no_tiene": [
+          "documentacion",
+          "metadata"
+        ],
+        "formatos": [
+          "geojson",
+          "zip",
+          "shp",
+          "csv"
+        ]
+      },
       "nivel": "manzana",
-      "campos": null
+      "campos": []
     },
     "codigo": {
       "paquete": "codigo-urbanistico",
@@ -21,14 +53,54 @@
       "nivel": "parcela",
       "unir_a": "parcelas",
       "prefijo": "cu_",
-      "campos": null
+      "campos": [
+        "uni_edif_1",
+        "uni_edif_2",
+        "uni_edif_3",
+        "uni_edif_4",
+        "plano_l",
+        "plano_l_ob",
+        "uso_1",
+        "uso_2",
+        "uso_3",
+        "dist_1_grp",
+        "dist_1_esp",
+        "dist_2_grp",
+        "dist_2_esp",
+        "dist_3_grp",
+        "dist_3_esp",
+        "dist_4_grp",
+        "dist_4_esp",
+        "zona_1",
+        "zona_2",
+        "tipo_mza",
+        "rivolta",
+        "catalogado",
+        "anac",
+        "ci_digital",
+        "rh",
+        "lep",
+        "ensanche",
+        "apertura",
+        "alicuota",
+        "inc_uva_21"
+      ]
     },
     "tejido": {
       "paquete": "tejido-urbano",
       "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
       "nivel": "parcela",
-      "campos": ["smp", "altura", "consolidad"]
+      "campos": [
+        "smp",
+        "altura",
+        "consolidad"
+      ]
     }
   },
-  "opcionales_no_se_bajan_todavia": ["superficie edificable en planta (4/11/2024)", "línea de frente interno", "frentes de parcelas"]
+  "opcionales_no_se_bajan_todavia": [
+    "superficie edificable en planta (4/11/2024)",
+    "línea de frente interno",
+    "frentes de parcelas"
+  ],
+  "_nota_campos": "Lista de campos fijada el 26/11/2026 con el esquema de la corrida 45908136210: SMP y barrio/comuna de Parcelas; del Código Urbanístico, alturas (U.E. y plano límite), mixtura de usos, distritos especiales, tipo de manzana, art. 6.4.6 (rivolta), catalogación, afectaciones (aeroparque, cinturón digital, riesgo hídrico, LEP, ensanche, apertura), alícuota e incidencia en UVA. Se dejan afuera los campos del CPU derogado (dist_cpu, fot_*, cpu_*), identificadores internos y repetidos."
 }
