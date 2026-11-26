@@ -1,9 +1,10 @@
 {
- "etapa": "1-lote",
+ "etapa": "1b-inmediaciones-quesada-2651",
  "alcance": [
-  "013-017-021"
+  "013-017-021",
+  "041-135-021@250"
  ],
- "generado": "2026-11-26T22:36:38+00:00",
+ "generado": "2026-11-26T23:00:51+00:00",
  "secciones": {
   "013": {
    "parcelas": 21,
@@ -11,13 +12,29 @@
    "con_tejido": 20,
    "manzanas": 1,
    "actualizado": "2026-11-26",
-   "etapa": "1-lote"
+   "etapa": "1b-inmediaciones-quesada-2651"
+  },
+  "027": {
+   "parcelas": 89,
+   "con_cu": 89,
+   "con_tejido": 87,
+   "manzanas": 3,
+   "actualizado": "2026-11-26",
+   "etapa": "1b-inmediaciones-quesada-2651"
+  },
+  "041": {
+   "parcelas": 787,
+   "con_cu": 787,
+   "con_tejido": 759,
+   "manzanas": 25,
+   "actualizado": "2026-11-26",
+   "etapa": "1b-inmediaciones-quesada-2651"
   }
  },
  "total": {
-  "parcelas": 21,
-  "con_cu": 21,
-  "con_tejido": 20,
-  "manzanas": 1
+  "parcelas": 897,
+  "con_cu": 897,
+  "con_tejido": 866,
+  "manzanas": 29
  }
 }

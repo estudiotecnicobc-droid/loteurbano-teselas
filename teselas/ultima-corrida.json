@@ -1,29 +1,30 @@
 {
  "manifiesto": {
-  "etapa": "1-lote",
+  "etapa": "1b-inmediaciones-quesada-2651",
   "alcance": [
-   "013-017-021"
+   "013-017-021",
+   "041-135-021@250"
   ],
-  "generado": "2026-11-26T22:36:59+00:00",
-  "corrida": "45905585133",
+  "generado": "2026-11-26T23:01:21+00:00",
+  "corrida": "45908136210",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
-    "bytes": 1481,
+    "bytes": 11824,
     "zoom": [
      13,
      17
     ]
    },
    "parcelas": {
-    "bytes": 12880,
+    "bytes": 359029,
     "zoom": [
      13,
      17
     ]
    },
    "tejido": {
-    "bytes": 16780,
+    "bytes": 530235,
     "zoom": [
      13,
      17
@@ -36,7 +37,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-11-26T22:35:32+00:00",
+    "descargado": "2026-11-26T22:59:46+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -45,7 +46,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-11-26T22:35:36+00:00",
+    "descargado": "2026-11-26T22:59:50+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -54,7 +55,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-11-26T22:35:40+00:00",
+    "descargado": "2026-11-26T22:59:54+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -63,7 +64,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-11-26T22:35:44+00:00",
+    "descargado": "2026-11-26T22:59:58+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
@@ -71,7 +72,7 @@
   "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano."
  },
  "en_repositorio": true,
- "total_mb": 0.03,
+ "total_mb": 0.9,
  "fuentes": {
   "parcelas": {
    "paquete": "parcelas",
@@ -148,7 +149,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-11-26T22:35:32+00:00",
+   "descargado": "2026-11-26T22:59:46+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -198,7 +199,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-11-26T22:35:36+00:00",
+   "descargado": "2026-11-26T22:59:50+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -282,7 +283,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-11-26T22:35:40+00:00",
+   "descargado": "2026-11-26T22:59:54+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -331,21 +332,22 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-11-26T22:35:44+00:00",
+   "descargado": "2026-11-26T22:59:58+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-11-26T22:36:38+00:00",
-  "etapa": "1-lote",
+  "generado": "2026-11-26T23:00:51+00:00",
+  "etapa": "1b-inmediaciones-quesada-2651",
   "alcance": [
-   "013-017-021"
+   "013-017-021",
+   "041-135-021@250"
   ],
   "temas": {
    "codigo": {
     "leidos": 318127,
     "sin_smp": 114,
-    "en_alcance": 21,
+    "en_alcance": 897,
     "duplicados": 0,
     "campos": {
      "gid": [
@@ -570,8 +572,8 @@
    "tejido": {
     "leidos": 1386616,
     "sin_smp": 42978,
-    "en_alcance": 154,
-    "parcelas_con_edificio": 21,
+    "en_alcance": 4880,
+    "parcelas_con_edificio": 899,
     "campos": {
      "id": [
       1758328,
@@ -609,16 +611,78 @@
    "parcelas": {
     "leidos": 318046,
     "sin_smp": 110,
-    "en_alcance": 21,
+    "en_alcance": 897,
     "sin_codigo": 0,
     "sin_codigo_lista": [],
-    "sin_tejido": 1,
+    "sin_tejido": 31,
     "sin_tejido_lista": [
-     "013-017-026A"
+     "013-017-026A",
+     "027-005-012C",
+     "027-006-003C",
+     "041-101-010A",
+     "041-101-033A",
+     "041-102-016A",
+     "041-113-030",
+     "041-122-021",
+     "041-122-023A",
+     "041-132-013A",
+     "041-134-004A",
+     "041-134-010A",
+     "041-134-028",
+     "041-136-002A",
+     "041-136-006A",
+     "041-136-011",
+     "041-144-008",
+     "041-144-022A",
+     "041-146-007B",
+     "041-146-027A",
+     "041-146-028A",
+     "041-147-015",
+     "041-147-022A",
+     "041-148-009A",
+     "041-148-023A",
+     "041-156-012",
+     "041-156-020D",
+     "041-157-020",
+     "041-158A-006",
+     "041-158A-027A",
+     "041-158A-030E"
     ],
     "codigo_sin_parcela": [],
     "tejido_sin_parcela": [
-     "013-017-026"
+     "013-017-026",
+     "027-005-012A",
+     "027-005-012B",
+     "027-005-013",
+     "027-006-003",
+     "027-006-004",
+     "041-101-016",
+     "041-102-016",
+     "041-102-017",
+     "041-102-018",
+     "041-122-023",
+     "041-122-024",
+     "041-132-013",
+     "041-132-014",
+     "041-136-002",
+     "041-136-003",
+     "041-136-004",
+     "041-136-007",
+     "041-144-022",
+     "041-144-023",
+     "041-146-007A",
+     "041-146-009",
+     "041-146-027",
+     "041-146-028",
+     "041-147-015B",
+     "041-147-022",
+     "041-147-023",
+     "041-148-009",
+     "041-148-024",
+     "041-156-020B",
+     "041-156-020C",
+     "041-158A-027",
+     "041-158A-030A"
     ],
     "campos": {
      "id": [
@@ -665,8 +729,8 @@
    },
    "manzanas": {
     "leidos": 12640,
+    "en_alcance": 29,
     "sin_sm": 9,
-    "en_alcance": 1,
     "campos": {
      "id": [
       1,
@@ -687,33 +751,72 @@
    }
   },
   "avisos": [],
+  "radios": {
+   "041-135-021": {
+    "radio_m": 250.0,
+    "centro": [
+     -58.465892,
+     -34.555417
+    ],
+    "manzanas": [
+     "027-004",
+     "027-005",
+     "027-006",
+     "041-101",
+     "041-102",
+     "041-111",
+     "041-112",
+     "041-113",
+     "041-114",
+     "041-115A",
+     "041-122",
+     "041-123",
+     "041-124",
+     "041-125",
+     "041-132",
+     "041-133",
+     "041-134",
+     "041-135",
+     "041-136",
+     "041-144",
+     "041-145",
+     "041-146",
+     "041-147",
+     "041-148",
+     "041-155",
+     "041-156",
+     "041-157",
+     "041-158A"
+    ]
+   }
+  },
   "pmtiles": {
    "tippecanoe": "tippecanoe v2.79.0",
    "parcelas": {
-    "bytes": 12880
+    "bytes": 359029
    },
    "manzanas": {
-    "bytes": 1481
+    "bytes": 11824
    },
    "tejido": {
-    "bytes": 16780
+    "bytes": 530235
    }
   }
  },
  "verificacion": {
   "temas": {
    "manzanas": {
-    "bytes": 1481,
-    "teselas": 6,
+    "bytes": 11824,
+    "teselas": 32,
     "zoom": [
      13,
      17
     ],
     "limites": [
-     -58.41684,
+     -58.470546,
      -34.604745,
      -58.415772,
-     -34.603735
+     -34.551789
     ],
     "capas": [
      "default"
@@ -721,17 +824,17 @@
     "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR"
    },
    "parcelas": {
-    "bytes": 12880,
-    "teselas": 6,
+    "bytes": 359029,
+    "teselas": 32,
     "zoom": [
      13,
      17
     ],
     "limites": [
-     -58.416839,
+     -58.470511,
      -34.60474,
      -58.41578,
-     -34.603743
+     -34.55181
     ],
     "capas": [
      "default"
@@ -742,21 +845,26 @@
       "en_tesela_z17": 21,
       "del_lote": 1,
       "alturas": []
+     },
+     "041-135-021": {
+      "en_tesela_z17": 209,
+      "del_lote": 1,
+      "alturas": []
      }
     }
    },
    "tejido": {
-    "bytes": 16780,
-    "teselas": 6,
+    "bytes": 530235,
+    "teselas": 32,
     "zoom": [
      13,
      17
     ],
     "limites": [
-     -58.41684,
+     -58.470237,
      -34.604745,
      -58.415781,
-     -34.603775
+     -34.551815
     ],
     "capas": [
      "default"
@@ -769,6 +877,15 @@
       "alturas": [
        2.8,
        5.6
+      ]
+     },
+     "041-135-021": {
+      "en_tesela_z17": 1029,
+      "del_lote": 9,
+      "alturas": [
+       2.8,
+       5.6,
+       8.4
       ]
      }
     }
