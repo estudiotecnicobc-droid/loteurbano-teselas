@@ -5,14 +5,14 @@
   "013-017-021",
   "041-135-021@250"
  ],
- "generado": "2026-11-26T23:34:48+00:00",
+ "generado": "2026-11-27T00:23:38+00:00",
  "secciones": {
   "013": {
    "parcelas": 2804,
    "con_cu": 2803,
    "con_tejido": 2663,
    "manzanas": 103,
-   "actualizado": "2026-11-26",
+   "actualizado": "2026-11-27",
    "etapa": "3-seccion-013"
   },
   "027": {
@@ -20,7 +20,7 @@
    "con_cu": 89,
    "con_tejido": 87,
    "manzanas": 3,
-   "actualizado": "2026-11-26",
+   "actualizado": "2026-11-27",
    "etapa": "3-seccion-013"
   },
   "041": {
@@ -28,7 +28,7 @@
    "con_cu": 787,
    "con_tejido": 759,
    "manzanas": 25,
-   "actualizado": "2026-11-26",
+   "actualizado": "2026-11-27",
    "etapa": "3-seccion-013"
   }
  },
