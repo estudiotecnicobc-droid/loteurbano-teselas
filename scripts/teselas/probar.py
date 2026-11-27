@@ -65,7 +65,7 @@ def main():
         "SMP corto normalizado y lote marcado": foco.get("foco") == 1,
         "Código unido al lote": foco.get("cu_uni_edif_1") == 17.2 and foco.get("cu_dist_1_esp") == "APH 1" and foco.get("con_cu") == 1,
         "campos fuera de la lista excluidos": "cu_gid" not in foco,
-        "texto largo fuera de la tesela": "cu_plano_l_ob" not in foco,
+        "texto largo fuera de la tesela": "cu_plano_l_ob" not in foco and "cu_plano_l" not in foco,
         "Código repetido contado": cu["duplicados"] == 1,
         "SMP en tres campos y con letra": any(p["properties"]["smp"] == "013-017-003A" for p in parcelas),
         "moño corregido": pa["invalidas_corregidas"] == 1,

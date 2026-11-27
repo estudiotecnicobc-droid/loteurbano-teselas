@@ -58,8 +58,6 @@
         "uni_edif_2",
         "uni_edif_3",
         "uni_edif_4",
-        "plano_l",
-        "plano_l_ob",
         "uso_1",
         "uso_2",
         "uso_3",
@@ -102,5 +100,6 @@
     "línea de frente interno",
     "frentes de parcelas"
   ],
-  "_nota_campos": "Lista de campos fijada el 26/11/2026 con el esquema de la corrida 45908136210: SMP y barrio/comuna de Parcelas; del Código Urbanístico, alturas (U.E. y plano límite), mixtura de usos, distritos especiales, tipo de manzana, art. 6.4.6 (rivolta), catalogación, afectaciones (aeroparque, cinturón digital, riesgo hídrico, LEP, ensanche, apertura), alícuota e incidencia en UVA. Se dejan afuera los campos del CPU derogado (dist_cpu, fot_*, cpu_*), identificadores internos y repetidos."
+  "_nota_campos": "Lista de campos fijada el 26/11/2026 con el esquema de la corrida 45908136210: SMP y barrio/comuna de Parcelas; del Código Urbanístico, alturas (U.E. y plano límite), mixtura de usos, distritos especiales, tipo de manzana, art. 6.4.6 (rivolta), catalogación, afectaciones (aeroparque, cinturón digital, riesgo hídrico, LEP, ensanche, apertura), alícuota e incidencia en UVA. Se dejan afuera los campos del CPU derogado (dist_cpu, fot_*, cpu_*), identificadores internos y repetidos.",
+  "_nota_verificacion": "Verificación del 27/11/2026 contra Ciudad 3D (epok cur3d/seccion_edificabilidad), 50 parcelas de la sección 013 y de las inmediaciones de Quesada 2651: U.E. igual en 49 de 50 (la otra no tiene Código en BA Data), distrito especial (APH) igual en 50 de 50, catalogación coherente; el plano límite de BA Data (plano_l) difiere en 22 de 50 (en general más alto: 31,2 → 39,2 contra 38,2; 14,6 → 24,2 contra 14,6; 22,8 → 39,2 contra 29,8). Por eso plano_l y plano_l_ob se sacaron de las teselas."
 }
