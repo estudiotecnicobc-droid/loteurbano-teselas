@@ -100,7 +100,9 @@ CANDIDATOS = {
     "como está (ya en lon/lat)": None,
     "lon/lat con ejes invertidos": "invertir",
     "EPSG:9498 POSGAR 2007 / CABA 2019": "EPSG:9498",
-    "Gauss-Krüger BA (USIG)": "+proj=tmerc +lat_0=-34.6297166 +lon_0=-58.4627 +k=1 +x_0=100000 +y_0=100000 +ellps=intl +units=m +no_defs",
+    "Gauss-Krüger BA (USIG), datum Campo Inchauspe": "+proj=tmerc +lat_0=-34.6297166 +lon_0=-58.4627 +k=1 +x_0=100000 +y_0=100000 +ellps=intl +towgs84=-148,136,90,0,0,0,0 +units=m +no_defs",
+    "Gauss-Krüger BA (variante k 0,999998), datum Campo Inchauspe": "+proj=tmerc +lat_0=-34.629269 +lon_0=-58.4633 +k=0.999998 +x_0=100000 +y_0=100000 +ellps=intl +towgs84=-148,136,90,0,0,0,0 +units=m +no_defs",
+    "Gauss-Krüger BA (USIG), sin cambio de datum": "+proj=tmerc +lat_0=-34.6297166 +lon_0=-58.4627 +k=1 +x_0=100000 +y_0=100000 +ellps=intl +units=m +no_defs",
     "EPSG:22185 POSGAR 94 / Argentina 5": "EPSG:22185",
     "EPSG:5347 POSGAR 2007 / Argentina 5": "EPSG:5347",
     "EPSG:22195 Campo Inchauspe / Argentina 5": "EPSG:22195",
@@ -157,22 +159,44 @@ def revisar_coordenadas_codigo(p19, c25, fuentes, trabajo, est):
     subprocess.run(["ogr2ogr", "-f", "GeoJSONSeq", "-a_srs", "EPSG:4326", "-lco", "RS=NO", crudo, datos], check=True)  # sin reproyectar
     c_crudo, _ = leer_parcelas(crudo, Counter(), "crudo")
     diag["caja_codigo_crudo"] = caja(c_crudo[k] for k in muestra if k in c_crudo)
-    pruebas = {}
+    pruebas, ajustes = {}, {}
     base = [p19[k] for k in muestra if c_crudo.get(k) is not None]
     sm = [c_crudo[k] for k in muestra if c_crudo.get(k) is not None]
+    cb = shapely.centroid(base)
     for nombre, crs in CANDIDATOS.items():
         try:
-            pruebas[nombre] = round(mediana(iou_por_pares(base, transformar(sm, crs))), 3)
+            t = transformar(sm, crs)
+            directo = mediana(iou_por_pares(base, t))
+            # desplazamiento medido: mediana de la diferencia entre centroides (corrige un datum mal declarado)
+            ct = shapely.centroid(t)
+            dx = mediana(list(shapely.get_x(cb) - shapely.get_x(ct)))
+            dy = mediana(list(shapely.get_y(cb) - shapely.get_y(ct)))
+            corrido = mediana(iou_por_pares(base, list(shapely.transform(t, lambda c, dx=dx, dy=dy: c + [dx, dy])))) if abs(dx) < 0.05 and abs(dy) < 0.05 else float("nan")
+            pruebas[nombre] = {"iou": round(directo, 3), "iou_con_desplazamiento": round(corrido, 3) if corrido == corrido else None,
+                               "desplazamiento_m": [round(dx * 111320 * math.cos(math.radians(-34.61)), 1), round(dy * 110540, 1)]}
+            ajustes[nombre] = (dx, dy)
         except Exception as e:  # noqa: BLE001
-            pruebas[nombre] = f"error: {str(e)[:80]}"
-    diag["pruebas_iou_mediana"] = pruebas
-    validos = {n: v for n, v in pruebas.items() if isinstance(v, float) and v == v}
-    mejor = max(validos, key=validos.get) if validos else None
-    if mejor and validos[mejor] >= 0.8:
+            pruebas[nombre] = {"error": str(e)[:80]}
+    diag["pruebas"] = pruebas
+    opciones = []
+    for n, v in pruebas.items():
+        if isinstance(v.get("iou"), float) and v["iou"] == v["iou"]:
+            opciones.append((v["iou"], n, False))
+        if isinstance(v.get("iou_con_desplazamiento"), float):
+            opciones.append((v["iou_con_desplazamiento"] - 0.02, n, True))  # se prefiere sin desplazamiento si empatan
+    opciones.sort(reverse=True)
+    if opciones and opciones[0][0] >= 0.8:
+        _, mejor, con_corr = opciones[0]
         claves = [k for k, g in c_crudo.items() if g is not None]
         nuevas = transformar([c_crudo[k] for k in claves], CANDIDATOS[mejor])
+        if con_corr:
+            dx, dy = ajustes[mejor]
+            nuevas = list(shapely.transform(nuevas, lambda c: c + [dx, dy]))
         c25 = {**{k: None for k in c_crudo}, **dict(zip(claves, nuevas))}
-        diag["resultado"] = f"corregido: el Código se leyó como «{mejor}» (IoU mediana {validos[mejor]})"
+        v = pruebas[mejor]
+        diag["resultado"] = (f"corregido: el archivo dice WGS 84 pero viene en metros; se leyó como «{mejor}»"
+                             + (f" con un desplazamiento medido de {v['desplazamiento_m'][0]} m (E) y {v['desplazamiento_m'][1]} m (N)" if con_corr else "")
+                             + f" (IoU mediana {v['iou_con_desplazamiento'] if con_corr else v['iou']})")
         est["codigo_reproyectado"] = len(claves)
     else:
         diag["resultado"] = "no coinciden con ningún sistema probado: la comparación de forma no es confiable"
@@ -423,10 +447,10 @@ def markdown(r):
     co = r.get("coordenadas_codigo") or {}
     if r["codigo_trae_geometria"] and not r.get("forma_comparable"):
         L.append(f"- **Geometría:** el Código trae polígonos, pero no coinciden con Parcelas en ningún sistema de coordenadas probado "
-                 f"(IoU mediana {co.get('iou_mediana')}; pruebas: {co.get('pruebas_iou_mediana')}). No se compara la forma; ver «coordenadas_codigo» en relevamiento.json.")
+                 f"(IoU mediana {co.get('iou_mediana')}). No se compara la forma; ver «coordenadas_codigo» en relevamiento.json.")
     elif r["codigo_trae_geometria"]:
         if co.get("resultado", "").startswith("corregido"):
-            L.append(f"- **Coordenadas del Código:** {co['resultado']}. El archivo declara otro sistema o ninguno; armar.py no lo usa para dibujar (solo toma atributos).")
+            L.append(f"- **Coordenadas del Código:** {co['resultado']}. Las teselas no se ven afectadas: armar.py toma del Código solo atributos, no la forma.")
         L.append(f"- **Geometría:** de {t.get('geometria_comparada', 0):,} parcelas comparadas, {t.get('geometria_distinta', 0):,} cambian de forma entre 2019 y 2025 "
                  f"(IoU < 0,9; {pct(t.get('geometria_distinta', 0), t.get('geometria_comparada', 0))}) y {t.get('geometria_muy_distinta', 0):,} cambian mucho (IoU < 0,5).")
     else:
