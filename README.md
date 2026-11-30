@@ -14,19 +14,27 @@ La última corrida está en la release [`ultima`](../../releases/tag/ultima): un
 ## Cómo funciona
 
 1. `teselas/alcance.json` dice qué se arma: `"013-017-021"` (un lote con su manzana), `"013-017"` (una manzana),
-   `"013"` (una sección), `"*"` (toda la Ciudad) o `"041-135-021@250"` (el lote y todas
-   las manzanas a menos de 250 m: sus inmediaciones). El campo `plan` tiene las etapas previstas.
+   `"013"` (una sección), `"013+"` (la sección y sus secciones linderas, calculadas con las manzanas),
+   `"*"` (toda la Ciudad) o `"041-135-021@250"` (el lote y todas las manzanas a menos de 250 m: sus inmediaciones).
+   El campo `plan` tiene las etapas previstas.
 2. Cada push a `main` que cambie `alcance.json`, `scripts/teselas/` o el workflow dispara GitHub Actions («Teselas»):
    - `probar.py`: prueba la tubería con datos sintéticos, sin bajar nada.
    - `bajar.py`: inventario de cada conjunto en el catálogo de BA Data y descarga de un archivo completo por conjunto
      (caché semanal). Anota URL, fecha del recurso, fecha de descarga, licencia, tamaño y SHA-256.
    - `armar.py`: pasa todo a EPSG:4326, recorta al alcance, une el Código Urbanístico a las parcelas por SMP,
-     corrige o descarta geometrías inválidas y cuenta las parcelas sin datos. Genera un PMTiles por tema con
+     corrige o descarta geometrías inválidas y cuenta las parcelas sin datos. Los edificios del Tejido cuyo SMP no
+     está en Parcelas (subdivisiones o renumeraciones posteriores, o volúmenes sin SMP) se ubican por posición en la
+     parcela que los contiene: llevan `ubicado: 1` y, si tenían otro SMP, `smp_tejido`. Genera un PMTiles por tema con
      Tippecanoe (capa `default`, zoom 13 a 17).
    - `verificar.py`: zoom, peso, capas, y que el lote de control y sus edificios aparezcan en el zoom 17.
    - `publicar.py`: arma la carpeta `salida/` con los PMTiles y el `manifiesto.json`; el workflow la sube a la
-     release `ultima`. Si la verificación falla o el total pasa de 20 MB, no se publica: queda solo como artefacto.
+     release `ultima`. Si la verificación falla o el total pasa de 20 MB, la release queda con la corrida anterior.
+     Si la verificación pasó, deja además `salida-r2/` (sin tope) para Cloudflare R2.
 3. `teselas/AVANCE.md` lleva el avance por sección y `teselas/ultima-corrida.json` el detalle de la última corrida.
+4. **Relevamiento de la Ciudad** (workflow «Relevamiento», manual o al cambiar `relevar.py`): diagnóstico de las 99
+   secciones sin generar teselas. Compara Parcelas (2019) con el Código Urbanístico (2025), cruza el Tejido y las
+   Manzanas y anota la fecha real de cada archivo. Deja `teselas/RELEVAMIENTO.md` y `teselas/relevamiento.json`;
+   las listas completas quedan como artefacto. Tope de 60 minutos.
 
 Prueba local: `python3 scripts/teselas/probar.py` (requiere `pip install shapely pmtiles mapbox-vector-tile`,
 GDAL y Tippecanoe).
@@ -36,4 +44,4 @@ GDAL y Tippecanoe).
 - Solo datos que ya son públicos en BA Data. Nunca resultados de LoteUrbano.
 - Sin descarga masiva de teselas ni de la API de Ciudad 3D: solo los archivos completos de BA Data.
 - Atribución donde se muestren: «Datos: GCBA – BA Data, CC BY 2.5 AR».
-- Cada corrida tiene un tope de 30 minutos.
+- Cada corrida de teselas tiene un tope de 30 minutos; el relevamiento de la Ciudad, 60.

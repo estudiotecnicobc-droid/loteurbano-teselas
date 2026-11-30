@@ -1,0 +1,75 @@
+# Relevamiento de la Ciudad completa: diagnóstico de las 99 secciones con los archivos de BA Data, sin generar teselas
+# ni tocar la release «ultima» ni R2. Deja teselas/RELEVAMIENTO.md y teselas/relevamiento.json en el repositorio y las
+# listas completas (CSV) como artefacto. Repositorio público: GitHub Actions no consume minutos de la cuenta.
+# Comparte la caché semanal de descargas y el turno con «Teselas»: nunca bajan los archivos dos corridas a la vez.
+name: Relevamiento
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/teselas/relevar.py
+      - .github/workflows/relevamiento.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teselas
+  cancel-in-progress: false
+
+jobs:
+  relevamiento:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60 # tope aprobado por el autor el 29/11/2026 (descarga sin caché + toda la Ciudad)
+    steps:
+      - uses: actions/checkout@v4
+      - name: Semana (clave de la caché de descargas)
+        id: semana
+        run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Caché de descargas de BA Data (lectura)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/teselas
+          key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}
+          restore-keys: |
+            teselas-fuentes-${{ steps.semana.outputs.s }}-
+      - name: Herramientas (GDAL, Python)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gdal-bin
+          pip install --quiet shapely
+          ogr2ogr --version
+      - name: 0. Prueba con datos sintéticos (sin Tippecanoe)
+        run: python3 scripts/teselas/probar.py
+      - name: 1. Inventario y descarga de BA Data
+        run: python3 scripts/teselas/bajar.py --cache .cache/teselas --salida trabajo/teselas
+      - name: Caché de descargas de BA Data (se guarda aunque falle un paso posterior)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/teselas
+          key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}-${{ github.run_id }}
+      - name: 2. Relevamiento de las 99 secciones
+        run: python3 scripts/teselas/relevar.py --trabajo trabajo/teselas
+      - name: Listas completas (artefacto)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relevamiento-${{ github.run_id }}
+          path: |
+            trabajo/teselas/relevamiento/*.csv
+            trabajo/teselas/fuentes.json
+            teselas/relevamiento.json
+          retention-days: 30
+      - name: Guardar el relevamiento en el repositorio
+        if: success()
+        run: |
+          git config user.name "loteurbano-teselas"
+          git config user.email "teselas@loteurbano.com.ar"
+          git add teselas/relevamiento.json teselas/RELEVAMIENTO.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Relevamiento ${{ github.run_id }} (Ciudad completa)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

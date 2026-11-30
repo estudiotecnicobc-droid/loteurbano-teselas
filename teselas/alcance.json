@@ -1,5 +1,5 @@
 {
-  "_nota": "Alcance de las teselas propias. Para crecer, se suma una entrada a «alcance» y se hace push a la rama teselas-propias: GitHub Actions vuelve a generar todo. Formatos: «SSS-MMM-PPP» = un lote (se arma su manzana completa y el lote queda marcado), «SSS-MMM» = una manzana, «SSS» = una sección, «*» = toda la ciudad; «SSS-MMM-PPP@metros» = el lote y todas las manzanas a menos de esa distancia (inmediaciones).",
+  "_nota": "Alcance de las teselas propias. Para crecer, se suma una entrada a «alcance» y se hace push a la rama teselas-propias: GitHub Actions vuelve a generar todo. Formatos: «SSS-MMM-PPP» = un lote (se arma su manzana completa y el lote queda marcado), «SSS-MMM» = una manzana, «SSS» = una sección, «*» = toda la ciudad; «SSS-MMM-PPP@metros» = el lote y todas las manzanas a menos de esa distancia (inmediaciones); «SSS+» = la sección y sus secciones linderas (las que tienen alguna manzana a menos de 40 m, calculadas con el conjunto de Manzanas).",
   "etapa": "3-seccion-013",
   "alcance": [
     "013",
@@ -38,10 +38,9 @@
     {
       "etapa": "4-secciones-linderas",
       "alcance": [
-        "013",
-        "(secciones linderas, a definir con el plano de secciones)"
+        "013+"
       ],
-      "objetivo": "Bordes entre secciones y peso con varias secciones; elegir el almacenamiento definitivo."
+      "objetivo": "Sección 013 y sus secciones linderas (calculadas solas con las manzanas): bordes entre secciones, peso con varias secciones y velocidad; base para elegir el almacenamiento definitivo (R2)."
     },
     {
       "etapa": "5-ciudad",

@@ -31,6 +31,18 @@ def pedir(url, intentos=3, espera=20, timeout=120):
     raise RuntimeError(f"No se pudo abrir {url}: {ult}")
 
 
+def cabeceras(url):
+    """Fecha y tamaño reales del archivo en el CDN (pedido HEAD: no baja nada). La fecha del catálogo es la de los
+    metadatos del recurso y puede no coincidir con la del archivo publicado."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD")
+        with urllib.request.urlopen(req, timeout=30) as r:
+            h = r.headers
+            return {"last_modified": h.get("Last-Modified"), "bytes": int(h["Content-Length"]) if h.get("Content-Length") else None, "etag": h.get("ETag")}
+    except Exception as e:  # noqa: BLE001
+        return {"error": str(e)[:120]}
+
+
 def paquete_ckan(base, pid):
     """Devuelve (metadatos, recursos) del conjunto con la API CKAN, o None si no responde."""
     try:
@@ -131,6 +143,10 @@ def main():
                 info, via = ({"titulo": None, "licencia": None}, []), "sin-catalogo"
                 print(f"  [html] {e}", flush=True)
         meta, recursos = info
+        for x in recursos:  # fechas reales de cada archivo del conjunto (un HEAD por recurso, con pausa)
+            if x.get("url", "").startswith("http"):
+                x["cdn"] = cabeceras(x["url"])
+                time.sleep(0.5)
         rec = {"url": t["url"], "nombre": t["url"].rsplit("/", 1)[-1], "formato": t["url"].rsplit(".", 1)[-1], "modificado": ""} if t.get("url") else elegir(recursos, t.get("elegir", {}))
         if t.get("url"):  # recurso fijo: tomar la fecha del inventario si figura
             for x in recursos:

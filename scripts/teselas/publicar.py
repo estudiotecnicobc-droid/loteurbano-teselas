@@ -4,10 +4,11 @@
 Copia <trabajo>/pmtiles/*.pmtiles a la carpeta de salida (por defecto salida/, que el workflow sube como release
 «ultima» del repositorio público loteurbano-teselas) con un manifiesto público (alcance, fuentes, licencias,
 fechas y hashes; sin resultados del motor) y guarda el detalle completo de la corrida en teselas/ultima-corrida.json.
-Si el total pasa el tope (20 MB por defecto) no copia los PMTiles al repositorio: quedan solo como artefacto de la
-corrida y hay que pasar a un almacenamiento externo (ver teselas/README.md).
+Si el total pasa el tope (20 MB por defecto) no toca la release (sigue la corrida anterior, la que lee la vista previa).
+Aparte, si la verificación pasó, deja siempre los PMTiles y el manifiesto en salida-r2/ para Cloudflare R2, que no
+tiene ese tope (el paso 6 del workflow los sube cuando están cargadas las claves).
 
-Uso: python3 scripts/teselas/publicar.py --trabajo trabajo/teselas [--destino salida] [--tope-mb 20]
+Uso: python3 scripts/teselas/publicar.py --trabajo trabajo/teselas [--destino salida] [--destino-r2 salida-r2] [--tope-mb 20]
 """
 import argparse, json, os, shutil, sys
 from datetime import datetime, timezone
@@ -22,6 +23,7 @@ def main():
     ap.add_argument("--trabajo", default="trabajo/teselas")
     ap.add_argument("--tope-mb", type=float, default=20)
     ap.add_argument("--destino", default=os.path.join(RAIZ, "salida"))
+    ap.add_argument("--destino-r2", default=os.path.join(RAIZ, "salida-r2"))
     ap.add_argument("--corrida", default=os.environ.get("GITHUB_RUN_ID", "local"))
     a = ap.parse_args()
     cargar = lambda n: json.load(open(os.path.join(a.trabajo, n), encoding="utf-8")) if os.path.exists(os.path.join(a.trabajo, n)) else {}  # noqa: E731
@@ -48,10 +50,18 @@ def main():
     }
     if en_repo:
         json.dump(manifiesto, open(os.path.join(destino, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    para_r2 = bool(archivos) and not verif.get("fallas")
+    if para_r2:
+        d2 = os.path.abspath(a.destino_r2)
+        shutil.rmtree(d2, ignore_errors=True)
+        os.makedirs(d2, exist_ok=True)
+        for n in archivos:
+            shutil.copy2(os.path.join(pm, n), os.path.join(d2, n))
+        json.dump(manifiesto, open(os.path.join(d2, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     sin_rutas = {t: {k: v for k, v in e.items() if k != "archivo"} for t, e in temas.items()}
-    json.dump({"manifiesto": manifiesto, "en_repositorio": en_repo, "total_mb": round(total / 1e6, 2), "fuentes": sin_rutas, "reporte": reporte, "verificacion": verif},
+    json.dump({"manifiesto": manifiesto, "en_repositorio": en_repo, "para_r2": para_r2, "total_mb": round(total / 1e6, 2), "fuentes": sin_rutas, "reporte": reporte, "verificacion": verif},
               open(os.path.join(RAIZ, "teselas", "ultima-corrida.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"[publicar] {len(archivos)} archivos, {total / 1e6:.2f} MB → {destino if en_repo else 'solo artefacto (pasa el tope o hubo fallas)'}", flush=True)
+    print(f"[publicar] {len(archivos)} archivos, {total / 1e6:.2f} MB → release: {'sí' if en_repo else 'no (pasa el tope o hubo fallas)'} · R2: {'listo' if para_r2 else 'no'}", flush=True)
     sys.exit(0)
 
 

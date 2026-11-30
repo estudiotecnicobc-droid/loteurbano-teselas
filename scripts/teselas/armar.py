@@ -89,12 +89,17 @@ def clave_manzana(props):
 
 # ───────── alcance ─────────
 def leer_alcance(lista):
-    """Devuelve (prefijos de manzana o sección, lotes foco, ciudad completa, radios).
+    """Devuelve (prefijos de manzana o sección, lotes foco, ciudad completa, radios, secciones con linderas).
 
-    «SSS-MMM-PPP@250» = el lote, su manzana y todas las manzanas a menos de 250 m del lote (inmediaciones)."""
-    prefijos, focos, todo, radios = set(), set(), False, {}
+    «SSS-MMM-PPP@250» = el lote, su manzana y todas las manzanas a menos de 250 m del lote (inmediaciones).
+    «SSS+» = la sección y sus secciones linderas (se calculan con las manzanas)."""
+    prefijos, focos, todo, radios, linderas = set(), set(), False, {}, set()
     for e in lista:
         e = str(e).strip().upper()
+        if e.endswith("+") and _pad(e[:-1].strip()) and "-" not in e:
+            linderas.add(_pad(e[:-1].strip()))
+            prefijos.add(_pad(e[:-1].strip()))
+            continue
         if "@" in e and not e.startswith("("):
             lote, _, metros = e.partition("@")
             s = normalizar_smp(lote.strip())
@@ -122,7 +127,7 @@ def leer_alcance(lista):
             prefijos.add(_pad(e))
         else:
             raise SystemExit(f"Alcance no reconocido: «{e}»")
-    return prefijos, focos, todo, radios
+    return prefijos, focos, todo, radios, linderas
 
 
 def ampliar_por_radio(rutas, radios, prefijos):
@@ -159,6 +164,92 @@ def ampliar_por_radio(rutas, radios, prefijos):
         d["manzanas"] = sorted(set(d["manzanas"]))
         print(f"[alcance] radio {d['radio_m']:.0f} m: {len(d['manzanas'])} manzanas", flush=True)
     return detalle
+
+
+def ampliar_linderas(rutas, secciones, prefijos, margen_m=40):
+    """«SSS+» = la sección y todas las secciones con alguna manzana a menos de margen_m metros (cruzando la calle).
+
+    Se calcula con el conjunto de Manzanas: no hace falta el plano de secciones. Devuelve el detalle por sección."""
+    if not secciones or "manzanas" not in rutas or shape is None:
+        return {}
+    from shapely import STRtree
+    from shapely.ops import unary_union
+    grados = margen_m / 111000
+    geoms, secs = [], []
+    for f in recorrer(rutas["manzanas"]):
+        sm = clave_manzana(f.get("properties") or {})
+        if not sm or not f.get("geometry"):
+            continue
+        try:
+            g = shape(f["geometry"])
+            g = g if g.is_valid else make_valid(g)
+        except Exception:  # noqa: BLE001
+            continue
+        geoms.append(g)
+        secs.append(sm[:3])
+    arbol = STRtree(geoms)
+    detalle = {}
+    for s in sorted(secciones):
+        propias = [g for g, x in zip(geoms, secs) if x == s]
+        if not propias:
+            detalle[s] = {"linderas": [], "aviso": "sección sin manzanas"}
+            continue
+        zona = unary_union(propias).buffer(grados)
+        linderas = sorted({secs[i] for i in arbol.query(zona, predicate="intersects")} - {s})
+        prefijos.update([s, *linderas])
+        detalle[s] = {"margen_m": margen_m, "linderas": linderas}
+        print(f"[alcance] sección {s}: linderas {', '.join(linderas) or '(ninguna)'}", flush=True)
+    return detalle
+
+
+class Ubicador:
+    """Busca la parcela que contiene un edificio del Tejido cuando su SMP no está en Parcelas (subdivisiones o
+    renumeraciones posteriores al relevamiento, o volúmenes sin SMP). Toma el punto interior del volumen; si cae en el
+    borde, la parcela que se lleva más de la mitad de su superficie."""
+
+    def __init__(self, parcelas):
+        self.ok = shape is not None and bool(parcelas)
+        if not self.ok:
+            return
+        from shapely import STRtree
+        self.smp = [k for k, _, _ in parcelas]
+        self.geoms = [shape(g) for _, _, g in parcelas]
+        self.arbol = STRtree(self.geoms)
+        xs = [b for g in self.geoms for b in (g.bounds[0], g.bounds[2])]
+        ys = [b for g in self.geoms for b in (g.bounds[1], g.bounds[3])]
+        self.caja = (min(xs), min(ys), max(xs), max(ys))
+
+    def en_caja(self, g):
+        if not self.ok or not g or not g.get("coordinates"):
+            return False
+        def puntos(c):
+            if isinstance(c[0], (int, float)):
+                yield c
+            else:
+                for x in c:
+                    yield from puntos(x)
+        for x, y in puntos(g["coordinates"]):
+            return self.caja[0] <= x <= self.caja[2] and self.caja[1] <= y <= self.caja[3]
+        return False
+
+    def parcela_de(self, g):
+        if not self.ok:
+            return None
+        try:
+            v = shape(g)
+            punto = v.representative_point()
+        except Exception:  # noqa: BLE001
+            return None
+        dentro = [i for i in self.arbol.query(punto, predicate="intersects")]
+        if len(dentro) == 1:
+            return self.smp[dentro[0]]
+        area = v.area or 0
+        mejor, mejor_a = None, 0.0
+        for i in (dentro or self.arbol.query(v, predicate="intersects")):
+            a = self.geoms[i].intersection(v).area
+            if a > mejor_a:
+                mejor, mejor_a = i, a
+        return self.smp[mejor] if mejor is not None and area and mejor_a / area > 0.5 else None
 
 
 def en_alcance(clave, prefijos, todo):
@@ -297,7 +388,7 @@ def esquema(ruta, n=3000):
 def armar(trabajo, alcance_json, entradas, tippecanoe):
     cfg = json.load(open(os.path.join(AQUI, "fuentes.json"), encoding="utf-8"))
     alc = json.load(open(alcance_json, encoding="utf-8"))
-    prefijos, focos, todo, radios = leer_alcance(alc["alcance"])
+    prefijos, focos, todo, radios, linderas = leer_alcance(alc["alcance"])
     geo = os.path.join(trabajo, "geo")
     os.makedirs(geo, exist_ok=True)
     rutas = {}
@@ -317,6 +408,8 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
 
     if radios:
         rep["radios"] = ampliar_por_radio(rutas, radios, prefijos)
+    if linderas:
+        rep["linderas"] = ampliar_linderas(rutas, linderas, prefijos)
 
     # Código Urbanístico por parcela (solo atributos; se une a las parcelas)
     cu, cu_dup, e_cu = {}, 0, est()
@@ -338,10 +431,34 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
         e_cu["duplicados"] = cu_dup
         rep["temas"]["codigo"] = {**e_cu, "campos": esquema(rutas["codigo"])}
 
+    # Parcelas del alcance (se leen primero: los edificios que no cruzan por SMP se ubican por posición)
+    parcelas, vistas, e_pa, por_sec = [], set(), est(), defaultdict(Counter)
+    if "parcelas" in rutas:
+        t = cfg["temas"]["parcelas"]
+        for f in recorrer(rutas["parcelas"]):
+            e_pa["leidos"] += 1
+            p = f.get("properties") or {}
+            k = clave_parcela(p)
+            if not k:
+                e_pa["sin_smp"] += 1
+                continue
+            if not en_alcance(k, prefijos, todo):
+                continue
+            g = geometria(f.get("geometry"), e_pa)
+            if g is None:
+                continue
+            if not caja_ok(g):
+                e_pa["fuera_de_caba"] += 1
+                continue
+            if k in vistas:
+                e_pa["smp_repetido"] += 1
+            parcelas.append((k, elegir_campos(p, t.get("campos"), "p_", excluir=("smp",)), g))
+            vistas.add(k)
+    ubicar = Ubicador(parcelas)
+
     # Tejido: edificios existentes (uno o varios volúmenes por parcela)
-    con_tejido, e_te = Counter(), est()
+    con_tejido, e_te, reasignados = Counter(), est(), []
     if "tejido" in rutas:
-        t = cfg["temas"]["tejido"]
         with open(os.path.join(geo, "tejido.geojsonl"), "w", encoding="utf-8") as sal:
             for f in recorrer(rutas["tejido"]):
                 e_te["leidos"] += 1
@@ -349,8 +466,9 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
                 k = clave_parcela(p)
                 if not k:
                     e_te["sin_smp"] += 1
-                    continue
-                if not en_alcance(k, prefijos, todo):
+                    if not ubicar.en_caja(f.get("geometry")):
+                        continue  # sin SMP y lejos del alcance
+                elif not en_alcance(k, prefijos, todo):
                     continue
                 try:
                     h = float(str(_campo(p, "altura") or "").replace(",", "."))
@@ -365,40 +483,38 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
                 if not caja_ok(g):
                     e_te["fuera_de_caba"] += 1
                     continue
+                extra = {}
+                if k not in vistas:  # SMP que no está en Parcelas (subdivisión, renumeración) o sin SMP: por posición
+                    nuevo = ubicar.parcela_de(g)
+                    if nuevo:
+                        e_te["por_posicion" if k else "sin_smp_por_posicion"] += 1
+                        if k:
+                            extra["smp_tejido"] = k
+                            reasignados.append((k, nuevo))
+                        extra["ubicado"] = 1
+                        k = nuevo
+                    elif not k:
+                        continue
+                    else:
+                        e_te["sin_parcela"] += 1
                 cons = 1 if str(_campo(p, "consolidad", "consolidado") or "") in ("1", "1.0", "True", "true", "S", "SI") else 0
-                sal.write(json.dumps({"type": "Feature", "properties": {"smp": k, "altura": round(h, 2), "consolidado": cons, **({"foco": 1} if k in focos else {})}, "geometry": g}, ensure_ascii=False) + "\n")
+                sal.write(json.dumps({"type": "Feature", "properties": {"smp": k, "altura": round(h, 2), "consolidado": cons, **extra, **({"foco": 1} if k in focos else {})}, "geometry": g}, ensure_ascii=False) + "\n")
                 e_te["en_alcance"] += 1
                 con_tejido[k] += 1
-        rep["temas"]["tejido"] = {**e_te, "parcelas_con_edificio": len(con_tejido), "campos": esquema(rutas["tejido"])}
+        pares = Counter(reasignados)
+        rep["temas"]["tejido"] = {**e_te, "parcelas_con_edificio": len(set(con_tejido) & vistas),
+                                  "reasignados_lista": [{"smp_tejido": a, "smp_parcela": b, "volumenes": n} for (a, b), n in sorted(pares.items())][:200],
+                                  "campos": esquema(rutas["tejido"])}
 
     # Parcelas, con el Código Urbanístico unido
-    vistas, e_pa, por_sec = set(), est(), defaultdict(Counter)
     if "parcelas" in rutas:
-        t = cfg["temas"]["parcelas"]
         with open(os.path.join(geo, "parcelas.geojsonl"), "w", encoding="utf-8") as sal:
-            for f in recorrer(rutas["parcelas"]):
-                e_pa["leidos"] += 1
-                p = f.get("properties") or {}
-                k = clave_parcela(p)
-                if not k:
-                    e_pa["sin_smp"] += 1
-                    continue
-                if not en_alcance(k, prefijos, todo):
-                    continue
-                g = geometria(f.get("geometry"), e_pa)
-                if g is None:
-                    continue
-                if not caja_ok(g):
-                    e_pa["fuera_de_caba"] += 1
-                    continue
-                if k in vistas:
-                    e_pa["smp_repetido"] += 1
-                props = {"smp": k, "s": k[:3], "sm": k[:7], **elegir_campos(p, t.get("campos"), "p_", excluir=("smp",)), **cu.get(k, {}),
+            for k, campos_p, g in parcelas:
+                props = {"smp": k, "s": k[:3], "sm": k[:7], **campos_p, **cu.get(k, {}),
                          "con_cu": 1 if k in cu else 0, "con_tejido": 1 if k in con_tejido else 0}
                 if k in focos:
                     props["foco"] = 1
                 sal.write(json.dumps({"type": "Feature", "properties": props, "geometry": g}, ensure_ascii=False) + "\n")
-                vistas.add(k)
                 e_pa["en_alcance"] += 1
                 s = por_sec[k[:3]]
                 s["parcelas"] += 1

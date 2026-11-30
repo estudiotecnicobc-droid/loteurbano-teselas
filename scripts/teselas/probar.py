@@ -29,6 +29,7 @@ def main():
         ({"smp": "013-018-001"}, cuadro(x0, y0 + 0.001)),                # otra manzana: fuera del alcance
         ({"smp": ""}, cuadro(x0, y0)),                                   # sin SMP
         ({"smp": "013-017-099"}, cuadro(100000.0, 200000.0)),            # coordenadas sin reproyectar
+        ({"smp": "013-017-026A"}, cuadro(x0 + 0.0004, y0)),              # subdivisión posterior al Tejido
     ])
     escribir(os.path.join(ent, "codigo.geojsonl"), [
         ({"smp": "013-017-021", "uni_edif_1": 17.2, "dist_1_esp": "APH 1", "gid": 99, "plano_l_ob": "x" * 200}, None),
@@ -40,8 +41,14 @@ def main():
         ({"smp": "013-017-021", "altura": "9.5", "consolidad": "1"}, cuadro(x0, y0, 0.0001)),
         ({"smp": "013-017-021", "altura": 3}, cuadro(x0 + 0.0001, y0, 0.0001)),
         ({"smp": "013-017-022", "altura": 0}, cuadro(x0 + 0.0002, y0)),  # sin altura
+        ({"smp": "013-017-026", "altura": 12}, cuadro(x0 + 0.00045, y0 + 0.00005, 0.0001)),  # SMP viejo: cae en 026A
+        ({"altura": 6}, cuadro(x0 + 0.00025, y0 + 0.00005, 0.0001)),     # sin SMP: cae en 022
+        ({"smp": "013-017-077", "altura": 4}, cuadro(x0, y0 + 0.0005, 0.0001)),  # sin parcela debajo
+        ({"altura": 6}, cuadro(x0 + 0.05, y0 + 0.05, 0.0001)),           # sin SMP y lejos: se descarta
     ])
-    escribir(os.path.join(ent, "manzanas.geojsonl"), [({"sm": "13-17"}, cuadro(x0, y0, 0.001)), ({"sm": "013-018"}, cuadro(x0, y0 + 0.001, 0.001))])
+    escribir(os.path.join(ent, "manzanas.geojsonl"), [({"sm": "13-17"}, cuadro(x0, y0, 0.001)), ({"sm": "013-018"}, cuadro(x0, y0 + 0.001, 0.001)),
+                                                     ({"sm": "014-001"}, cuadro(x0 + 0.00125, y0, 0.001)),    # sección lindera, cruzando la calle (≈ 25 m)
+                                                     ({"sm": "015-001"}, cuadro(x0 + 0.02, y0, 0.001))])      # lejos: no es lindera
     alc = os.path.join(tmp, "alcance.json")
     json.dump({"etapa": "prueba", "alcance": ["013-017-021"]}, open(alc, "w"))
     # avance de prueba: no tocar el del repositorio
@@ -59,9 +66,25 @@ def main():
                 os.remove(ruta)
     pa, cu, te, mz = (rep["temas"][k] for k in ("parcelas", "codigo", "tejido", "manzanas"))
     parcelas = [json.loads(l) for l in open(os.path.join(trab, "geo", "parcelas.geojsonl"))]
+    tejido = [json.loads(l)["properties"] for l in open(os.path.join(trab, "geo", "tejido.geojsonl"))]
+    p026a = next(p for p in parcelas if p["properties"]["smp"] == "013-017-026A")["properties"]
+    # segunda corrida: sección con linderas
+    json.dump({"etapa": "prueba-linderas", "alcance": ["013+"]}, open(alc, "w"))
+    trab2 = os.path.join(tmp, "trab2")
+    try:
+        r2 = subprocess.run([sys.executable, os.path.join(AQUI, "armar.py"), "--trabajo", trab2, "--alcance", alc, "--entrada-geojsonl", ent], capture_output=True, text=True)
+        print(r2.stdout, r2.stderr)
+        rep2 = json.load(open(os.path.join(trab2, "reporte.json")))
+    finally:
+        for n in ("avance.json", "AVANCE.md"):
+            ruta = os.path.join(RAIZ, "teselas", n)
+            if n in respaldo:
+                open(ruta, "w", encoding="utf-8").write(respaldo[n])
+            elif os.path.exists(ruta):
+                os.remove(ruta)
     foco = next(p for p in parcelas if p["properties"]["smp"] == "013-017-021")["properties"]
     chequeos = {
-        "3 parcelas en la manzana": pa["en_alcance"] == 3,
+        "4 parcelas en la manzana": pa["en_alcance"] == 4,
         "SMP corto normalizado y lote marcado": foco.get("foco") == 1,
         "Código unido al lote": foco.get("cu_uni_edif_1") == 17.2 and foco.get("cu_dist_1_esp") == "APH 1" and foco.get("con_cu") == 1,
         "campos fuera de la lista excluidos": "cu_gid" not in foco,
@@ -71,12 +94,40 @@ def main():
         "moño corregido": pa["invalidas_corregidas"] == 1,
         "sin SMP contado": pa["sin_smp"] == 1,
         "fuera de la Ciudad detectado": pa["fuera_de_caba"] == 1 and any("fuera de la Ciudad" in a for a in rep["avisos"]),
-        "lote sin Código listado": pa["sin_codigo"] == 1,
+        "lotes sin Código listados": pa["sin_codigo"] == 2,
         "Código sin parcela listado": pa["codigo_sin_parcela"] == ["013-017-050"],
-        "dos volúmenes del lote y uno sin altura": te["en_alcance"] == 2 and te["sin_altura"] == 1 and foco["con_tejido"] == 1,
+        "dos volúmenes del lote y uno sin altura": sum(1 for t in tejido if t["smp"] == "013-017-021") == 2 and te["sin_altura"] == 1 and foco["con_tejido"] == 1,
+        "SMP viejo del Tejido ubicado en la subdivisión": te["por_posicion"] == 1 and p026a["con_tejido"] == 1 and any(t.get("smp_tejido") == "013-017-026" and t["smp"] == "013-017-026A" for t in tejido),
+        "volumen sin SMP ubicado por posición": te["sin_smp_por_posicion"] == 1 and any(t["smp"] == "013-017-022" and t.get("ubicado") == 1 for t in tejido),
+        "volumen sin parcela debajo contado y listado": te["sin_parcela"] == 1 and pa["tejido_sin_parcela"] == ["013-017-077"],
+        "volumen sin SMP lejos descartado": te["en_alcance"] == 5,
+        "reasignación listada": te["reasignados_lista"] == [{"smp_tejido": "013-017-026", "smp_parcela": "013-017-026A", "volumenes": 1}],
+        "sección lindera calculada con las manzanas": rep2.get("linderas", {}).get("013", {}).get("linderas") == ["014"] and rep2["temas"]["manzanas"]["en_alcance"] == 3,
         "manzana en alcance": mz["en_alcance"] == 1,
         "esquema con muestras": "SMP" in pa["campos"],
     }
+    # relevamiento de la Ciudad (relevar.py) con un Código que trae geometría
+    ent3, rep_dir = os.path.join(tmp, "ent3"), os.path.join(tmp, "relev")
+    shutil.copytree(ent, ent3)
+    corrido = {"type": "Polygon", "coordinates": [[[x0 + 0.0003, y0], [x0 + 0.0005, y0], [x0 + 0.0005, y0 + 0.0002], [x0 + 0.0003, y0 + 0.0002], [x0 + 0.0003, y0]]]}
+    escribir(os.path.join(ent3, "codigo.geojsonl"), [
+        ({"smp1": "013-017-021", "uni_edif_1": 17.2}, cuadro(x0, y0)),   # igual
+        ({"smp1": "013-017-022"}, corrido),                               # corrida a la mitad y sin U.E.
+        ({"smp1": "013-017-050", "uni_edif_1": 22.8}, cuadro(x0 + 0.0006, y0)),  # nueva en 2025
+    ])
+    r3 = subprocess.run([sys.executable, os.path.join(AQUI, "relevar.py"), "--trabajo", os.path.join(tmp, "trab3"), "--entrada-geojsonl", ent3, "--salida-repo", rep_dir],
+                        capture_output=True, text=True)
+    print(r3.stdout, r3.stderr)
+    rl = json.load(open(os.path.join(rep_dir, "relevamiento.json"))) if r3.returncode == 0 else {"total": {}}
+    tt = rl["total"]
+    chequeos.update({
+        "relevamiento: solo en 2019 y solo en 2025": tt.get("solo_2019") == 4 and tt.get("solo_2025") == 1,
+        "relevamiento: forma distinta detectada": tt.get("geometria_distinta") == 1 and tt.get("geometria_muy_distinta") == 1 and tt.get("geometria_comparada") == 2,
+        "relevamiento: Código sin U.E.": tt.get("codigo_sin_ue") == 1,
+        "relevamiento: edificios ubicados por posición": tt.get("vol_ubicados_por_posicion") == 2 and tt.get("vol_sin_resolver") == 2,
+        "relevamiento: manzanas sin parcelas y parcela fuera de su manzana": tt.get("manzanas_sin_parcelas") == 2 and tt.get("parcela_fuera_de_su_manzana") == 1,
+        "relevamiento: RELEVAMIENTO.md": os.path.exists(os.path.join(rep_dir, "RELEVAMIENTO.md")),
+    })
     mal = [k for k, v in chequeos.items() if not v]
     for k, v in chequeos.items():
         print(("ok   " if v else "FALLA") + " " + k)
