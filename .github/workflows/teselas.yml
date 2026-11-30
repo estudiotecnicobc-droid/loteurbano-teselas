@@ -10,6 +10,7 @@ on:
     paths:
       - teselas/alcance.json
       - scripts/teselas/**
+      - "!scripts/teselas/relevar.py" # el relevamiento tiene su propio workflow
       - .github/workflows/teselas.yml
   workflow_dispatch:
 

@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - scripts/teselas/relevar.py
+      - teselas/relevamiento-pedido.txt # cambiar este archivo vuelve a correr el relevamiento
       - .github/workflows/relevamiento.yml
   workflow_dispatch:
 
