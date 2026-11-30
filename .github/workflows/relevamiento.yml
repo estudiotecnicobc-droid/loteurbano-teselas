@@ -1,7 +1,8 @@
 # Relevamiento de la Ciudad completa: diagnóstico de las 99 secciones con los archivos de BA Data, sin generar teselas
 # ni tocar la release «ultima» ni R2. Deja teselas/RELEVAMIENTO.md y teselas/relevamiento.json en el repositorio y las
 # listas completas (CSV) como artefacto. Repositorio público: GitHub Actions no consume minutos de la cuenta.
-# Comparte la caché semanal de descargas y el turno con «Teselas»: nunca bajan los archivos dos corridas a la vez.
+# Comparte la caché semanal de descargas con «Teselas» (turno propio: GitHub cancela una corrida pendiente si entra otra
+# del mismo grupo). Si la caché de la semana todavía no existe, conviene no lanzarlo junto con una corrida de teselas.
 name: Relevamiento
 
 on:
@@ -17,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: teselas
+  group: relevamiento
   cancel-in-progress: false
 
 jobs:
@@ -40,7 +41,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq gdal-bin
-          pip install --quiet shapely
+          pip install --quiet shapely pyproj
           ogr2ogr --version
       - name: 0. Prueba con datos sintéticos (sin Tippecanoe)
         run: python3 scripts/teselas/probar.py

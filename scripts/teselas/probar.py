@@ -30,6 +30,7 @@ def main():
         ({"smp": ""}, cuadro(x0, y0)),                                   # sin SMP
         ({"smp": "013-017-099"}, cuadro(100000.0, 200000.0)),            # coordenadas sin reproyectar
         ({"smp": "013-017-026A"}, cuadro(x0 + 0.0004, y0)),              # subdivisión posterior al Tejido
+        ({"smp": "13-19a-2"}, cuadro(x0, y0 + 0.0015)),                  # manzana con letra (fuera del alcance del lote)
     ])
     escribir(os.path.join(ent, "codigo.geojsonl"), [
         ({"smp": "013-017-021", "uni_edif_1": 17.2, "dist_1_esp": "APH 1", "gid": 99, "plano_l_ob": "x" * 200}, None),
@@ -48,7 +49,8 @@ def main():
     ])
     escribir(os.path.join(ent, "manzanas.geojsonl"), [({"sm": "13-17"}, cuadro(x0, y0, 0.001)), ({"sm": "013-018"}, cuadro(x0, y0 + 0.001, 0.001)),
                                                      ({"sm": "014-001"}, cuadro(x0 + 0.00125, y0, 0.001)),    # sección lindera, cruzando la calle (≈ 25 m)
-                                                     ({"sm": "015-001"}, cuadro(x0 + 0.02, y0, 0.001))])      # lejos: no es lindera
+                                                     ({"sm": "015-001"}, cuadro(x0 + 0.02, y0, 0.001)),       # lejos: no es lindera
+                                                     ({"sm": "013 - 019A"}, cuadro(x0, y0 + 0.0014, 0.001))])  # manzana con letra
     alc = os.path.join(tmp, "alcance.json")
     json.dump({"etapa": "prueba", "alcance": ["013-017-021"]}, open(alc, "w"))
     # avance de prueba: no tocar el del repositorio
@@ -75,6 +77,7 @@ def main():
         r2 = subprocess.run([sys.executable, os.path.join(AQUI, "armar.py"), "--trabajo", trab2, "--alcance", alc, "--entrada-geojsonl", ent], capture_output=True, text=True)
         print(r2.stdout, r2.stderr)
         rep2 = json.load(open(os.path.join(trab2, "reporte.json")))
+        p_letra = [json.loads(l)["properties"] for l in open(os.path.join(trab2, "geo", "parcelas.geojsonl")) if "019A" in l]
     finally:
         for n in ("avance.json", "AVANCE.md"):
             ruta = os.path.join(RAIZ, "teselas", n)
@@ -102,7 +105,8 @@ def main():
         "volumen sin parcela debajo contado y listado": te["sin_parcela"] == 1 and pa["tejido_sin_parcela"] == ["013-017-077"],
         "volumen sin SMP lejos descartado": te["en_alcance"] == 5,
         "reasignación listada": te["reasignados_lista"] == [{"smp_tejido": "013-017-026", "smp_parcela": "013-017-026A", "volumenes": 1}],
-        "sección lindera calculada con las manzanas": rep2.get("linderas", {}).get("013", {}).get("linderas") == ["014"] and rep2["temas"]["manzanas"]["en_alcance"] == 3,
+        "manzana con letra («013-019A»)": [x.get("sm") for x in p_letra] == ["013-019A"],
+        "sección lindera calculada con las manzanas": rep2.get("linderas", {}).get("013", {}).get("linderas") == ["014"] and rep2["temas"]["manzanas"]["en_alcance"] == 4,
         "manzana en alcance": mz["en_alcance"] == 1,
         "esquema con muestras": "SMP" in pa["campos"],
     }
@@ -121,11 +125,12 @@ def main():
     rl = json.load(open(os.path.join(rep_dir, "relevamiento.json"))) if r3.returncode == 0 else {"total": {}}
     tt = rl["total"]
     chequeos.update({
-        "relevamiento: solo en 2019 y solo en 2025": tt.get("solo_2019") == 4 and tt.get("solo_2025") == 1,
+        "relevamiento: solo en 2019 y solo en 2025": tt.get("solo_2019") == 5 and tt.get("solo_2025") == 1,
         "relevamiento: forma distinta detectada": tt.get("geometria_distinta") == 1 and tt.get("geometria_muy_distinta") == 1 and tt.get("geometria_comparada") == 2,
         "relevamiento: Código sin U.E.": tt.get("codigo_sin_ue") == 1,
         "relevamiento: edificios ubicados por posición": tt.get("vol_ubicados_por_posicion") == 2 and tt.get("vol_sin_resolver") == 2,
-        "relevamiento: manzanas sin parcelas y parcela fuera de su manzana": tt.get("manzanas_sin_parcelas") == 2 and tt.get("parcela_fuera_de_su_manzana") == 1,
+        "relevamiento: manzanas sin parcelas y parcela fuera de su manzana": tt.get("manzanas_sin_parcelas") == 2 and tt.get("parcela_fuera_de_su_manzana") == 1 and tt.get("parcela_sin_manzana", 0) == 0,
+        "relevamiento: coordenadas del Código controladas": rl.get("forma_comparable") is True and rl.get("coordenadas_codigo", {}).get("resultado") == "coinciden",
         "relevamiento: RELEVAMIENTO.md": os.path.exists(os.path.join(rep_dir, "RELEVAMIENTO.md")),
     })
     mal = [k for k, v in chequeos.items() if not v]

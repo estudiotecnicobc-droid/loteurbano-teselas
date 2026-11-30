@@ -47,6 +47,11 @@ def normalizar_smp(v):
     return "-".join(p) if all(p) else None
 
 
+def manzana_de(smp):
+    """«013-017-021» → «013-017»; «001-018B-014» → «001-018B» (no cortar por cantidad de caracteres: hay manzanas con letra)."""
+    return smp.rsplit("-", 1)[0]
+
+
 def normalizar_sm(v):
     partes = re.split(r"[-/ ]+", str(v or "").strip().upper())
     if len(partes) < 2:
@@ -110,7 +115,7 @@ def leer_alcance(lista):
             if not s or not 0 < r <= 2000:
                 raise SystemExit(f"Alcance no reconocido: «{e}» (formato SSS-MMM-PPP@metros, hasta 2000 m)")
             focos.add(s)
-            prefijos.add(s[:7])
+            prefijos.add(manzana_de(s))
             radios[s] = r
             continue
         if e == "*":
@@ -120,7 +125,7 @@ def leer_alcance(lista):
         elif normalizar_smp(e):
             s = normalizar_smp(e)
             focos.add(s)
-            prefijos.add(s[:7])  # la manzana entera del lote
+            prefijos.add(manzana_de(s))  # la manzana entera del lote
         elif normalizar_sm(e) and e.count("-") == 1:
             prefijos.add(normalizar_sm(e))
         elif _pad(e):
@@ -510,7 +515,7 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
     if "parcelas" in rutas:
         with open(os.path.join(geo, "parcelas.geojsonl"), "w", encoding="utf-8") as sal:
             for k, campos_p, g in parcelas:
-                props = {"smp": k, "s": k[:3], "sm": k[:7], **campos_p, **cu.get(k, {}),
+                props = {"smp": k, "s": k[:3], "sm": manzana_de(k), **campos_p, **cu.get(k, {}),
                          "con_cu": 1 if k in cu else 0, "con_tejido": 1 if k in con_tejido else 0}
                 if k in focos:
                     props["foco"] = 1

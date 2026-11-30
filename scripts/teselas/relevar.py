@@ -24,7 +24,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 sys.path.insert(0, AQUI)
 import armar  # noqa: E402
-from armar import clave_parcela, clave_manzana, recorrer, _campo  # noqa: E402
+from armar import clave_parcela, clave_manzana, manzana_de, recorrer, _campo  # noqa: E402
 
 import shapely  # noqa: E402
 from shapely.geometry import shape  # noqa: E402
@@ -95,6 +95,91 @@ def iou_por_pares(a, b):
     return out
 
 
+# Sistemas de coordenadas que usa el GCBA (o que pueden venir mal declarados en un SHP).
+CANDIDATOS = {
+    "como está (ya en lon/lat)": None,
+    "lon/lat con ejes invertidos": "invertir",
+    "EPSG:9498 POSGAR 2007 / CABA 2019": "EPSG:9498",
+    "Gauss-Krüger BA (USIG)": "+proj=tmerc +lat_0=-34.6297166 +lon_0=-58.4627 +k=1 +x_0=100000 +y_0=100000 +ellps=intl +units=m +no_defs",
+    "EPSG:22185 POSGAR 94 / Argentina 5": "EPSG:22185",
+    "EPSG:5347 POSGAR 2007 / Argentina 5": "EPSG:5347",
+    "EPSG:22195 Campo Inchauspe / Argentina 5": "EPSG:22195",
+    "EPSG:3857 Web Mercator": "EPSG:3857",
+}
+
+
+def caja(geoms):
+    b = shapely.bounds([g for g in geoms if g is not None])
+    return [round(float(b[:, 0].min()), 4), round(float(b[:, 1].min()), 4), round(float(b[:, 2].max()), 4), round(float(b[:, 3].max()), 4)] if len(b) else None
+
+
+def transformar(geoms, crs):
+    if crs is None:
+        return list(geoms)
+    if crs == "invertir":
+        return list(shapely.transform(geoms, lambda c: c[:, ::-1]))
+    from pyproj import Transformer
+    t = Transformer.from_crs(crs, "EPSG:4326", always_xy=True)
+    return list(shapely.transform(geoms, lambda c: __import__("numpy").column_stack(t.transform(c[:, 0], c[:, 1]))))
+
+
+def mediana(v):
+    v = sorted(x for x in v if x == x)
+    return v[len(v) // 2] if v else float("nan")
+
+
+def revisar_coordenadas_codigo(p19, c25, fuentes, trabajo, est):
+    """Compara una muestra de geometrías del Código con Parcelas. Si no coinciden (IoU mediana < 0,8), vuelve a leer el
+    archivo del Código sin reproyectar y prueba los sistemas de coordenadas de CANDIDATOS; si alguno coincide, pasa
+    todo el Código a ese sistema. Devuelve el diagnóstico y el Código (corregido o no)."""
+    pares = [k for k in sorted(set(p19) & set(c25)) if p19[k] is not None and c25[k] is not None]
+    paso = max(1, len(pares) // 400)
+    muestra = pares[::paso][:400]
+    diag = {"muestra": len(muestra), "caja_parcelas": caja(p19[k] for k in muestra), "caja_codigo": caja(c25[k] for k in muestra)}
+    if not muestra:
+        return diag, c25
+    diag["iou_mediana"] = round(mediana(iou_por_pares([p19[k] for k in muestra], [c25[k] for k in muestra])), 3)
+    if diag["iou_mediana"] >= 0.8:
+        diag["resultado"] = "coinciden"
+        return diag, c25
+    origen = (fuentes.get("codigo") or {}).get("archivo")
+    if not origen:
+        diag["resultado"] = "no coinciden; sin archivo de origen para reintentar"
+        return diag, c25
+    import subprocess
+    datos = armar.desde_zip(origen, trabajo) if origen.lower().endswith(".zip") else origen
+    try:
+        info = subprocess.run(["ogrinfo", "-so", "-al", datos], capture_output=True, text=True, timeout=120).stdout
+        diag["ogrinfo"] = [l.strip() for l in info.splitlines() if any(x in l for x in ("PROJCRS", "GEOGCRS", "PROJCS", "GEOGCS", "Extent", "Geometry", "Feature Count", "Layer SRS", "ID["))][:12]
+    except Exception as e:  # noqa: BLE001
+        diag["ogrinfo"] = [str(e)[:200]]
+    crudo = os.path.join(trabajo, "codigo.crudo.geojsonl")
+    subprocess.run(["ogr2ogr", "-f", "GeoJSONSeq", "-a_srs", "EPSG:4326", "-lco", "RS=NO", crudo, datos], check=True)  # sin reproyectar
+    c_crudo, _ = leer_parcelas(crudo, Counter(), "crudo")
+    diag["caja_codigo_crudo"] = caja(c_crudo[k] for k in muestra if k in c_crudo)
+    pruebas = {}
+    base = [p19[k] for k in muestra if c_crudo.get(k) is not None]
+    sm = [c_crudo[k] for k in muestra if c_crudo.get(k) is not None]
+    for nombre, crs in CANDIDATOS.items():
+        try:
+            pruebas[nombre] = round(mediana(iou_por_pares(base, transformar(sm, crs))), 3)
+        except Exception as e:  # noqa: BLE001
+            pruebas[nombre] = f"error: {str(e)[:80]}"
+    diag["pruebas_iou_mediana"] = pruebas
+    validos = {n: v for n, v in pruebas.items() if isinstance(v, float) and v == v}
+    mejor = max(validos, key=validos.get) if validos else None
+    if mejor and validos[mejor] >= 0.8:
+        claves = [k for k, g in c_crudo.items() if g is not None]
+        nuevas = transformar([c_crudo[k] for k in claves], CANDIDATOS[mejor])
+        c25 = {**{k: None for k in c_crudo}, **dict(zip(claves, nuevas))}
+        diag["resultado"] = f"corregido: el Código se leyó como «{mejor}» (IoU mediana {validos[mejor]})"
+        est["codigo_reproyectado"] = len(claves)
+    else:
+        diag["resultado"] = "no coinciden con ningún sistema probado: la comparación de forma no es confiable"
+    print(f"[coordenadas] {diag['resultado']}", flush=True)
+    return diag, c25
+
+
 def relevar(trabajo, entradas, salida_repo):
     t0 = time.time()
     cfg = json.load(open(os.path.join(AQUI, "fuentes.json"), encoding="utf-8"))
@@ -152,8 +237,11 @@ def relevar(trabajo, entradas, salida_repo):
             s["codigo_sin_ue"] += 1
             listas["codigo_sin_ue"].append({"smp": k, "distrito": (campos25.get(k) or {}).get("dist_1_grp"), "especial": (campos25.get(k) or {}).get("dist_1_esp")})
 
-    # Geometría: Parcelas 2019 contra Código 2025
+    # Geometría: Parcelas 2019 contra Código 2025 (antes, controlar que estén en el mismo sistema de coordenadas)
+    coord = {}
     if c25_con_geo:
+        coord, c25 = revisar_coordenadas_codigo(p19, c25, fuentes, trabajo, est)
+    if c25_con_geo and coord.get("resultado", "").startswith(("coinciden", "corregido")):
         pares = sorted(k for k in ambos if p19[k] is not None and c25[k] is not None)
         print(f"[geometría] comparando {len(pares)} parcelas", flush=True)
         ious = iou_por_pares([p19[k] for k in pares], [c25[k] for k in pares])
@@ -182,7 +270,7 @@ def relevar(trabajo, entradas, salida_repo):
             est["manzanas_repetidas"] += 1
             continue
         mz[k] = poligono(f.get("geometry"), est, "manzanas")
-    sm_parcelas = {k[:7] for k in p19} | {k[:7] for k in c25}
+    sm_parcelas = {manzana_de(k) for k in p19} | {manzana_de(k) for k in c25}
     for k in mz:
         s = sec[k[:3]]
         s["manzanas"] += 1
@@ -191,7 +279,7 @@ def relevar(trabajo, entradas, salida_repo):
             listas["manzanas_sin_parcelas"].append({"sm": k})
     fuera_k, fuera_mz, fuera_pt = [], [], []
     for k, g in p19.items():
-        m = k[:7]
+        m = manzana_de(k)
         if m not in mz:
             sec[k[:3]]["parcela_sin_manzana"] += 1
             listas["parcela_sin_manzana"].append({"smp": k})
@@ -282,6 +370,8 @@ def relevar(trabajo, entradas, salida_repo):
         "nota": "Diagnóstico con datos de BA Data (CC BY 2.5 AR). No incluye resultados de LoteUrbano.",
         "duracion_s": round(time.time() - t0),
         "codigo_trae_geometria": bool(c25_con_geo),
+        "coordenadas_codigo": coord,
+        "forma_comparable": bool(c25_con_geo) and coord.get("resultado", "").startswith(("coinciden", "corregido")),
         "generales": dict(sorted(est.items())),
         "total": dict(sorted(total.items())),
         "secciones": secciones,
@@ -330,7 +420,13 @@ def markdown(r):
          f"- **Solo en Parcelas 2019** (probablemente unificadas o renumeradas después): {t.get('solo_2019', 0):,}. "
          f"**Solo en el Código 2025** (probablemente subdivisiones o englobamientos nuevos): {t.get('solo_2025', 0):,}.",
          ]
-    if r["codigo_trae_geometria"]:
+    co = r.get("coordenadas_codigo") or {}
+    if r["codigo_trae_geometria"] and not r.get("forma_comparable"):
+        L.append(f"- **Geometría:** el Código trae polígonos, pero no coinciden con Parcelas en ningún sistema de coordenadas probado "
+                 f"(IoU mediana {co.get('iou_mediana')}; pruebas: {co.get('pruebas_iou_mediana')}). No se compara la forma; ver «coordenadas_codigo» en relevamiento.json.")
+    elif r["codigo_trae_geometria"]:
+        if co.get("resultado", "").startswith("corregido"):
+            L.append(f"- **Coordenadas del Código:** {co['resultado']}. El archivo declara otro sistema o ninguno; armar.py no lo usa para dibujar (solo toma atributos).")
         L.append(f"- **Geometría:** de {t.get('geometria_comparada', 0):,} parcelas comparadas, {t.get('geometria_distinta', 0):,} cambian de forma entre 2019 y 2025 "
                  f"(IoU < 0,9; {pct(t.get('geometria_distinta', 0), t.get('geometria_comparada', 0))}) y {t.get('geometria_muy_distinta', 0):,} cambian mucho (IoU < 0,5).")
     else:
