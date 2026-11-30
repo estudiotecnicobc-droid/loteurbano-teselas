@@ -225,17 +225,8 @@ class Ubicador:
         self.caja = (min(xs), min(ys), max(xs), max(ys))
 
     def en_caja(self, g):
-        if not self.ok or not g or not g.get("coordinates"):
-            return False
-        def puntos(c):
-            if isinstance(c[0], (int, float)):
-                yield c
-            else:
-                for x in c:
-                    yield from puntos(x)
-        for x, y in puntos(g["coordinates"]):
-            return self.caja[0] <= x <= self.caja[2] and self.caja[1] <= y <= self.caja[3]
-        return False
+        p = primer_punto((g or {}).get("coordinates")) if self.ok else None
+        return p is not None and self.caja[0] <= p[0] <= self.caja[2] and self.caja[1] <= p[1] <= self.caja[3]
 
     def parcela_de(self, g):
         if not self.ok:
@@ -358,22 +349,32 @@ def geometria(g, est):
                 est["invalidas_descartadas"] += 1
                 return None
             est["invalidas_corregidas"] += 1
-        return mapping(set_precision(s, 1e-7))
+        s = set_precision(s, 1e-7)
+        if s.is_empty:
+            est["vacias"] += 1
+            return None
+        return mapping(s)
     except Exception:  # noqa: BLE001
         est["invalidas_descartadas"] += 1
         return None
 
 
+def primer_punto(c):
+    """Primer vértice de unas coordenadas GeoJSON, salteando anillos o partes vacías; None si no hay ninguno."""
+    if not c:
+        return None
+    if isinstance(c[0], (int, float)):
+        return c
+    for x in c:
+        p = primer_punto(x)
+        if p is not None:
+            return p
+    return None
+
+
 def caja_ok(g):
-    def puntos(c):
-        if isinstance(c[0], (int, float)):
-            yield c
-        else:
-            for x in c:
-                yield from puntos(x)
-    for x, y in puntos(g["coordinates"]):
-        return CABA[0] <= x <= CABA[2] and CABA[1] <= y <= CABA[3]
-    return False
+    p = primer_punto((g or {}).get("coordinates"))
+    return p is not None and CABA[0] <= p[0] <= CABA[2] and CABA[1] <= p[1] <= CABA[3]
 
 
 def esquema(ruta, n=3000):

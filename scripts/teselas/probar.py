@@ -133,6 +133,10 @@ def main():
         "relevamiento: coordenadas del Código controladas": rl.get("forma_comparable") is True and rl.get("coordenadas_codigo", {}).get("resultado") == "coinciden",
         "relevamiento: RELEVAMIENTO.md": os.path.exists(os.path.join(rep_dir, "RELEVAMIENTO.md")),
     })
+    sys.path.insert(0, AQUI)
+    import armar
+    cuadrado = cuadro(x0, y0)["coordinates"]
+    chequeos["geometría con una parte vacía (caja de la Ciudad)"] = armar.caja_ok({"coordinates": [[], cuadrado]}) and not armar.caja_ok({"coordinates": [[], [[]]]}) and not armar.caja_ok({"coordinates": []})
     mal = [k for k, v in chequeos.items() if not v]
     for k, v in chequeos.items():
         print(("ok   " if v else "FALLA") + " " + k)
