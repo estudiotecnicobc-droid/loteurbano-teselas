@@ -5,14 +5,14 @@
   "013-017-021",
   "041-135-021@250"
  ],
- "generado": "2026-11-30T03:10:55+00:00",
+ "generado": "2026-12-03T04:54:01+00:00",
  "secciones": {
   "009": {
    "parcelas": 2369,
    "con_cu": 2369,
    "con_tejido": 2352,
    "manzanas": 82,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "011": {
@@ -20,7 +20,7 @@
    "con_cu": 2105,
    "con_tejido": 2073,
    "manzanas": 88,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "013": {
@@ -28,7 +28,7 @@
    "con_cu": 2803,
    "con_tejido": 2739,
    "manzanas": 103,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "015": {
@@ -36,7 +36,7 @@
    "con_cu": 4323,
    "con_tejido": 4261,
    "manzanas": 193,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "017": {
@@ -44,7 +44,7 @@
    "con_cu": 3669,
    "con_tejido": 3619,
    "manzanas": 113,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "019": {
@@ -52,7 +52,7 @@
    "con_cu": 5393,
    "con_tejido": 5300,
    "manzanas": 198,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "027": {
@@ -60,7 +60,7 @@
    "con_cu": 89,
    "con_tejido": 89,
    "manzanas": 3,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "028": {
@@ -68,7 +68,7 @@
    "con_cu": 2186,
    "con_tejido": 2147,
    "manzanas": 68,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "036": {
@@ -76,7 +76,7 @@
    "con_cu": 5171,
    "con_tejido": 4958,
    "manzanas": 147,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   },
   "041": {
@@ -84,7 +84,7 @@
    "con_cu": 787,
    "con_tejido": 776,
    "manzanas": 25,
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
   }
  },

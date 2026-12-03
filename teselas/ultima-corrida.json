@@ -6,8 +6,8 @@
    "013-017-021",
    "041-135-021@250"
   ],
-  "generado": "2026-11-30T03:12:04+00:00",
-  "corrida": "46345015124",
+  "generado": "2026-12-03T04:55:10+00:00",
+  "corrida": "47038124678",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
@@ -38,7 +38,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-11-30T03:08:38+00:00",
+    "descargado": "2026-12-03T04:51:41+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -47,7 +47,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-11-30T03:08:58+00:00",
+    "descargado": "2026-12-03T04:52:01+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -56,7 +56,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-11-30T03:09:40+00:00",
+    "descargado": "2026-12-03T04:52:44+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -65,7 +65,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-11-30T03:10:01+00:00",
+    "descargado": "2026-12-03T04:53:07+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
@@ -196,7 +196,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-11-30T03:08:38+00:00",
+   "descargado": "2026-12-03T04:51:41+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -271,7 +271,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-11-30T03:08:58+00:00",
+   "descargado": "2026-12-03T04:52:01+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -400,7 +400,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-11-30T03:09:40+00:00",
+   "descargado": "2026-12-03T04:52:44+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -449,7 +449,9 @@
      "modificado": "2021-05-10T00:00:00",
      "descripcion": "Edificación de la Ciudad especificada según altura y dividida por barrios.",
      "cdn": {
-      "error": "HTTP Error 503: Service Unavailable"
+      "last_modified": "Mon, 10 May 2021 16:46:53 GMT",
+      "bytes": 1087959837,
+      "etag": "\"520e51-40d8f31d-5c1fc86521940\""
      }
     },
     {
@@ -467,12 +469,12 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-11-30T03:10:01+00:00",
+   "descargado": "2026-12-03T04:53:07+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-11-30T03:10:55+00:00",
+  "generado": "2026-12-03T04:54:01+00:00",
   "etapa": "4-secciones-linderas-013",
   "alcance": [
    "013+",
