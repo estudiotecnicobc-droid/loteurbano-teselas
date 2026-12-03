@@ -5,7 +5,7 @@
   "013-017-021",
   "041-135-021@250"
  ],
- "generado": "2026-12-03T16:04:06+00:00",
+ "generado": "2026-12-03T16:11:18+00:00",
  "secciones": {
   "009": {
    "parcelas": 2369,
@@ -34,7 +34,7 @@
   "015": {
    "parcelas": 4324,
    "con_cu": 4323,
-   "con_tejido": 4260,
+   "con_tejido": 4261,
    "manzanas": 193,
    "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
@@ -50,7 +50,7 @@
   "019": {
    "parcelas": 5395,
    "con_cu": 5393,
-   "con_tejido": 5299,
+   "con_tejido": 5301,
    "manzanas": 198,
    "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
@@ -74,7 +74,7 @@
   "036": {
    "parcelas": 5171,
    "con_cu": 5171,
-   "con_tejido": 4954,
+   "con_tejido": 4956,
    "manzanas": 147,
    "actualizado": "2026-12-03",
    "etapa": "4-secciones-linderas-013"
@@ -91,7 +91,7 @@
  "total": {
   "parcelas": 28907,
   "con_cu": 28895,
-  "con_tejido": 28307,
+  "con_tejido": 28312,
   "manzanas": 1020
  }
 }

@@ -8,8 +8,8 @@
    "013-017-021",
    "041-135-021@250"
   ],
-  "generado": "2026-12-03T16:05:16+00:00",
-  "corrida": "47145340273-1-32cfbc2",
+  "generado": "2026-12-03T16:13:20+00:00",
+  "corrida": "47146758542-1-f3ddeb3",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
@@ -21,16 +21,16 @@
     ]
    },
    "parcelas": {
-    "bytes": 6836842,
-    "sha256": "cd47ffdd0acbdb8f4b97a24dfb79bcfc33a89d9874f80f7f3c09f626a8e24ca2",
+    "bytes": 6836888,
+    "sha256": "95c79cda1a7b70bf111636b06e4e7399a509d8a588ff978be20130756c561e4c",
     "zoom": [
      13,
      17
     ]
    },
    "tejido": {
-    "bytes": 17328360,
-    "sha256": "cbca5b9c340b2260a28ddb84312d46377e9576f4a51949b3e43ca1822d10c763",
+    "bytes": 17329966,
+    "sha256": "fd8af6612f8eefdaedfc1a20792ffd6d2f69d6609d926919de94f8c19313dd00",
     "zoom": [
      13,
      17
@@ -43,7 +43,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-12-03T16:01:44+00:00",
+    "descargado": "2026-12-03T16:08:29+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -52,7 +52,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-12-03T16:02:04+00:00",
+    "descargado": "2026-12-03T16:08:51+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -61,7 +61,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-12-03T16:02:46+00:00",
+    "descargado": "2026-12-03T16:09:35+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -70,7 +70,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-12-03T16:03:11+00:00",
+    "descargado": "2026-12-03T16:09:58+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
@@ -201,7 +201,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-12-03T16:01:44+00:00",
+   "descargado": "2026-12-03T16:08:29+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -276,7 +276,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-12-03T16:02:04+00:00",
+   "descargado": "2026-12-03T16:08:51+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -405,7 +405,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-12-03T16:02:46+00:00",
+   "descargado": "2026-12-03T16:09:35+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -474,12 +474,12 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-12-03T16:03:11+00:00",
+   "descargado": "2026-12-03T16:09:58+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-12-03T16:04:06+00:00",
+  "generado": "2026-12-03T16:11:18+00:00",
   "etapa": "4-secciones-linderas-013",
   "alcance": [
    "013+",
@@ -715,14 +715,15 @@
    "tejido": {
     "leidos": 1386616,
     "sin_smp": 42978,
-    "en_alcance": 196490,
+    "en_alcance": 196496,
     "sin_smp_por_posicion": 2226,
     "vacias": 17,
     "invalidas_descartadas": 52,
     "por_posicion": 4707,
     "sin_parcela": 76,
+    "sin_smp_compartido": 6,
     "invalidas_corregidas": 13,
-    "parcelas_con_edificio": 28307,
+    "parcelas_con_edificio": 28312,
     "reasignados_lista": [
      {
       "smp_tejido": "009-010-015",
@@ -1778,7 +1779,7 @@
      "028-010-022B",
      "028-050-011E"
     ],
-    "sin_tejido": 600,
+    "sin_tejido": 595,
     "sin_tejido_lista": [
      "009-009-024",
      "009-023-003",
@@ -1950,7 +1951,6 @@
      "015-162H-000",
      "015-162I-000",
      "015-162J-002",
-     "015-162K-001",
      "015-171-013A",
      "015-174-000",
      "015-175B-000",
@@ -1979,7 +1979,8 @@
      "017-051-020A",
      "017-052-001",
      "017-052-008",
-     "017-055-029"
+     "017-055-029",
+     "017-056-025"
     ],
     "codigo_sin_parcela": [
      "011-037-012F",
@@ -2156,13 +2157,13 @@
   "pmtiles": {
    "tippecanoe": "tippecanoe v2.79.0",
    "parcelas": {
-    "bytes": 6836842
+    "bytes": 6836888
    },
    "manzanas": {
     "bytes": 245343
    },
    "tejido": {
-    "bytes": 17328360
+    "bytes": 17329966
    }
   }
  },
@@ -2187,7 +2188,7 @@
     "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR"
    },
    "parcelas": {
-    "bytes": 6836842,
+    "bytes": 6836888,
     "teselas": 477,
     "zoom": [
      13,
@@ -2217,7 +2218,7 @@
     }
    },
    "tejido": {
-    "bytes": 17328360,
+    "bytes": 17329966,
     "teselas": 474,
     "zoom": [
      13,
