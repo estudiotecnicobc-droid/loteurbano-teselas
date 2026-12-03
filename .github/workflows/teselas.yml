@@ -24,7 +24,7 @@ concurrency:
 jobs:
   teselas:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30 # tope por corrida
+    timeout-minutes: 90 # tope por corrida (subido de 30 para la Ciudad completa, 3/12/2026; el repositorio es público: no consume minutos)
     steps:
       - uses: actions/checkout@v4
       - name: Identificador de la versión (corrida-intento-commit; una reejecución no pisa lo publicado)

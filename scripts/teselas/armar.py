@@ -6,7 +6,7 @@ alcance de teselas/alcance.json, une el Código Urbanístico a las parcelas por 
 inválidas y deja:
   <trabajo>/geo/<tema>.geojsonl        lo que entra en las teselas
   <trabajo>/reporte.json               conteos, parcelas sin datos y esquema de cada conjunto
-  <trabajo>/pmtiles/<tema>.pmtiles     con --tippecanoe (una capa «default» por tema, zoom 13 a 17)
+  <trabajo>/pmtiles/<tema>.pmtiles     con --tippecanoe (una capa «default» por tema, zoom 13 a 17; tejido, 15 a 17)
   teselas/avance.json y AVANCE.md      el avance por sección (se guarda en la rama)
 
 En las teselas solo van datos públicos de BA Data: nunca resultados del motor de LoteUrbano.
@@ -615,7 +615,10 @@ def generar_pmtiles(trabajo, alc):
         if not os.path.exists(entrada) or os.path.getsize(entrada) == 0:
             continue
         destino = os.path.join(sal, f"{tema}.pmtiles")
-        cmd = ["tippecanoe", "-o", destino, "--force", "-l", "default", "-P", "-Z13", "-z17",
+        # Los edificios empiezan en el zoom 15 (antes, 13): pesan menos y en los zooms alejados no se ven en 3D.
+        # En el 17 están todos (--extend-zooms-if-still-dropping); en el 15 y el 16 se pueden ralear los más chicos.
+        zmin = "-Z15" if tema == "tejido" else "-Z13"
+        cmd = ["tippecanoe", "-o", destino, "--force", "-l", "default", "-P", zmin, "-z17",
                "--drop-densest-as-needed", "--extend-zooms-if-still-dropping", "--simplify-only-low-zooms",
                "--name", f"LoteUrbano – {tema}", "--description", f"Teselas propias, etapa {alc.get('etapa')}",
                "--attribution", ATRIBUCION, entrada]

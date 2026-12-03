@@ -16,6 +16,7 @@ import mapbox_vector_tile
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 REQUERIDOS = ("manzanas", "parcelas", "tejido")  # sin las tres capas no se publica
+ZOOM_MIN = {"tejido": 15}  # los edificios empiezan en el zoom 15; parcelas y manzanas, en el 13
 
 
 def zxy(lon, lat, z):
@@ -72,8 +73,9 @@ def main():
             info = {"bytes": os.path.getsize(os.path.join(carpeta, nombre)), "teselas": n, "zoom": [h["min_zoom"], h["max_zoom"]],
                     "limites": [h["min_lon_e7"] / 1e7, h["min_lat_e7"] / 1e7, h["max_lon_e7"] / 1e7, h["max_lat_e7"] / 1e7],
                     "capas": [c.get("id") for c in meta.get("vector_layers", [])], "atribucion": meta.get("attribution")}
-            if h["min_zoom"] > 13 or h["max_zoom"] < 17:
-                fallas.append(f"{tema}: zoom {h['min_zoom']}–{h['max_zoom']} (se pedía 13–17)")
+            zmin = ZOOM_MIN.get(tema, 13)
+            if h["min_zoom"] > zmin or h["max_zoom"] < 17:
+                fallas.append(f"{tema}: zoom {h['min_zoom']}–{h['max_zoom']} (se pedía {zmin}–17)")
             if "default" not in info["capas"]:
                 fallas.append(f"{tema}: falta la capa «default»")
             if tema in ("parcelas", "tejido"):
