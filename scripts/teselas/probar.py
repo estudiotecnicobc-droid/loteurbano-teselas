@@ -31,6 +31,7 @@ def main():
         ({"smp": "013-017-099"}, cuadro(100000.0, 200000.0)),            # coordenadas sin reproyectar
         ({"smp": "013-017-026A"}, cuadro(x0 + 0.0004, y0)),              # subdivisión posterior al Tejido
         ({"smp": "13-19a-2"}, cuadro(x0, y0 + 0.0015)),                  # manzana con letra (fuera del alcance del lote)
+        ({"smp": "013-017-022"}, cuadro(x0 + 0.0002, y0)),               # repetida, misma forma: no se dibuja dos veces
     ])
     escribir(os.path.join(ent, "codigo.geojsonl"), [
         ({"smp": "013-017-021", "uni_edif_1": 17.2, "dist_1_esp": "APH 1", "gid": 99, "plano_l_ob": "x" * 200}, None),
@@ -46,6 +47,9 @@ def main():
         ({"altura": 6}, cuadro(x0 + 0.00025, y0 + 0.00005, 0.0001)),     # sin SMP: cae en 022
         ({"smp": "013-017-077", "altura": 4}, cuadro(x0, y0 + 0.0005, 0.0001)),  # sin parcela debajo
         ({"altura": 6}, cuadro(x0 + 0.05, y0 + 0.05, 0.0001)),           # sin SMP y lejos: se descarta
+        # sin SMP, cruza dos parcelas: 30 % en 022 y 70 % en 026A → va a 026A por superficie
+        ({"altura": 7}, {"type": "Polygon", "coordinates": [[[x0 + 0.00037, y0 + 0.00005], [x0 + 0.00047, y0 + 0.00005], [x0 + 0.00047, y0 + 0.00015],
+                                                              [x0 + 0.00037, y0 + 0.00015], [x0 + 0.00037, y0 + 0.00005]]]}),
     ])
     escribir(os.path.join(ent, "manzanas.geojsonl"), [({"sm": "13-17"}, cuadro(x0, y0, 0.001)), ({"sm": "013-018"}, cuadro(x0, y0 + 0.001, 0.001)),
                                                      ({"sm": "014-001"}, cuadro(x0 + 0.00125, y0, 0.001)),    # sección lindera, cruzando la calle (≈ 25 m)
@@ -101,9 +105,13 @@ def main():
         "Código sin parcela listado": pa["codigo_sin_parcela"] == ["013-017-050"],
         "dos volúmenes del lote y uno sin altura": sum(1 for t in tejido if t["smp"] == "013-017-021") == 2 and te["sin_altura"] == 1 and foco["con_tejido"] == 1,
         "SMP viejo del Tejido ubicado en la subdivisión": te["por_posicion"] == 1 and p026a["con_tejido"] == 1 and any(t.get("smp_tejido") == "013-017-026" and t["smp"] == "013-017-026A" for t in tejido),
-        "volumen sin SMP ubicado por posición": te["sin_smp_por_posicion"] == 1 and any(t["smp"] == "013-017-022" and t.get("ubicado") == 1 for t in tejido),
+        "volumen sin SMP ubicado por posición": te["sin_smp_por_posicion"] == 2 and any(t["smp"] == "013-017-022" and t.get("ubicado") == 1 for t in tejido),
+        "volumen que cruza dos parcelas va a la de mayor superficie": any(t["smp"] == "013-017-026A" and t.get("altura") == 7 and t.get("ubicado") == 1 for t in tejido),
         "volumen sin parcela debajo contado y listado": te["sin_parcela"] == 1 and pa["tejido_sin_parcela"] == ["013-017-077"],
-        "volumen sin SMP lejos descartado": te["en_alcance"] == 5,
+        "volumen sin SMP lejos descartado": te["en_alcance"] == 6,
+        "parcela repetida: se dibuja una sola vez y se anota": pa["smp_repetido"] == 1 and pa.get("smp_repetido_misma_forma") == 1
+                                                               and sum(1 for p in parcelas if p["properties"]["smp"] == "013-017-022") == 1
+                                                               and pa["repetidas_lista"] == [{"smp": "013-017-022", "misma_forma": True}],
         "reasignación listada": te["reasignados_lista"] == [{"smp_tejido": "013-017-026", "smp_parcela": "013-017-026A", "volumenes": 1}],
         "manzana con letra («013-019A»)": [x.get("sm") for x in p_letra] == ["013-019A"],
         "sección lindera calculada con las manzanas": rep2.get("linderas", {}).get("013", {}).get("linderas") == ["014"] and rep2["temas"]["manzanas"]["en_alcance"] == 4,
@@ -128,10 +136,48 @@ def main():
         "relevamiento: solo en 2019 y solo en 2025": tt.get("solo_2019") == 5 and tt.get("solo_2025") == 1,
         "relevamiento: forma distinta detectada": tt.get("geometria_distinta") == 1 and tt.get("geometria_muy_distinta") == 1 and tt.get("geometria_comparada") == 2,
         "relevamiento: Código sin U.E.": tt.get("codigo_sin_ue") == 1,
-        "relevamiento: edificios ubicados por posición": tt.get("vol_ubicados_por_posicion") == 2 and tt.get("vol_sin_resolver") == 2,
+        "relevamiento: edificios ubicados por posición": tt.get("vol_ubicados_por_posicion") == 3 and tt.get("vol_sin_resolver") == 2,
         "relevamiento: manzanas sin parcelas y parcela fuera de su manzana": tt.get("manzanas_sin_parcelas") == 2 and tt.get("parcela_fuera_de_su_manzana") == 1 and tt.get("parcela_sin_manzana", 0) == 0,
         "relevamiento: coordenadas del Código controladas": rl.get("forma_comparable") is True and rl.get("coordenadas_codigo", {}).get("resultado") == "coinciden",
         "relevamiento: RELEVAMIENTO.md": os.path.exists(os.path.join(rep_dir, "RELEVAMIENTO.md")),
+    })
+    # publicar.py: sin aprobación expresa de la verificación no se publica, y el manifiesto lleva hash por archivo
+    ruta_uc = os.path.join(RAIZ, "teselas", "ultima-corrida.json")
+    uc = open(ruta_uc, encoding="utf-8").read() if os.path.exists(ruta_uc) else None
+    trab4 = os.path.join(tmp, "trab4")
+    os.makedirs(os.path.join(trab4, "pmtiles"))
+    for n in ("manzanas", "parcelas", "tejido"):
+        open(os.path.join(trab4, "pmtiles", f"{n}.pmtiles"), "wb").write(b"PMTiles" + n.encode())
+
+    def publicar(verif):
+        ruta_v = os.path.join(trab4, "verificacion.json")
+        if verif is None:
+            if os.path.exists(ruta_v):
+                os.remove(ruta_v)
+        else:
+            json.dump(verif, open(ruta_v, "w"))
+        d, d2 = os.path.join(tmp, "sal"), os.path.join(tmp, "sal-r2")
+        shutil.rmtree(d, ignore_errors=True)
+        shutil.rmtree(d2, ignore_errors=True)
+        subprocess.run([sys.executable, os.path.join(AQUI, "publicar.py"), "--trabajo", trab4, "--destino", d, "--destino-r2", d2, "--corrida", "1-2-abc1234"],
+                       capture_output=True, text=True)
+        return json.load(open(os.path.join(d2, "manifiesto.json"))) if os.path.exists(os.path.join(d2, "manifiesto.json")) else None
+
+    try:
+        temas3 = {n: {"zoom": [13, 17]} for n in ("manzanas", "parcelas", "tejido")}
+        sin_verif = publicar(None)
+        sin_tejido = publicar({"estado": "aprobado", "fallas": [], "temas": {k: v for k, v in temas3.items() if k != "tejido"}})
+        con_falla = publicar({"estado": "rechazado", "fallas": ["x"], "temas": temas3})
+        bien = publicar({"estado": "aprobado", "fallas": [], "temas": temas3})
+    finally:
+        if uc is not None:
+            open(ruta_uc, "w", encoding="utf-8").write(uc)
+    chequeos.update({
+        "publicar: sin verificacion.json no se publica": sin_verif is None,
+        "publicar: si falta una capa en la verificación no se publica": sin_tejido is None,
+        "publicar: con fallas no se publica": con_falla is None,
+        "publicar: aprobado, con versión e intento y hash por archivo": bool(bien) and bien["corrida"] == "1-2-abc1234" and bien["validado"] is True
+                                                                       and all(len(v.get("sha256") or "") == 64 for v in bien["archivos"].values()),
     })
     sys.path.insert(0, AQUI)
     import armar

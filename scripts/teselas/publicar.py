@@ -10,12 +10,21 @@ tiene ese tope (el paso 6 del workflow los sube cuando están cargadas las clave
 
 Uso: python3 scripts/teselas/publicar.py --trabajo trabajo/teselas [--destino salida] [--destino-r2 salida-r2] [--tope-mb 20]
 """
-import argparse, json, os, shutil, sys
+import argparse, hashlib, json, os, shutil, sys
 from datetime import datetime, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 ATRIBUCION = "Datos: GCBA – BA Data, CC BY 2.5 AR"
+REQUERIDOS = ("manzanas", "parcelas", "tejido")
+
+
+def sha256(ruta):
+    h = hashlib.sha256()
+    with open(ruta, "rb") as f:
+        for bloque in iter(lambda: f.read(1 << 20), b""):
+            h.update(bloque)
+    return h.hexdigest()
 
 
 def main():
@@ -24,7 +33,9 @@ def main():
     ap.add_argument("--tope-mb", type=float, default=20)
     ap.add_argument("--destino", default=os.path.join(RAIZ, "salida"))
     ap.add_argument("--destino-r2", default=os.path.join(RAIZ, "salida-r2"))
-    ap.add_argument("--corrida", default=os.environ.get("GITHUB_RUN_ID", "local"))
+    # Identificador de la versión publicada: corrida, intento y commit. Si se reejecuta una corrida, el intento cambia y
+    # la carpeta de R2 es otra: una versión publicada nunca se pisa.
+    ap.add_argument("--corrida", default=os.environ.get("CORRIDA") or os.environ.get("GITHUB_RUN_ID", "local"))
     a = ap.parse_args()
     cargar = lambda n: json.load(open(os.path.join(a.trabajo, n), encoding="utf-8")) if os.path.exists(os.path.join(a.trabajo, n)) else {}  # noqa: E731
     fuentes, reporte, verif = cargar("fuentes.json"), cargar("reporte.json"), cargar("verificacion.json")
@@ -32,7 +43,12 @@ def main():
     pm = os.path.join(a.trabajo, "pmtiles")
     archivos = sorted(n for n in os.listdir(pm) if n.endswith(".pmtiles")) if os.path.isdir(pm) else []
     total = sum(os.path.getsize(os.path.join(pm, n)) for n in archivos)
-    en_repo = total <= a.tope_mb * 1e6 and not verif.get("fallas")
+    # Se publica solo con aprobación expresa de verificar.py: si falta verificacion.json, una capa o hay fallas, no.
+    faltan = [t for t in REQUERIDOS if f"{t}.pmtiles" not in archivos or t not in verif.get("temas", {})]
+    aprobado = verif.get("estado") == "aprobado" and not verif.get("fallas") and not faltan
+    if not aprobado:
+        print(f"[publicar] sin aprobación de la verificación (estado: {verif.get('estado')}, fallas: {len(verif.get('fallas') or [])}, faltan: {faltan}): no se publica", flush=True)
+    en_repo = total <= a.tope_mb * 1e6 and aprobado
     destino = os.path.abspath(a.destino)
     if en_repo:
         shutil.rmtree(destino, ignore_errors=True)
@@ -41,16 +57,18 @@ def main():
             shutil.copy2(os.path.join(pm, n), os.path.join(destino, n))
     temas = fuentes.get("temas", {})
     manifiesto = {
+        "schema": 2, "validado": aprobado,
         "etapa": alc.get("etapa"), "alcance": alc.get("alcance"), "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "corrida": a.corrida,
         "atribucion": ATRIBUCION,
-        "archivos": {n[:-8]: {"bytes": os.path.getsize(os.path.join(pm, n)), "zoom": verif.get("temas", {}).get(n[:-8], {}).get("zoom")} for n in archivos},
+        "archivos": {n[:-8]: {"bytes": os.path.getsize(os.path.join(pm, n)), "sha256": sha256(os.path.join(pm, n)),
+                              "zoom": verif.get("temas", {}).get(n[:-8], {}).get("zoom")} for n in archivos},
         "fuentes": {t: {"conjunto": v.get("titulo"), "catalogo": v.get("catalogo"), "url": (v.get("recurso") or {}).get("url"), "fecha_recurso": (v.get("recurso") or {}).get("modificado"),
                         "descargado": v.get("descargado"), "licencia": v.get("licencia"), "sha256": v.get("sha256")} for t, v in temas.items()},
         "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano.",
     }
     if en_repo:
         json.dump(manifiesto, open(os.path.join(destino, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    para_r2 = bool(archivos) and not verif.get("fallas")
+    para_r2 = aprobado
     if para_r2:
         d2 = os.path.abspath(a.destino_r2)
         shutil.rmtree(d2, ignore_errors=True)

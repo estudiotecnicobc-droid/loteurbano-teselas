@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 30 # tope por corrida
     steps:
       - uses: actions/checkout@v4
+      - name: Identificador de la versión (corrida-intento-commit; una reejecución no pisa lo publicado)
+        run: echo "CORRIDA=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-${GITHUB_SHA::7}" >> "$GITHUB_ENV"
       - name: Semana (clave de la caché de descargas)
         id: semana
         run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
@@ -92,7 +94,7 @@ jobs:
           done
           gh release upload ultima salida/* --clobber
           etapa=$(python3 -c "import json;print(json.load(open('teselas/alcance.json'))['etapa'])")
-          gh release edit ultima --notes "Etapa ${etapa} · corrida ${{ github.run_id }} · $(date -u +%Y-%m-%d). Datos: GCBA – BA Data, CC BY 2.5 AR. Ver manifiesto.json."
+          gh release edit ultima --notes "Etapa ${etapa} · corrida ${CORRIDA} · $(date -u +%Y-%m-%d). Datos: GCBA – BA Data, CC BY 2.5 AR. Ver manifiesto.json."
       - name: 6. Publicar en Cloudflare R2 (versión fija + manifiesto)
         # Cada corrida queda en v/<corrida>/ y no se pisa nunca (caché de un año).
         # El manifiesto de la raíz se sube al final: el sitio nunca ve un manifiesto que apunte a archivos que faltan.
@@ -109,17 +111,25 @@ jobs:
           if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then echo "Sin claves de R2: no se sube."; exit 0; fi
           if [ ! -f salida-r2/manifiesto.json ]; then echo "Sin manifiesto: no se sube."; exit 0; fi
           command -v aws >/dev/null || pip install --quiet awscli
-          dest="s3://${R2_BUCKET}/v/${{ github.run_id }}"
+          dest="s3://${R2_BUCKET}/v/${CORRIDA}"
+          # Una versión publicada no se pisa nunca: si la carpeta ya tiene algo, se corta.
+          if aws s3 ls "$dest/" --endpoint-url "$R2_ENDPOINT" | grep -q .; then echo "La carpeta v/${CORRIDA}/ ya existe en R2: no se pisa."; exit 1; fi
           for f in salida-r2/*.pmtiles; do
             aws s3 cp "$f" "$dest/$(basename "$f")" --endpoint-url "$R2_ENDPOINT" \
               --content-type application/vnd.pmtiles --cache-control "public, max-age=31536000, immutable" --only-show-errors
+          done
+          # Control antes de mover el manifiesto de la raíz: cada archivo subido tiene que pesar lo mismo que el local.
+          for f in salida-r2/*.pmtiles; do
+            remoto=$(aws s3api head-object --bucket "$R2_BUCKET" --key "v/${CORRIDA}/$(basename "$f")" --endpoint-url "$R2_ENDPOINT" --query ContentLength --output text)
+            local_=$(stat -c %s "$f")
+            [ "$remoto" = "$local_" ] || { echo "$(basename "$f"): en R2 pesa $remoto y local $local_; no se publica el manifiesto."; exit 1; }
           done
           aws s3 cp salida-r2/manifiesto.json "$dest/manifiesto.json" --endpoint-url "$R2_ENDPOINT" \
             --content-type application/json --cache-control "public, max-age=31536000, immutable" --only-show-errors
           aws s3 cp salida-r2/manifiesto.json "s3://${R2_BUCKET}/manifiesto.json" --endpoint-url "$R2_ENDPOINT" \
             --content-type application/json --cache-control "public, max-age=300" --only-show-errors
           aws s3 ls "$dest/" --endpoint-url "$R2_ENDPOINT"
-          echo "Publicado en R2: v/${{ github.run_id }}/"
+          echo "Publicado en R2: v/${CORRIDA}/"
       - name: Reporte de la corrida (artefacto)
         if: always()
         uses: actions/upload-artifact@v4

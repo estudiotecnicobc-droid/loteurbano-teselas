@@ -15,6 +15,7 @@ import mapbox_vector_tile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
+REQUERIDOS = ("manzanas", "parcelas", "tejido")  # sin las tres capas no se publica
 
 
 def zxy(lon, lat, z):
@@ -89,7 +90,10 @@ def main():
         print(f"[{tema}] {info['bytes'] / 1e6:.2f} MB · {n} teselas · zoom {info['zoom']} · capas {info['capas']}", flush=True)
     if not out:
         fallas.append("No se generó ningún PMTiles")
-    json.dump({"temas": out, "fallas": fallas}, open(os.path.join(a.trabajo, "verificacion.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for tema in REQUERIDOS:
+        if tema not in out:
+            fallas.append(f"falta {tema}.pmtiles")
+    json.dump({"temas": out, "fallas": fallas, "estado": "aprobado" if not fallas else "rechazado"}, open(os.path.join(a.trabajo, "verificacion.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for f in fallas:
         print(f"FALLA {f}", flush=True)
     sys.exit(1 if fallas else 0)

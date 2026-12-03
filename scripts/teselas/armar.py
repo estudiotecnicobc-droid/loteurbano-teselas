@@ -236,12 +236,14 @@ class Ubicador:
             punto = v.representative_point()
         except Exception:  # noqa: BLE001
             return None
-        dentro = [i for i in self.arbol.query(punto, predicate="intersects")]
-        if len(dentro) == 1:
-            return self.smp[dentro[0]]
+        # Se mide siempre qué parte del volumen cae en cada parcela (antes, si el punto interior caía en una sola,
+        # se la elegía sin medir): gana la parcela con más de la mitad del volumen; si ninguna, queda sin resolver.
         area = v.area or 0
+        if not area:  # volumen degenerado: alcanza con el punto interior
+            dentro = list(self.arbol.query(punto, predicate="intersects"))
+            return self.smp[dentro[0]] if len(dentro) == 1 else None
         mejor, mejor_a = None, 0.0
-        for i in (dentro or self.arbol.query(v, predicate="intersects")):
+        for i in self.arbol.query(v, predicate="intersects"):
             a = self.geoms[i].intersection(v).area
             if a > mejor_a:
                 mejor, mejor_a = i, a
@@ -439,6 +441,7 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
 
     # Parcelas del alcance (se leen primero: los edificios que no cruzan por SMP se ubican por posición)
     parcelas, vistas, e_pa, por_sec = [], set(), est(), defaultdict(Counter)
+    indice_pa, repetidas = {}, []  # SMP → posición en «parcelas»; SMP repetidos (se queda la primera, como relevar.py)
     if "parcelas" in rutas:
         t = cfg["temas"]["parcelas"]
         for f in recorrer(rutas["parcelas"]):
@@ -456,8 +459,14 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
             if not caja_ok(g):
                 e_pa["fuera_de_caba"] += 1
                 continue
-            if k in vistas:
+            if k in vistas:  # no se dibuja dos veces: se anota si la forma es la misma o distinta
                 e_pa["smp_repetido"] += 1
+                igual = parcelas[indice_pa[k]][2] == g
+                e_pa["smp_repetido_misma_forma" if igual else "smp_repetido_forma_distinta"] += 1
+                if len(repetidas) < 200:
+                    repetidas.append({"smp": k, "misma_forma": igual})
+                continue
+            indice_pa[k] = len(parcelas)
             parcelas.append((k, elegir_campos(p, t.get("campos"), "p_", excluir=("smp",)), g))
             vistas.add(k)
     ubicar = Ubicador(parcelas)
@@ -530,6 +539,7 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
         sin_te = sorted(vistas - set(con_tejido))
         rep["temas"]["parcelas"] = {**e_pa, "sin_codigo": len(sin_cu), "sin_codigo_lista": sin_cu[:200], "sin_tejido": len(sin_te), "sin_tejido_lista": sin_te[:200],
                                     "codigo_sin_parcela": sorted(set(cu) - vistas)[:200], "tejido_sin_parcela": sorted(set(con_tejido) - vistas)[:200],
+                                    "repetidas_lista": repetidas,
                                     "campos": esquema(rutas["parcelas"])}
         for fo in focos:
             if fo not in vistas:

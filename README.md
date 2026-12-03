@@ -30,6 +30,10 @@ La última corrida está en la release [`ultima`](../../releases/tag/ultima): un
    - `publicar.py`: arma la carpeta `salida/` con los PMTiles y el `manifiesto.json`; el workflow la sube a la
      release `ultima`. Si la verificación falla o el total pasa de 20 MB, la release queda con la corrida anterior.
      Si la verificación pasó, deja además `salida-r2/` (sin tope) para Cloudflare R2.
+     Solo se publica con aprobación expresa de `verificar.py` (las tres capas presentes y sin fallas). En R2 cada
+     versión va a `v/<corrida>-<intento>-<commit>/`, que nunca se pisa; el manifiesto de la raíz se cambia al final,
+     después de comprobar que cada archivo subido pesa lo mismo que el local. El manifiesto lleva el SHA-256 de cada
+     archivo. Las parcelas con SMP repetido se dibujan una sola vez (queda la primera) y se anotan en el reporte.
 3. `teselas/AVANCE.md` lleva el avance por sección y `teselas/ultima-corrida.json` el detalle de la última corrida.
 4. **Relevamiento de la Ciudad** (workflow «Relevamiento», manual o al cambiar `relevar.py`): diagnóstico de las 99
    secciones sin generar teselas. Compara Parcelas (2019) con el Código Urbanístico (2025), cruza el Tejido y las
