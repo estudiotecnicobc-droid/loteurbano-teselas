@@ -2,37 +2,37 @@
  "manifiesto": {
   "schema": 2,
   "validado": true,
-  "etapa": "4-secciones-linderas-013",
+  "etapa": "5-ciudad",
   "alcance": [
-   "013+",
+   "*",
    "013-017-021",
    "041-135-021@250"
   ],
-  "generado": "2026-12-03T16:13:20+00:00",
-  "corrida": "47146758542-1-f3ddeb3",
+  "generado": "2026-12-03T18:43:42+00:00",
+  "corrida": "47175424427-1-d3e7967",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
-    "bytes": 245343,
-    "sha256": "89d6ba38c2f0116747ee45a24cfd2a91ed4730dcfea5135deff9736439c384a4",
+    "bytes": 2972988,
+    "sha256": "60dae7ad61b14860d7da9f3bbe07937c8636c59b9b0627d93d8910ad8f855c43",
     "zoom": [
      13,
      17
     ]
    },
    "parcelas": {
-    "bytes": 6836888,
-    "sha256": "95c79cda1a7b70bf111636b06e4e7399a509d8a588ff978be20130756c561e4c",
+    "bytes": 65852744,
+    "sha256": "b9ca4decc4ea234f525d431dff60c288e0b5d684d53d0317d7155f5ada68422b",
     "zoom": [
      13,
      17
     ]
    },
    "tejido": {
-    "bytes": 17329966,
-    "sha256": "fd8af6612f8eefdaedfc1a20792ffd6d2f69d6609d926919de94f8c19313dd00",
+    "bytes": 111378611,
+    "sha256": "8c2fe7e67fb1ec576d1c4d6b2f92c082518e85fdcbe727b3c1f97b6b15a7e0a1",
     "zoom": [
-     13,
+     15,
      17
     ]
    }
@@ -43,7 +43,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-12-03T16:08:29+00:00",
+    "descargado": "2026-12-03T18:36:17+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -52,7 +52,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-12-03T16:08:51+00:00",
+    "descargado": "2026-12-03T18:36:35+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -61,7 +61,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-12-03T16:09:35+00:00",
+    "descargado": "2026-12-03T18:37:09+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -70,7 +70,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-12-03T16:09:58+00:00",
+    "descargado": "2026-12-03T18:37:28+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
@@ -79,7 +79,7 @@
  },
  "en_repositorio": false,
  "para_r2": true,
- "total_mb": 24.41,
+ "total_mb": 180.2,
  "fuentes": {
   "parcelas": {
    "paquete": "parcelas",
@@ -201,7 +201,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-12-03T16:08:29+00:00",
+   "descargado": "2026-12-03T18:36:17+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -276,7 +276,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-12-03T16:08:51+00:00",
+   "descargado": "2026-12-03T18:36:35+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -405,7 +405,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-12-03T16:09:35+00:00",
+   "descargado": "2026-12-03T18:37:09+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -474,15 +474,15 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-12-03T16:09:58+00:00",
+   "descargado": "2026-12-03T18:37:28+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-12-03T16:11:18+00:00",
-  "etapa": "4-secciones-linderas-013",
+  "generado": "2026-12-03T18:38:23+00:00",
+  "etapa": "5-ciudad",
   "alcance": [
-   "013+",
+   "*",
    "013-017-021",
    "041-135-021@250"
   ],
@@ -490,7 +490,7 @@
    "codigo": {
     "leidos": 318127,
     "sin_smp": 114,
-    "en_alcance": 28916,
+    "en_alcance": 318013,
     "duplicados": 0,
     "campos": {
      "gid": [
@@ -714,1016 +714,1017 @@
    },
    "tejido": {
     "leidos": 1386616,
+    "en_alcance": 1383336,
+    "por_posicion": 30732,
     "sin_smp": 42978,
-    "en_alcance": 196496,
-    "sin_smp_por_posicion": 2226,
-    "vacias": 17,
-    "invalidas_descartadas": 52,
-    "por_posicion": 4707,
-    "sin_parcela": 76,
-    "sin_smp_compartido": 6,
-    "invalidas_corregidas": 13,
-    "parcelas_con_edificio": 28312,
+    "sin_smp_por_posicion": 39574,
+    "sin_parcela": 1026,
+    "vacias": 194,
+    "invalidas_descartadas": 244,
+    "sin_smp_compartido": 146,
+    "invalidas_corregidas": 65,
+    "sin_altura": 1,
+    "parcelas_con_edificio": 308275,
     "reasignados_lista": [
      {
-      "smp_tejido": "009-010-015",
-      "smp_parcela": "009-010-015A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "009-010-016",
-      "smp_parcela": "009-010-015A",
+      "smp_tejido": "001-002-009C",
+      "smp_parcela": "001-002-009D",
       "volumenes": 4
      },
      {
-      "smp_tejido": "009-016-006",
-      "smp_parcela": "009-016-006A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "009-016-007",
-      "smp_parcela": "009-016-006A",
+      "smp_tejido": "001-002-012",
+      "smp_parcela": "001-002-009D",
       "volumenes": 5
      },
      {
-      "smp_tejido": "009-020-033C",
-      "smp_parcela": "009-020-033E",
-      "volumenes": 15
-     },
-     {
-      "smp_tejido": "009-021-005",
-      "smp_parcela": "009-021-005A",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "009-021-006",
-      "smp_parcela": "009-021-005A",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "009-023-016",
-      "smp_parcela": "009-023-014A",
+      "smp_tejido": "001-004-024",
+      "smp_parcela": "001-004-024A",
       "volumenes": 1
      },
      {
-      "smp_tejido": "009-023-017",
-      "smp_parcela": "009-023-014A",
-      "volumenes": 1
+      "smp_tejido": "001-007A-007C",
+      "smp_parcela": "001-007A-007E",
+      "volumenes": 28
      },
      {
-      "smp_tejido": "009-026-001A",
-      "smp_parcela": "009-026-002",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "009-026-001B",
-      "smp_parcela": "009-026-001",
-      "volumenes": 20
-     },
-     {
-      "smp_tejido": "009-026-002B",
-      "smp_parcela": "009-026-002",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "009-028-9028",
-      "smp_parcela": "009-028-027A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "009-031-007B",
-      "smp_parcela": "009-031-006A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "009-033-002",
-      "smp_parcela": "009-033-002A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "009-036-007A",
-      "smp_parcela": "009-036-007",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "009-036-007A",
-      "smp_parcela": "009-036-008",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "009-046-016",
-      "smp_parcela": "009-046-016A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "009-047-009",
-      "smp_parcela": "009-047-009A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "009-051-028",
-      "smp_parcela": "009-051-028A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "009-053-005A",
-      "smp_parcela": "009-053-005B",
-      "volumenes": 11
-     },
-     {
-      "smp_tejido": "009-053-006",
-      "smp_parcela": "009-053-005B",
+      "smp_tejido": "001-007A-013",
+      "smp_parcela": "001-007A-013A",
       "volumenes": 2
      },
      {
-      "smp_tejido": "009-060-003A",
-      "smp_parcela": "009-060-003B",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "009-060-004",
-      "smp_parcela": "009-060-003B",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "009-060-023",
-      "smp_parcela": "009-060-023A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "009-060-037B",
-      "smp_parcela": "009-060-003B",
-      "volumenes": 11
-     },
-     {
-      "smp_tejido": "009-060-037B",
-      "smp_parcela": "009-060-035D",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "009-062-009A",
-      "smp_parcela": "009-062-009C",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "009-063-032",
-      "smp_parcela": "009-063-031A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "009-064-043",
-      "smp_parcela": "009-064-043A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "009-064-044",
-      "smp_parcela": "009-064-043A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "009-066-026A",
-      "smp_parcela": "009-066-024A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "009-070-041",
-      "smp_parcela": "009-070-041A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "009-070-043",
-      "smp_parcela": "009-070-041A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "009-070-921B",
-      "smp_parcela": "009-070-021C",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "009-071-005",
-      "smp_parcela": "009-071-005A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "009-074-005A",
-      "smp_parcela": "009-074-005C",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "009-074-006",
-      "smp_parcela": "009-074-005C",
+      "smp_tejido": "001-007A-014",
+      "smp_parcela": "001-007A-013A",
       "volumenes": 6
      },
      {
-      "smp_tejido": "009-077-018A",
-      "smp_parcela": "009-077-018B",
-      "volumenes": 15
+      "smp_tejido": "001-009-001",
+      "smp_parcela": "001-009-001A",
+      "volumenes": 6
      },
      {
-      "smp_tejido": "009-078-008",
-      "smp_parcela": "009-078-008A",
-      "volumenes": 2
+      "smp_tejido": "001-009-002",
+      "smp_parcela": "001-009-001A",
+      "volumenes": 4
      },
      {
-      "smp_tejido": "009-078-009",
-      "smp_parcela": "009-078-008A",
-      "volumenes": 5
+      "smp_tejido": "001-019-019",
+      "smp_parcela": "001-019-017A",
+      "volumenes": 11
      },
      {
-      "smp_tejido": "009-079-018C",
-      "smp_parcela": "009-079-017C",
-      "volumenes": 13
-     },
-     {
-      "smp_tejido": "009-079-023A",
-      "smp_parcela": "009-079-017C",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "009-081-024",
-      "smp_parcela": "009-081-024A",
+      "smp_tejido": "001-033-005A",
+      "smp_parcela": "001-033-005",
       "volumenes": 3
      },
      {
-      "smp_tejido": "009-081-025",
-      "smp_parcela": "009-081-024A",
-      "volumenes": 3
+      "smp_tejido": "001-033-005B",
+      "smp_parcela": "001-033-005",
+      "volumenes": 12
      },
      {
-      "smp_tejido": "011-013-009F",
-      "smp_parcela": "011-013-009H",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "011-013-009G",
-      "smp_parcela": "011-013-009I",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "011-013-030K",
-      "smp_parcela": "011-013-030L",
+      "smp_tejido": "001-042-001B",
+      "smp_parcela": "001-042-016",
       "volumenes": 14
      },
      {
-      "smp_tejido": "011-014-045",
-      "smp_parcela": "011-014-045A",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "011-015-007A",
-      "smp_parcela": "011-015-007B",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "011-016-007A",
-      "smp_parcela": "011-016-007K",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "011-016-007C",
-      "smp_parcela": "011-016-007K",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-016-011",
-      "smp_parcela": "011-016-011A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "011-016-016",
-      "smp_parcela": "011-016-011A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "011-018-024",
-      "smp_parcela": "011-018-023A",
+      "smp_tejido": "001-043-002",
+      "smp_parcela": "001-043-002A",
       "volumenes": 7
      },
      {
-      "smp_tejido": "011-024-001F",
-      "smp_parcela": "011-024-001J",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-024-001G",
-      "smp_parcela": "011-024-001J",
+      "smp_tejido": "001-043-003",
+      "smp_parcela": "001-043-002A",
       "volumenes": 1
      },
      {
-      "smp_tejido": "011-025-024B",
-      "smp_parcela": "011-025-024E",
-      "volumenes": 2
+      "smp_tejido": "001-060-000",
+      "smp_parcela": "001-060-001",
+      "volumenes": 34
      },
      {
-      "smp_tejido": "011-025-024D",
-      "smp_parcela": "011-025-024E",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "011-037-007",
-      "smp_parcela": "011-037-007A",
+      "smp_tejido": "001-061-003M",
+      "smp_parcela": "001-061-003T",
       "volumenes": 4
      },
      {
-      "smp_tejido": "011-037-008",
-      "smp_parcela": "011-037-007A",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "011-037-012F",
-      "smp_parcela": "011-037-012L",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "011-037-012K",
-      "smp_parcela": "011-037-012L",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "011-044-023",
-      "smp_parcela": "011-044-023A",
+      "smp_tejido": "001-061-007D",
+      "smp_parcela": "001-061-003T",
       "volumenes": 10
      },
      {
-      "smp_tejido": "011-044-024A",
-      "smp_parcela": "011-044-023A",
+      "smp_tejido": "001-061-007D",
+      "smp_parcela": "001-061-007E",
       "volumenes": 5
      },
      {
-      "smp_tejido": "011-045-008",
-      "smp_parcela": "011-045-008A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "011-045-009",
-      "smp_parcela": "011-045-008A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-045-010",
-      "smp_parcela": "011-045-008A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "011-046-008",
-      "smp_parcela": "011-046-008A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-046-009",
-      "smp_parcela": "011-046-008A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-049-012L",
-      "smp_parcela": "011-049-012I",
-      "volumenes": 18
-     },
-     {
-      "smp_tejido": "011-051-008",
-      "smp_parcela": "011-051-008A",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "011-051-009",
-      "smp_parcela": "011-051-008A",
+      "smp_tejido": "001-061-012",
+      "smp_parcela": "001-061-003S",
       "volumenes": 1
      },
      {
-      "smp_tejido": "011-053-016B",
-      "smp_parcela": "011-053-015A",
+      "smp_tejido": "001-063-001A",
+      "smp_parcela": "001-063-001B",
       "volumenes": 5
      },
      {
-      "smp_tejido": "011-054-001A",
-      "smp_parcela": "011-054-001E",
+      "smp_tejido": "001-063-001A",
+      "smp_parcela": "001-063-001C",
       "volumenes": 4
      },
      {
-      "smp_tejido": "011-054-036B",
-      "smp_parcela": "011-054-038B",
-      "volumenes": 10
+      "smp_tejido": "001-063-001A",
+      "smp_parcela": "001-063-001D",
+      "volumenes": 2
      },
      {
-      "smp_tejido": "011-055-025",
-      "smp_parcela": "011-055-025A",
-      "volumenes": 8
+      "smp_tejido": "002-001-006",
+      "smp_parcela": "002-001-006A",
+      "volumenes": 1
      },
      {
-      "smp_tejido": "011-055-026A",
-      "smp_parcela": "011-055-025A",
-      "volumenes": 13
+      "smp_tejido": "002-001-007",
+      "smp_parcela": "002-001-006A",
+      "volumenes": 1
      },
      {
-      "smp_tejido": "011-058-042",
-      "smp_parcela": "011-058-041A",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "011-060-013",
-      "smp_parcela": "011-060-013A",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "011-060-016A",
-      "smp_parcela": "011-060-013A",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "011-063-013",
-      "smp_parcela": "011-063-013A",
+      "smp_tejido": "002-002-016",
+      "smp_parcela": "002-002-016A",
       "volumenes": 4
      },
      {
-      "smp_tejido": "011-063-014",
-      "smp_parcela": "011-063-013A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-063-015",
-      "smp_parcela": "011-063-013A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "011-063-016",
-      "smp_parcela": "011-063-013A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "011-063-017",
-      "smp_parcela": "011-063-013A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "011-072-004",
-      "smp_parcela": "011-072-004A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "011-072-005",
-      "smp_parcela": "011-072-004A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "011-075-001D",
-      "smp_parcela": "011-075-001A",
-      "volumenes": 12
-     },
-     {
-      "smp_tejido": "011-075-920A",
-      "smp_parcela": "011-075-021A",
-      "volumenes": 12
-     },
-     {
-      "smp_tejido": "011-082-012B",
-      "smp_parcela": "011-082-012H",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "011-084-020",
-      "smp_parcela": "011-084-020A",
-      "volumenes": 12
-     },
-     {
-      "smp_tejido": "011-084-021",
-      "smp_parcela": "011-084-020A",
-      "volumenes": 11
-     },
-     {
-      "smp_tejido": "013-002-018A",
-      "smp_parcela": "013-002-018B",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-002-020F",
-      "smp_parcela": "013-002-018B",
+      "smp_tejido": "002-005-007",
+      "smp_parcela": "002-005-007A",
       "volumenes": 5
      },
      {
-      "smp_tejido": "013-003-936",
-      "smp_parcela": "013-003-036",
+      "smp_tejido": "002-005-008",
+      "smp_parcela": "002-005-007A",
       "volumenes": 1
      },
      {
-      "smp_tejido": "013-004-024A",
-      "smp_parcela": "013-004-016C",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "013-004-024A",
-      "smp_parcela": "013-004-024B",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "013-004-024C",
-      "smp_parcela": "013-004-024D",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "013-005-907B",
-      "smp_parcela": "013-005-007C",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-006-002A",
-      "smp_parcela": "013-006-001F",
-      "volumenes": 11
-     },
-     {
-      "smp_tejido": "013-006-014",
-      "smp_parcela": "013-006-014A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-006-015",
-      "smp_parcela": "013-006-014A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-007-027",
-      "smp_parcela": "013-007-027A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-007-028",
-      "smp_parcela": "013-007-027A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-008-005",
-      "smp_parcela": "013-008-005A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-008-007",
-      "smp_parcela": "013-008-007A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-008-008",
-      "smp_parcela": "013-008-007A",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-008-023",
-      "smp_parcela": "013-008-023A",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "013-010-004",
-      "smp_parcela": "013-010-004A",
+      "smp_tejido": "002-009-008A",
+      "smp_parcela": "002-009-008C",
       "volumenes": 5
      },
      {
-      "smp_tejido": "013-011-009",
-      "smp_parcela": "013-011-009A",
+      "smp_tejido": "002-010-022D",
+      "smp_parcela": "002-010-022F",
+      "volumenes": 10
+     },
+     {
+      "smp_tejido": "002-013-002C",
+      "smp_parcela": "002-013-002E",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-014A-011G",
+      "smp_parcela": "002-014A-011I",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "002-019-031B",
+      "smp_parcela": "002-019-031C",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "002-019-032",
+      "smp_parcela": "002-019-031C",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "002-032-008",
+      "smp_parcela": "002-032-008A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-032-009",
+      "smp_parcela": "002-032-008A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-038-901A",
+      "smp_parcela": "002-038-001A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-038-901A",
+      "smp_parcela": "002-038-001B",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "002-041-022",
+      "smp_parcela": "002-041-022A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "002-041-023",
+      "smp_parcela": "002-041-022A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "002-045-016",
+      "smp_parcela": "002-045-016B",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "002-055-006A",
+      "smp_parcela": "002-055-006",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-055-006B",
+      "smp_parcela": "002-055-006",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-058-016",
+      "smp_parcela": "002-058-016A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-058-017",
+      "smp_parcela": "002-058-016A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "002-067-001A",
+      "smp_parcela": "002-067-001B",
       "volumenes": 9
      },
      {
-      "smp_tejido": "013-017-026",
-      "smp_parcela": "013-017-026A",
+      "smp_tejido": "002-067-001A",
+      "smp_parcela": "002-067-001C",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "002-067-006A",
+      "smp_parcela": "002-067-006D",
       "volumenes": 17
      },
      {
-      "smp_tejido": "013-019-015A",
-      "smp_parcela": "013-019-015B",
-      "volumenes": 6
+      "smp_tejido": "002-069-024A",
+      "smp_parcela": "002-069-024B",
+      "volumenes": 1
      },
      {
-      "smp_tejido": "013-019-019",
-      "smp_parcela": "013-019-015B",
-      "volumenes": 4
+      "smp_tejido": "002-069-024A",
+      "smp_parcela": "002-069-024C",
+      "volumenes": 14
      },
      {
-      "smp_tejido": "013-019-026",
-      "smp_parcela": "013-019-025A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "013-022-001",
-      "smp_parcela": "013-022-001A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-022-002",
-      "smp_parcela": "013-022-001A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-023-009F",
-      "smp_parcela": "013-023-009L",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-023-010A",
-      "smp_parcela": "013-023-010B",
-      "volumenes": 13
-     },
-     {
-      "smp_tejido": "013-025-040",
-      "smp_parcela": "013-025-040A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-025-043",
-      "smp_parcela": "013-025-045",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-026-023",
-      "smp_parcela": "013-026-022A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "013-027-024",
-      "smp_parcela": "013-027-023A",
+      "smp_tejido": "002-075-001A",
+      "smp_parcela": "002-075-001C",
       "volumenes": 12
      },
      {
-      "smp_tejido": "013-030-010",
-      "smp_parcela": "013-030-010A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "013-030-020",
-      "smp_parcela": "013-030-015A",
-      "volumenes": 16
-     },
-     {
-      "smp_tejido": "013-034-037",
-      "smp_parcela": "013-034-005E",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-037-035",
-      "smp_parcela": "013-037-036",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-038-016A",
-      "smp_parcela": "013-038-015C",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "013-041-006",
-      "smp_parcela": "013-041-004A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "013-042-005",
-      "smp_parcela": "013-042-004A",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "013-042-009",
-      "smp_parcela": "013-042-009A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "013-042-010",
-      "smp_parcela": "013-042-009A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-042-011",
-      "smp_parcela": "013-042-009A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-042-012",
-      "smp_parcela": "013-042-009A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-043-033",
-      "smp_parcela": "013-043-033A",
+      "smp_tejido": "002-075-001A",
+      "smp_parcela": "002-075-001D",
       "volumenes": 3
      },
      {
-      "smp_tejido": "013-046-003",
-      "smp_parcela": "013-046-001B",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-046-022",
-      "smp_parcela": "013-046-022A",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "013-046-023",
-      "smp_parcela": "013-046-022A",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "013-047-901A",
-      "smp_parcela": "013-047-001A",
-      "volumenes": 18
-     },
-     {
-      "smp_tejido": "013-050-007",
-      "smp_parcela": "013-050-007B",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-051-002",
-      "smp_parcela": "013-051-002A",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-051-007",
-      "smp_parcela": "013-051-002A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "013-051-095D",
-      "smp_parcela": "013-051-005D",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-051-095D",
-      "smp_parcela": "013-051-005E",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-052-003",
-      "smp_parcela": "013-052-003A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-053-001B",
-      "smp_parcela": "013-053-001C",
-      "volumenes": 16
-     },
-     {
-      "smp_tejido": "013-053-006",
-      "smp_parcela": "013-053-001C",
+      "smp_tejido": "002-075-001B",
+      "smp_parcela": "002-075-001D",
       "volumenes": 3
      },
      {
-      "smp_tejido": "013-056-013",
-      "smp_parcela": "013-056-013B",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-056-014",
-      "smp_parcela": "013-056-013B",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-056-015",
-      "smp_parcela": "013-056-013B",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-061-001",
-      "smp_parcela": "013-061-001A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-062-015",
-      "smp_parcela": "013-062-014A",
+      "smp_tejido": "003-005-044",
+      "smp_parcela": "003-005-044A",
       "volumenes": 3
      },
      {
-      "smp_tejido": "013-062-942B",
-      "smp_parcela": "013-062-042B",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-062-942B",
-      "smp_parcela": "013-062-042C",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-063-022",
-      "smp_parcela": "013-063-022A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-063-027",
-      "smp_parcela": "013-063-022A",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-063-028A",
-      "smp_parcela": "013-063-022A",
-      "volumenes": 9
-     },
-     {
-      "smp_tejido": "013-063-030",
-      "smp_parcela": "013-063-022A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-063-047",
-      "smp_parcela": "013-063-047A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "013-063-048",
-      "smp_parcela": "013-063-047A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-064-012",
-      "smp_parcela": "013-064-012A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-064-014",
-      "smp_parcela": "013-064-015B",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-064-045",
-      "smp_parcela": "013-064-044A",
-      "volumenes": 12
-     },
-     {
-      "smp_tejido": "013-067-010F",
-      "smp_parcela": "013-067-010B",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-068-015C",
-      "smp_parcela": "013-068-015L",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-069-007D",
-      "smp_parcela": "013-069-007G",
-      "volumenes": 20
-     },
-     {
-      "smp_tejido": "013-073-021",
-      "smp_parcela": "013-073-020A",
-      "volumenes": 5
-     },
-     {
-      "smp_tejido": "013-074-001A",
-      "smp_parcela": "013-074-001C",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-074-001B",
-      "smp_parcela": "013-074-001C",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-074-019A",
-      "smp_parcela": "013-074-019B",
-      "volumenes": 29
-     },
-     {
-      "smp_tejido": "013-074-028",
-      "smp_parcela": "013-074-019B",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-074-038A",
-      "smp_parcela": "013-074-038B",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-075-023",
-      "smp_parcela": "013-075-023A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-075-024",
-      "smp_parcela": "013-075-023A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-085-003",
-      "smp_parcela": "013-085-002A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-085-006",
-      "smp_parcela": "013-085-005B",
+      "smp_tejido": "003-005-045",
+      "smp_parcela": "003-005-044A",
       "volumenes": 11
      },
      {
-      "smp_tejido": "013-085-039",
-      "smp_parcela": "013-085-039A",
-      "volumenes": 3
+      "smp_tejido": "003-015A-006",
+      "smp_parcela": "003-015A-001",
+      "volumenes": 14
      },
      {
-      "smp_tejido": "013-085-043",
-      "smp_parcela": "013-085-043A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "013-091-004",
-      "smp_parcela": "013-091-004A",
-      "volumenes": 10
-     },
-     {
-      "smp_tejido": "013-091-008",
-      "smp_parcela": "013-091-008A",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-093-003A",
-      "smp_parcela": "013-093-003B",
+      "smp_tejido": "003-020-001",
+      "smp_parcela": "003-020-001A",
       "volumenes": 1
      },
      {
-      "smp_tejido": "013-093-005",
-      "smp_parcela": "013-093-003B",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-095-001",
-      "smp_parcela": "013-095-001A",
+      "smp_tejido": "003-020-002C",
+      "smp_parcela": "003-020-001A",
       "volumenes": 1
      },
      {
-      "smp_tejido": "013-095-002",
-      "smp_parcela": "013-095-001A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-095-003",
-      "smp_parcela": "013-095-001A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-095-008",
-      "smp_parcela": "013-095-001A",
+      "smp_tejido": "003-020-005B",
+      "smp_parcela": "003-020-001A",
       "volumenes": 16
      },
      {
-      "smp_tejido": "013-095-042",
-      "smp_parcela": "013-095-001A",
-      "volumenes": 2
-     },
-     {
-      "smp_tejido": "013-095-043",
-      "smp_parcela": "013-095-001A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-096-001A",
-      "smp_parcela": "013-096-001H",
-      "volumenes": 6
-     },
-     {
-      "smp_tejido": "013-097-002",
-      "smp_parcela": "013-097-002A",
-      "volumenes": 3
-     },
-     {
-      "smp_tejido": "013-097-002",
-      "smp_parcela": "013-097-028",
-      "volumenes": 1
-     },
-     {
-      "smp_tejido": "013-097-003",
-      "smp_parcela": "013-097-002A",
-      "volumenes": 4
-     },
-     {
-      "smp_tejido": "013-097-004",
-      "smp_parcela": "013-097-002A",
-      "volumenes": 7
-     },
-     {
-      "smp_tejido": "013-098-016B",
-      "smp_parcela": "013-098-016P",
-      "volumenes": 15
-     },
-     {
-      "smp_tejido": "013-098-016G",
-      "smp_parcela": "013-098-016Q",
+      "smp_tejido": "003-028-012B",
+      "smp_parcela": "003-028-012C",
       "volumenes": 9
      },
      {
-      "smp_tejido": "013-100-010",
-      "smp_parcela": "013-100-009A",
-      "volumenes": 12
+      "smp_tejido": "003-028-013A",
+      "smp_parcela": "003-028-012C",
+      "volumenes": 6
      },
      {
-      "smp_tejido": "013-101-027",
-      "smp_parcela": "013-101-027A",
-      "volumenes": 8
-     },
-     {
-      "smp_tejido": "015-004-027",
-      "smp_parcela": "015-004-026A",
-      "volumenes": 15
-     },
-     {
-      "smp_tejido": "015-013B-015",
-      "smp_parcela": "015-013B-015A",
+      "smp_tejido": "003-028-018",
+      "smp_parcela": "003-028-018A",
       "volumenes": 2
      },
      {
-      "smp_tejido": "015-013B-016",
-      "smp_parcela": "015-013B-015A",
+      "smp_tejido": "003-028-033A",
+      "smp_parcela": "003-028-018A",
+      "volumenes": 15
+     },
+     {
+      "smp_tejido": "003-035-005D",
+      "smp_parcela": "003-035-005F",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "003-042-025",
+      "smp_parcela": "003-042-025A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "003-042-026",
+      "smp_parcela": "003-042-025A",
       "volumenes": 3
+     },
+     {
+      "smp_tejido": "003-054-001A",
+      "smp_parcela": "003-054-001C",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "003-054-001B",
+      "smp_parcela": "003-054-001C",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "003-066B-001F",
+      "smp_parcela": "003-066B-001L",
+      "volumenes": 33
+     },
+     {
+      "smp_tejido": "003-098A-000",
+      "smp_parcela": "003-098A-001",
+      "volumenes": 18
+     },
+     {
+      "smp_tejido": "003-100A-001",
+      "smp_parcela": "003-100A-001B",
+      "volumenes": 11
+     },
+     {
+      "smp_tejido": "003-100A-001",
+      "smp_parcela": "003-100A-001C",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-001-007A",
+      "smp_parcela": "004-001-007H",
+      "volumenes": 9
+     },
+     {
+      "smp_tejido": "004-001-007B",
+      "smp_parcela": "004-001-007J",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-001-007C",
+      "smp_parcela": "004-001-007L",
+      "volumenes": 15
+     },
+     {
+      "smp_tejido": "004-001-007D",
+      "smp_parcela": "004-001-007M",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "004-002-006E",
+      "smp_parcela": "004-002-006C",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "004-002-006H",
+      "smp_parcela": "004-002-006F",
+      "volumenes": 15
+     },
+     {
+      "smp_tejido": "004-002-009C",
+      "smp_parcela": "004-002-009A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-002-010B",
+      "smp_parcela": "004-002-010A",
+      "volumenes": 9
+     },
+     {
+      "smp_tejido": "004-002-012",
+      "smp_parcela": "004-002-012B",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-003-001A",
+      "smp_parcela": "004-003-001C",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-003-021C",
+      "smp_parcela": "004-003-021A",
+      "volumenes": 24
+     },
+     {
+      "smp_tejido": "004-003-025B",
+      "smp_parcela": "004-003-025C",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-003-026B",
+      "smp_parcela": "004-003-025C",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-003-028B",
+      "smp_parcela": "004-003-027C",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-003-035",
+      "smp_parcela": "004-003-035A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-003-036",
+      "smp_parcela": "004-003-035A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-005-013",
+      "smp_parcela": "004-005-008C",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-006-002A",
+      "smp_parcela": "004-006-002C",
+      "volumenes": 13
+     },
+     {
+      "smp_tejido": "004-007-019",
+      "smp_parcela": "004-007-019A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-007-020",
+      "smp_parcela": "004-007-019A",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "004-007-023",
+      "smp_parcela": "004-007-022A",
+      "volumenes": 11
+     },
+     {
+      "smp_tejido": "004-010-005",
+      "smp_parcela": "004-010-005A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-010-006",
+      "smp_parcela": "004-010-005A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-010-007",
+      "smp_parcela": "004-010-005A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-010-027",
+      "smp_parcela": "004-010-027A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-010-028H",
+      "smp_parcela": "004-010-027A",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-012-005",
+      "smp_parcela": "004-012-005A",
+      "volumenes": 10
+     },
+     {
+      "smp_tejido": "004-012-031B",
+      "smp_parcela": "004-012-031A",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-013-029",
+      "smp_parcela": "004-013-029B",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-013-030",
+      "smp_parcela": "004-013-030B",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-013-032",
+      "smp_parcela": "004-013-032B",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-013-033",
+      "smp_parcela": "004-013-033B",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-013-039",
+      "smp_parcela": "004-013-039A",
+      "volumenes": 13
+     },
+     {
+      "smp_tejido": "004-014-008A",
+      "smp_parcela": "004-014-008D",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "004-014-014C",
+      "smp_parcela": "004-014-014B",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-015-028B",
+      "smp_parcela": "004-015-028C",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "004-018-001J",
+      "smp_parcela": "004-018-001F",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-019-024",
+      "smp_parcela": "004-019-024B",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-019-025",
+      "smp_parcela": "004-019-025B",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-019-026B",
+      "smp_parcela": "004-019-026C",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-019-028",
+      "smp_parcela": "004-019-028B",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-019-039",
+      "smp_parcela": "004-019-039A",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "004-020-044B",
+      "smp_parcela": "004-020-044A",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "004-021-931",
+      "smp_parcela": "004-021-031",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-021-931",
+      "smp_parcela": "004-021-032",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-024-007D",
+      "smp_parcela": "004-024-007E",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-024-008C",
+      "smp_parcela": "004-024-007E",
+      "volumenes": 10
+     },
+     {
+      "smp_tejido": "004-025-019D",
+      "smp_parcela": "004-025-019F",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-026-030A",
+      "smp_parcela": "004-026-030C",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-026-030B",
+      "smp_parcela": "004-026-030C",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-027-909A",
+      "smp_parcela": "004-027-009C",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-029-009A",
+      "smp_parcela": "004-029-010",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-030-019",
+      "smp_parcela": "004-030-019A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-030-020",
+      "smp_parcela": "004-030-019A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-031-008",
+      "smp_parcela": "004-031-008A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-031-009",
+      "smp_parcela": "004-031-008A",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "004-031-010",
+      "smp_parcela": "004-031-008A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-031-015",
+      "smp_parcela": "004-031-008A",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-031-026",
+      "smp_parcela": "004-031-026B",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-036-901F",
+      "smp_parcela": "004-036-001B",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-036-901F",
+      "smp_parcela": "004-036-001F",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-037-021",
+      "smp_parcela": "004-037-021A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-037-022",
+      "smp_parcela": "004-037-021A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-038-017C",
+      "smp_parcela": "004-038-017E",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-039-004C",
+      "smp_parcela": "004-039-004B",
+      "volumenes": 32
+     },
+     {
+      "smp_tejido": "004-041-908A",
+      "smp_parcela": "004-041-008A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-041-908A",
+      "smp_parcela": "004-041-008B",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-047-007",
+      "smp_parcela": "004-047-007B",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "004-047-008",
+      "smp_parcela": "004-047-008B",
+      "volumenes": 4
+     },
+     {
+      "smp_tejido": "004-047-009",
+      "smp_parcela": "004-047-009A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-047-009",
+      "smp_parcela": "004-047-009B",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "004-049-002C",
+      "smp_parcela": "004-049-002D",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "004-050-002",
+      "smp_parcela": "004-050-002A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-050-002",
+      "smp_parcela": "004-050-002B",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "004-050-004",
+      "smp_parcela": "004-050-004B",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-050-005",
+      "smp_parcela": "004-050-005A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-050-006A",
+      "smp_parcela": "004-050-005C",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-050-006A",
+      "smp_parcela": "004-050-006B",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-055-001",
+      "smp_parcela": "004-055-001A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "004-055-002A",
+      "smp_parcela": "004-055-001A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-055-002B",
+      "smp_parcela": "004-055-001A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-055-003",
+      "smp_parcela": "004-055-001A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "004-055-008",
+      "smp_parcela": "004-055-001A",
+      "volumenes": 13
+     },
+     {
+      "smp_tejido": "004-057-002",
+      "smp_parcela": "004-057-002A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-057-003",
+      "smp_parcela": "004-057-002A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "004-057-004",
+      "smp_parcela": "004-057-002A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "005-001-005",
+      "smp_parcela": "005-001-005A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-001-009",
+      "smp_parcela": "005-001-005A",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "005-004-002A",
+      "smp_parcela": "005-004-002",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "005-004-002A",
+      "smp_parcela": "005-004-003",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-004-005A",
+      "smp_parcela": "005-004-004A",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "005-008-005A",
+      "smp_parcela": "005-008-005B",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-008-024",
+      "smp_parcela": "005-008-024A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-011-002",
+      "smp_parcela": "005-011-002A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "005-011-010",
+      "smp_parcela": "005-011-010A",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "005-011-012",
+      "smp_parcela": "005-011-010A",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "005-011-039",
+      "smp_parcela": "005-011-002A",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "005-011-040",
+      "smp_parcela": "005-011-002A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-013-011A",
+      "smp_parcela": "005-013-011B",
+      "volumenes": 11
+     },
+     {
+      "smp_tejido": "005-013-015",
+      "smp_parcela": "005-013-011B",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "005-016-035B",
+      "smp_parcela": "005-016-035A",
+      "volumenes": 6
+     },
+     {
+      "smp_tejido": "005-017-032",
+      "smp_parcela": "005-017-032A",
+      "volumenes": 14
+     },
+     {
+      "smp_tejido": "005-019-001B",
+      "smp_parcela": "005-019-001A",
+      "volumenes": 16
+     },
+     {
+      "smp_tejido": "005-019-001B",
+      "smp_parcela": "005-019-025",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "005-022-008",
+      "smp_parcela": "005-022-008B",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-022-011",
+      "smp_parcela": "005-022-011A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-022-012",
+      "smp_parcela": "005-022-011A",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "005-024-007",
+      "smp_parcela": "005-024-007A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "005-024-010",
+      "smp_parcela": "005-024-010A",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-024-020B",
+      "smp_parcela": "005-024-020A",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "005-024-033",
+      "smp_parcela": "005-024-007A",
+      "volumenes": 35
+     },
+     {
+      "smp_tejido": "005-026-918",
+      "smp_parcela": "005-026-018",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-026-918",
+      "smp_parcela": "005-026-026B",
+      "volumenes": 12
+     },
+     {
+      "smp_tejido": "005-029-035",
+      "smp_parcela": "005-029-034A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "005-034-017",
+      "smp_parcela": "005-034-016A",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "005-034-020C",
+      "smp_parcela": "005-034-020E",
+      "volumenes": 2
+     },
+     {
+      "smp_tejido": "005-034-020D",
+      "smp_parcela": "005-034-020E",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "005-037-008",
+      "smp_parcela": "005-037-008A",
+      "volumenes": 16
+     },
+     {
+      "smp_tejido": "005-037-009",
+      "smp_parcela": "005-037-008A",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "005-037-010",
+      "smp_parcela": "005-037-008A",
+      "volumenes": 7
+     },
+     {
+      "smp_tejido": "005-042-011A",
+      "smp_parcela": "005-042-011B",
+      "volumenes": 3
+     },
+     {
+      "smp_tejido": "005-042-013",
+      "smp_parcela": "005-042-011B",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "005-043-005",
+      "smp_parcela": "005-043-005A",
+      "volumenes": 11
+     },
+     {
+      "smp_tejido": "005-043-006",
+      "smp_parcela": "005-043-005A",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "005-046-025",
+      "smp_parcela": "005-046-025A",
+      "volumenes": 5
+     },
+     {
+      "smp_tejido": "005-050-906",
+      "smp_parcela": "005-050-006",
+      "volumenes": 1
+     },
+     {
+      "smp_tejido": "005-053-001A",
+      "smp_parcela": "005-053-001B",
+      "volumenes": 8
+     },
+     {
+      "smp_tejido": "005-057-001R",
+      "smp_parcela": "005-057-001L",
+      "volumenes": 16
+     },
+     {
+      "smp_tejido": "006-004-008",
+      "smp_parcela": "006-004-008A",
+      "volumenes": 5
      }
     ],
     "campos": {
@@ -1763,9 +1764,24 @@
    "parcelas": {
     "leidos": 318046,
     "sin_smp": 110,
-    "en_alcance": 28907,
-    "sin_codigo": 12,
+    "invalidas_corregidas": 1,
+    "en_alcance": 317936,
+    "sin_codigo": 152,
     "sin_codigo_lista": [
+     "003-086B-002",
+     "003-086B-003",
+     "003-086B-004",
+     "003-086B-005",
+     "003-086B-006",
+     "003-086B-007",
+     "003-086B-008",
+     "003-086B-009",
+     "003-086B-010",
+     "003-086B-011",
+     "003-086B-012",
+     "003-086B-013",
+     "005-037-008A",
+     "010-097-019A",
      "011-037-012L",
      "011-055-025A",
      "013-002-018B",
@@ -1776,213 +1792,344 @@
      "017-064A-054B",
      "019-145-015E",
      "019-158-020B",
+     "020-027-022A",
+     "021-063-001A",
+     "022-066-004A",
+     "023-007-025A",
+     "023-015A-005B",
+     "023-015A-020A",
+     "023-073-007A",
+     "023-170-000A",
+     "024-036-001",
+     "024-100-008C",
+     "025-052B-009C",
+     "025-052B-009D",
+     "025-058-001C",
+     "025-059-020A",
+     "025-094-012A",
+     "025-109-001A",
+     "027-054-018E",
      "028-010-022B",
-     "028-050-011E"
+     "028-050-011E",
+     "029-005-030A",
+     "029-015-012A",
+     "029-084A-012A",
+     "029-112-001",
+     "030-004-007B",
+     "031-031-022A",
+     "031-037-035A",
+     "031-080-025A",
+     "031-095-010A",
+     "031-098-008B",
+     "032-046-011D",
+     "032-057H-001",
+     "032-057I-000",
+     "032-057J-000",
+     "032-057K-000",
+     "033-061-006A",
+     "034-005E-052",
+     "034-005E-053",
+     "035-035A-024A",
+     "035-061B-018A",
+     "035-072-036A",
+     "035-103-017A",
+     "037-018-027A",
+     "037-049-020A",
+     "037-116-025I",
+     "040-142-021A",
+     "041-076-018A",
+     "041-090-006A",
+     "041-097-017B",
+     "041-105-006A",
+     "041-129-021A",
+     "043-039-004K",
+     "043-140-012A",
+     "043-155-004A",
+     "043-166-033E",
+     "044-058-005O",
+     "044-058-005P",
+     "045-099-025A",
+     "046-024-029C",
+     "046-155C-001A",
+     "047-075-012",
+     "047-174-022A",
+     "047-177-015A",
+     "048-080-008G",
+     "048-098-018B",
+     "048-108-028A",
+     "049-122-010A",
+     "049-123-001C",
+     "049-128-034D",
+     "049-149-003A",
+     "051-005-001A",
+     "051-034-017C",
+     "051-051-017A",
+     "051-052-012M",
+     "051-065-024A",
+     "051-094-007A",
+     "052-055A-023",
+     "052-055B-001",
+     "053-020-007A",
+     "053-020-007B",
+     "053-115-001B",
+     "054-068A-001B",
+     "054-068D-001B",
+     "055-233-004A",
+     "062-006-006B",
+     "065-043-003A",
+     "066-002-032A",
+     "066-002-032B",
+     "066-023-016A",
+     "066-023-016B",
+     "066-023-016C",
+     "066-023-016D",
+     "066-023-016E",
+     "066-023-025A",
+     "066-023-025B",
+     "066-089-026A",
+     "068-123F-008A",
+     "069-085-001A",
+     "071-037-008A",
+     "072-115-007A",
+     "072-116B-016A",
+     "072-116B-017A",
+     "072-135-001E",
+     "073-054-009A",
+     "075-111-021F",
+     "076-014-043A",
+     "076-024-018",
+     "077-153-025B",
+     "078-064E-007A",
+     "079-065-018B",
+     "083-020-020B",
+     "083-117-005A",
+     "083-186-027A",
+     "087-071-022A",
+     "087-073-011A",
+     "093-023-011A",
+     "098-001W-001",
+     "098-001W-002",
+     "098-063Q-000",
+     "098-063R-000",
+     "098-063S-001",
+     "098-063S-002",
+     "098-063S-003",
+     "098-063T-000",
+     "098-063U-001",
+     "098-063U-002",
+     "098-063V-001",
+     "098-063V-002",
+     "098-063W-002A"
     ],
-    "sin_tejido": 595,
+    "sin_tejido": 9661,
     "sin_tejido_lista": [
-     "009-009-024",
-     "009-023-003",
-     "009-031-003",
-     "009-034-006N",
-     "009-041-003",
-     "009-042-026",
-     "009-051-031",
-     "009-051-032",
-     "009-053-026",
-     "009-061-033",
-     "009-061-040",
-     "009-063-003",
-     "009-068-028",
-     "009-076-014",
-     "009-081-017A",
-     "009-081-019",
-     "009-081-020",
-     "011-002-023",
-     "011-003-017E",
-     "011-011-000",
-     "011-012A-000",
-     "011-026B-000",
-     "011-029-000",
-     "011-031-017A",
-     "011-031-018A",
-     "011-031-019",
-     "011-031-020",
-     "011-031-021",
-     "011-031-022",
-     "011-031-023",
-     "011-031-024",
-     "011-031-025",
-     "011-031-026",
-     "011-031-027",
-     "011-031-028",
-     "011-031-029",
-     "011-031-030",
-     "011-031-032",
-     "011-032-002",
-     "011-033-014",
-     "011-039-004",
-     "011-039-005",
-     "011-045-031",
-     "011-049-012M",
-     "011-052-015A",
-     "011-053-000B",
-     "011-060-001O",
-     "011-061-009",
-     "011-062-000",
-     "011-064-000",
-     "011-066-000",
-     "013-003-037",
-     "013-005-027",
-     "013-009-005A",
-     "013-013-000",
-     "013-015-001B",
-     "013-024-000",
-     "013-024-001",
-     "013-025-025A",
-     "013-032-028",
-     "013-034-007",
-     "013-037-024",
-     "013-037-027B",
-     "013-037-028",
-     "013-038-009",
-     "013-040-010",
-     "013-040-019A",
-     "013-043-012",
-     "013-043-026",
-     "013-043-028",
-     "013-043-032",
-     "013-048-014",
-     "013-049-011",
-     "013-054-029",
-     "013-058-005",
-     "013-058-020",
-     "013-061-012",
-     "013-061-013",
-     "013-061-023",
-     "013-061-027",
-     "013-061-032",
-     "013-061-035",
-     "013-062-010",
-     "013-063-037",
-     "013-063-038",
-     "013-063-040",
-     "013-064-042",
-     "013-065-008",
-     "013-067-003",
-     "013-068-021",
-     "013-069-020",
-     "013-069-021",
-     "013-070-005",
-     "013-070-026",
-     "013-071-020",
-     "013-071-021",
-     "013-071-022",
-     "013-072-013",
-     "013-073-018",
-     "013-073-019",
-     "013-074-018",
-     "013-075-026",
-     "013-076-008",
-     "013-082-001B",
-     "013-082-019",
-     "013-082-042",
-     "013-082-051",
-     "013-085-019",
-     "013-086-000",
-     "013-090-014",
-     "013-091-030A",
-     "013-092-004",
-     "013-092-017A",
-     "013-092-035",
-     "013-099-021",
-     "013-102-009",
-     "015-003-041A",
-     "015-004-023",
-     "015-015-011U",
-     "015-027-009",
-     "015-033-000A",
-     "015-036-001C",
-     "015-037-000",
-     "015-038-000",
-     "015-039-000",
-     "015-041-031",
-     "015-043-013A",
-     "015-051-014",
-     "015-059-010",
-     "015-060-018A",
-     "015-061-010",
-     "015-077-000B",
-     "015-079-010B",
-     "015-080-015",
-     "015-081-037",
-     "015-083-001",
-     "015-090-009",
-     "015-090-010",
-     "015-095-003",
-     "015-096-008A",
-     "015-098-000",
-     "015-101-027",
-     "015-113-033",
-     "015-115-015B",
-     "015-115-018A",
-     "015-115-021A",
-     "015-122B-000",
-     "015-125-008",
-     "015-132-015",
-     "015-132-017B",
-     "015-133-007",
-     "015-134-000",
-     "015-138-026",
-     "015-140-005",
-     "015-143-010",
-     "015-151-000B",
-     "015-152-000B",
-     "015-153-001",
-     "015-155-000",
-     "015-162B-001S",
-     "015-162B-054B",
-     "015-162C-007",
-     "015-162C-008",
-     "015-162C-009",
-     "015-162E-000",
-     "015-162F-000",
-     "015-162G-000",
-     "015-162H-000",
-     "015-162I-000",
-     "015-162J-002",
-     "015-171-013A",
-     "015-174-000",
-     "015-175B-000",
-     "015-178A-001",
-     "015-178A-002",
-     "015-178A-003A",
-     "015-178A-003B",
-     "015-178A-003C",
-     "015-178C-000",
-     "017-003-024C",
-     "017-004-008",
-     "017-008-009",
-     "017-012-020",
-     "017-019-000",
-     "017-025-001C",
-     "017-032-012C",
-     "017-032-041",
-     "017-035-006",
-     "017-039-003",
-     "017-043-022B",
-     "017-050-010",
-     "017-050-014",
-     "017-050-018",
-     "017-050-029",
-     "017-050-030",
-     "017-051-020A",
-     "017-052-001",
-     "017-052-008",
-     "017-055-029",
-     "017-056-025"
+     "001-001-007A",
+     "001-001-020B",
+     "001-004-017A",
+     "001-004-028",
+     "001-006-008",
+     "001-006-012",
+     "001-007B-000",
+     "001-011-031",
+     "001-012-011",
+     "001-014-010",
+     "001-015-008",
+     "001-015-009",
+     "001-016-028",
+     "001-016-029",
+     "001-016-030",
+     "001-016-031",
+     "001-017B-000",
+     "001-027-017",
+     "001-027-018",
+     "001-028-014",
+     "001-035-015",
+     "001-044-016B",
+     "001-047-024",
+     "001-047-025",
+     "001-057A-000",
+     "001-058-000",
+     "001-059A-000B",
+     "001-062-000",
+     "001-065-000",
+     "001-066-000",
+     "001-067-000",
+     "001-071-000",
+     "001-072-001A",
+     "001-072-001B",
+     "001-073-000",
+     "001-074-000A",
+     "002-001-022C",
+     "002-002-005",
+     "002-003-006",
+     "002-003-018",
+     "002-004-001B",
+     "002-005-015C",
+     "002-007-009A",
+     "002-007-013",
+     "002-010-021B",
+     "002-011-028",
+     "002-012-019",
+     "002-012-020",
+     "002-013-003A",
+     "002-015-002A",
+     "002-022-013",
+     "002-022-014",
+     "002-024A-003",
+     "002-028-019B",
+     "002-028-020B",
+     "002-028-023B",
+     "002-028-024",
+     "002-028-025",
+     "002-029-003",
+     "002-029-024",
+     "002-030-007",
+     "002-031-002A",
+     "002-035-008",
+     "002-035-009",
+     "002-035-010A",
+     "002-037-024B",
+     "002-038-011",
+     "002-038-020",
+     "002-039-001",
+     "002-040-012F",
+     "002-044-000",
+     "002-045-006",
+     "002-045-017C",
+     "002-045-020C",
+     "002-048-020",
+     "002-049-001L",
+     "002-053-000B",
+     "002-053-000C",
+     "002-056-005A",
+     "002-057-006",
+     "002-058-004D",
+     "002-071B-000",
+     "002-074-000",
+     "002-078-000",
+     "002-080-000",
+     "003-002-000",
+     "003-007-000",
+     "003-010A-000",
+     "003-010B-000",
+     "003-010C-000",
+     "003-011A-000",
+     "003-011C-000",
+     "003-011D-000",
+     "003-012A-000",
+     "003-012B-000",
+     "003-012C-000",
+     "003-013A-000",
+     "003-013C-000",
+     "003-015A-002",
+     "003-016A-000A",
+     "003-017B-000",
+     "003-017C-000",
+     "003-024-001A",
+     "003-026-002C",
+     "003-035-001C",
+     "003-035-005E",
+     "003-036-012A",
+     "003-037-000",
+     "003-038A-000",
+     "003-039-001",
+     "003-039-002A",
+     "003-039-002B",
+     "003-040-002A",
+     "003-043A-000",
+     "003-051-000",
+     "003-055-004",
+     "003-055-005A",
+     "003-055-012",
+     "003-057A-000",
+     "003-062B-000",
+     "003-062D-004",
+     "003-066B-001N",
+     "003-066B-001O",
+     "003-066C-002",
+     "003-067B-000",
+     "003-068-000",
+     "003-069B-000",
+     "003-074C-000",
+     "003-086A-007",
+     "003-086A-008",
+     "003-086A-010",
+     "003-086A-011",
+     "003-086A-013",
+     "003-086A-014",
+     "003-086A-015",
+     "003-086A-016",
+     "003-086A-017",
+     "003-086A-018",
+     "003-086A-019",
+     "003-091A-001A",
+     "003-091A-001C",
+     "003-091A-002",
+     "003-098A-002",
+     "003-102-002",
+     "003-103-001",
+     "003-104-001",
+     "003-105-001",
+     "003-106-001",
+     "003-107-001",
+     "003-108-001A",
+     "003-109-001",
+     "003-110-001A",
+     "003-110-001B",
+     "003-111A-001",
+     "003-111B-001",
+     "003-112-001",
+     "003-113-001",
+     "003-114-001",
+     "003-115-001",
+     "003-116-001A",
+     "003-116-001B",
+     "003-117-001A",
+     "003-117-001B",
+     "003-118-001",
+     "003-119-001",
+     "003-120-001",
+     "003-121A-001A",
+     "003-121A-001B",
+     "003-121B-001",
+     "003-122-001",
+     "003-123-001",
+     "003-124-001",
+     "003-125-001",
+     "003-126-001",
+     "003-127-001A",
+     "003-127-001B",
+     "003-128-001",
+     "003-129-001",
+     "003-130-001",
+     "003-131A-001A",
+     "003-131A-001B",
+     "003-131B-001",
+     "003-132-001",
+     "003-133-001",
+     "003-134-001",
+     "003-135-001",
+     "003-136-001",
+     "003-136-002",
+     "003-137-001",
+     "003-138-001",
+     "003-139-001",
+     "003-139-002",
+     "003-140-001",
+     "003-140-002",
+     "003-140-003",
+     "003-140-004",
+     "003-140-005",
+     "003-140-006",
+     "003-141-001",
+     "003-141-002"
     ],
     "codigo_sin_parcela": [
+     "005-037-008",
+     "005-037-009",
+     "005-037-010",
+     "010-097-019",
+     "010-097-020",
      "011-037-012F",
      "011-037-012K",
      "011-055-025",
@@ -2000,18 +2147,222 @@
      "019-145-019C",
      "019-158-020A",
      "019-158-021",
+     "020-027-022",
+     "020-027-023",
+     "021-063-001",
+     "021-063-002",
+     "022-066-004",
+     "022-066-005B",
+     "023-007-025",
+     "023-007-026",
+     "023-015A-005A",
+     "023-015A-020",
+     "023-073-007",
+     "023-073-008A",
+     "023-170-000",
+     "024-036-000A",
+     "024-036-000D",
+     "024-036-000E",
+     "024-036-000F",
+     "024-100-008A",
+     "024-100-008B",
+     "024-100-009A",
+     "024-100-009B",
+     "025-058-001A",
+     "025-058-001B",
+     "025-058-002",
+     "025-059-020",
+     "025-059-021",
+     "025-109-001",
+     "025-109-040",
+     "027-054-018A",
+     "027-054-018C",
+     "027-054-018D",
      "028-010-022",
      "028-010-023",
      "028-050-011D",
-     "028-050-031B"
+     "028-050-031B",
+     "029-005-030",
+     "029-005-031",
+     "029-015-012",
+     "029-015-013",
+     "029-084A-012",
+     "029-084A-013",
+     "030-004-007A",
+     "030-004-015C",
+     "030-004-026A",
+     "030-004-035",
+     "031-031-022",
+     "031-031-023",
+     "031-037-035",
+     "031-037-036",
+     "031-080-025",
+     "031-080-026",
+     "031-095-010",
+     "031-095-011",
+     "031-098-008A",
+     "031-098-010",
+     "031-098-028",
+     "031-098-029",
+     "032-046-011B",
+     "032-046-043",
+     "033-061-006",
+     "033-061-007",
+     "034-005E-000A",
+     "035-035A-024",
+     "035-035A-025",
+     "035-061B-018",
+     "035-061B-019",
+     "035-072-036",
+     "035-072-037",
+     "035-072-038",
+     "035-072-039",
+     "035-103-017",
+     "035-103-018",
+     "037-018-027",
+     "037-018-028",
+     "037-049-020",
+     "037-049-021",
+     "037-116-025E",
+     "037-116-025F",
+     "040-142-021",
+     "040-142-022",
+     "040-142-023",
+     "040-142-025",
+     "040-142-026",
+     "040-142-027",
+     "041-076-018",
+     "041-076-019",
+     "041-090-006",
+     "041-090-007",
+     "041-090-008",
+     "041-090-009",
+     "041-097-017A",
+     "041-097-019",
+     "041-105-006",
+     "041-105-007",
+     "041-129-021",
+     "041-129-022",
+     "043-039-004J",
+     "043-039-014A",
+     "043-140-012",
+     "043-140-013",
+     "043-155-004",
+     "043-155-005",
+     "043-166-033B",
+     "043-166-033C",
+     "044-058-005M",
+     "045-099-025",
+     "045-099-026",
+     "046-024-029A",
+     "046-024-029B",
+     "047-174-022",
+     "047-174-023A",
+     "047-177-015",
+     "047-177-016",
+     "048-080-008C",
+     "048-080-008E",
+     "048-098-018A",
+     "048-098-019A",
+     "048-098-020A",
+     "048-098-021",
+     "048-108-028",
+     "048-108-029",
+     "049-122-010",
+     "049-122-011",
+     "049-123-001A",
+     "049-123-001B",
+     "049-128-034A",
+     "049-149-003",
+     "049-149-004",
+     "049-149-005",
+     "051-005-001",
+     "051-005-041",
+     "051-034-017A",
+     "051-034-017B",
+     "051-034-018",
+     "051-051-017",
+     "051-051-018",
+     "051-052-012L",
+     "051-052-024",
+     "051-052-032",
+     "051-065-024",
+     "051-065-025C",
+     "051-094-007",
+     "051-094-008",
+     "052-055A-000A",
+     "052-055A-000B",
+     "053-020-007C",
+     "053-115-000",
+     "054-068A-000",
+     "054-068D-000",
+     "055-233-004",
+     "055-233-005",
+     "062-006-006A",
+     "062-006-008B",
+     "065-043-003",
+     "065-043-004",
+     "066-002-032",
+     "066-023-016",
+     "066-023-025",
+     "066-089-026",
+     "066-089-027",
+     "068-123F-008",
+     "068-123F-009",
+     "069-085-001",
+     "069-085-002A",
+     "071-037-008",
+     "071-037-009A",
+     "072-116B-016",
+     "072-116B-017",
+     "072-135-001A",
+     "072-135-001C",
+     "072-135-001D",
+     "073-054-009",
+     "073-054-010",
+     "075-111-021D",
+     "075-111-021E",
+     "076-014-043",
+     "076-014-044",
+     "076-014-045"
     ],
     "tejido_sin_parcela": [
+     "002-049-001X",
+     "003-066B-001F",
+     "004-001-007E",
+     "004-032-006K",
+     "004-041-908A",
+     "005-024-033",
+     "006-027-907A",
+     "006-035A-907A",
+     "006-048C-003",
+     "006-050-010D",
+     "007-051-901A",
+     "007-052-004X",
+     "008-010-016B",
+     "008-012-921A",
+     "010-003A-013X",
+     "010-108-002X",
+     "010-108-002Y",
+     "010-112B-014",
      "011-060-016A",
      "011-075-920A",
+     "012-004-906",
+     "012-072-025",
      "013-003-936",
      "013-053-001B",
      "013-074-019A",
      "013-096-001X",
+     "014-007-946A",
+     "014-026-017",
+     "014-027-915A",
+     "014-029-001X",
+     "014-036-930",
+     "014-043-014B",
+     "014-045-010X",
+     "014-046-011",
+     "014-071-023",
+     "014-071-024",
      "015-052-028",
      "015-086-009X",
      "015-135-028",
@@ -2023,15 +2374,159 @@
      "017-079-001N",
      "017-080-001Y",
      "017-100A-021",
+     "018-066-902B",
+     "018-117-917A",
      "019-076-907B",
      "019-110-919A",
+     "020-031-9016",
+     "021-068-010B",
+     "021-105-002X",
+     "023-007-031",
+     "024-010-022X",
+     "024-084-006Y",
+     "025-019-001X",
+     "025-027-007X",
+     "025-032-002X",
+     "025-050A-003E",
+     "025-066-020",
+     "025-070-015D",
+     "026-008-000",
+     "026-012A-000",
+     "026-012F-001",
+     "026-028A-000G",
+     "026-037-008",
+     "027-047B-006A",
+     "027-146-000",
      "028-011-002X",
      "028-011-901A",
      "028-060-026A",
+     "029-014B-009A",
+     "029-083A-014",
+     "029-093-015",
+     "029-093-016",
+     "029-098B-007",
+     "030-053-903A",
+     "030-076-935A",
+     "031-021-916A",
+     "031-075-012",
+     "031-084-001X",
+     "032-018-001X",
+     "032-018-001Y",
+     "032-031-901A",
+     "033-009A-008Y",
+     "033-025-042",
+     "033-042B-901A",
+     "033-043C-024X",
+     "034-002-026B",
+     "034-062A-020",
+     "034-073A-014",
+     "034-098A-001Y",
+     "034-103A-000B",
+     "034-103J-001",
+     "035-015A-001",
+     "035-100-029",
      "036-028-017B",
      "036-063-906A",
      "036-088-933B",
-     "036-114-901A"
+     "036-114-901A",
+     "037-058-018B",
+     "037-071-023",
+     "037-086-007Y",
+     "037-090-026A",
+     "037-093-010C",
+     "037-102-925A",
+     "037-115-000",
+     "037-149-901C",
+     "038-075-000",
+     "038-090-000",
+     "038-179-003Y",
+     "039-029-020Y",
+     "039-051-001X",
+     "039-051-001Z",
+     "039-052-021",
+     "039-096-007A",
+     "041-085-002Z",
+     "042-030-015",
+     "043-177-019",
+     "044-058-005Y",
+     "045-006-000",
+     "045-007B-001Z",
+     "045-154-018",
+     "046-032-001Y",
+     "046-155C-901A",
+     "046-160-023X",
+     "047-190-909A",
+     "048-008-007A",
+     "048-155-005X",
+     "048-155-005Z",
+     "049-027V-000",
+     "049-040-005L",
+     "049-138-016X",
+     "049-138-016Y",
+     "049-152-005X",
+     "049-177A-000",
+     "050-011X-000",
+     "051-003-019Q",
+     "051-007-006",
+     "051-007-013",
+     "051-007-014",
+     "051-036-005X",
+     "051-078-022C",
+     "051-084-020",
+     "051-094-014",
+     "051-094-901S",
+     "051-125-014",
+     "052-038-005X",
+     "052-077A-002",
+     "053-088-004X",
+     "053-090-918B",
+     "053-090-918C",
+     "053-119A-911A",
+     "054-043A-901A",
+     "054-131-025",
+     "056-109D-000",
+     "056-109E-000",
+     "057-010-921A",
+     "057-014-006X",
+     "057-039A-005",
+     "057-067-021",
+     "058-079-000",
+     "059-035-008X",
+     "059-035-008Z",
+     "059-068-013A",
+     "059-080-908A",
+     "060-006A-908B",
+     "060-090-016L",
+     "060-090-016Y",
+     "060-103-006X",
+     "060-115-001X",
+     "060-128-002Z",
+     "061-149A-001Y",
+     "061-184-001C",
+     "062-039-003",
+     "062-077-009Y",
+     "062-116-001",
+     "063-005-001X",
+     "063-030-001D",
+     "063-100F-002",
+     "064-045X-000",
+     "064-084B-000B",
+     "064-099C-001",
+     "065-028-001A",
+     "065-037-030",
+     "065-113-004X",
+     "066-030B-007",
+     "067-019-012",
+     "071-020-001",
+     "071-062-922A",
+     "073-088-001",
+     "073-088-019",
+     "073-088-020",
+     "075-057-030",
+     "075-083A-000",
+     "076-134-013Y",
+     "077-007C-000",
+     "077-024B-021"
     ],
     "repetidas_lista": [],
     "campos": {
@@ -2079,8 +2574,9 @@
    },
    "manzanas": {
     "leidos": 12640,
-    "en_alcance": 1020,
+    "en_alcance": 12631,
     "sin_sm": 9,
+    "invalidas_corregidas": 1,
     "campos": {
      "id": [
       1,
@@ -2140,47 +2636,33 @@
     ]
    }
   },
-  "linderas": {
-   "013": {
-    "margen_m": 40,
-    "linderas": [
-     "009",
-     "011",
-     "015",
-     "017",
-     "019",
-     "028",
-     "036"
-    ]
-   }
-  },
   "pmtiles": {
    "tippecanoe": "tippecanoe v2.79.0",
    "parcelas": {
-    "bytes": 6836888
+    "bytes": 65852744
    },
    "manzanas": {
-    "bytes": 245343
+    "bytes": 2972988
    },
    "tejido": {
-    "bytes": 17329966
+    "bytes": 111378611
    }
   }
  },
  "verificacion": {
   "temas": {
    "manzanas": {
-    "bytes": 245343,
-    "teselas": 481,
+    "bytes": 2972988,
+    "teselas": 4537,
     "zoom": [
      13,
      17
     ],
     "limites": [
-     -58.470546,
-     -34.632236,
-     -58.38545,
-     -34.551789
+     -58.530416,
+     -34.703887,
+     -58.335142,
+     -34.527549
     ],
     "capas": [
      "default"
@@ -2188,17 +2670,17 @@
     "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR"
    },
    "parcelas": {
-    "bytes": 6836888,
-    "teselas": 477,
+    "bytes": 65852744,
+    "teselas": 4532,
     "zoom": [
      13,
      17
     ],
     "limites": [
-     -58.470511,
-     -34.632233,
-     -58.38545,
-     -34.55181
+     -58.530418,
+     -34.703817,
+     -58.335146,
+     -34.527549
     ],
     "capas": [
      "default"
@@ -2218,17 +2700,17 @@
     }
    },
    "tejido": {
-    "bytes": 17329966,
-    "teselas": 474,
+    "bytes": 111378611,
+    "teselas": 4196,
     "zoom": [
-     13,
+     15,
      17
     ],
     "limites": [
-     -58.470237,
-     -34.632239,
-     -58.385542,
-     -34.551815
+     -58.530415,
+     -34.70015,
+     -58.335709,
+     -34.531811
     ],
     "capas": [
      "default"
