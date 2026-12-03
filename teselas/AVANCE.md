@@ -1,6 +1,6 @@
 # Avance de las teselas propias
 
-Etapa: **4-secciones-linderas-013** · alcance: 013+, 013-017-021, 041-135-021@250 · generado 2026-12-03T04:54:01+00:00
+Etapa: **4-secciones-linderas-013** · alcance: 013+, 013-017-021, 041-135-021@250 · generado 2026-12-03T05:20:27+00:00
 
 | Sección | Parcelas | Con Código Urbanístico | Con edificio (Tejido) | Manzanas | Etapa | Fecha |
 |---|---:|---:|---:|---:|---|---|
