@@ -1,31 +1,36 @@
 {
  "manifiesto": {
+  "schema": 2,
+  "validado": true,
   "etapa": "4-secciones-linderas-013",
   "alcance": [
    "013+",
    "013-017-021",
    "041-135-021@250"
   ],
-  "generado": "2026-12-03T05:22:29+00:00",
-  "corrida": "47041332647",
+  "generado": "2026-12-03T16:05:16+00:00",
+  "corrida": "47145340273-1-32cfbc2",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
     "bytes": 245343,
+    "sha256": "89d6ba38c2f0116747ee45a24cfd2a91ed4730dcfea5135deff9736439c384a4",
     "zoom": [
      13,
      17
     ]
    },
    "parcelas": {
-    "bytes": 6836853,
+    "bytes": 6836842,
+    "sha256": "cd47ffdd0acbdb8f4b97a24dfb79bcfc33a89d9874f80f7f3c09f626a8e24ca2",
     "zoom": [
      13,
      17
     ]
    },
    "tejido": {
-    "bytes": 17329569,
+    "bytes": 17328360,
+    "sha256": "cbca5b9c340b2260a28ddb84312d46377e9576f4a51949b3e43ca1822d10c763",
     "zoom": [
      13,
      17
@@ -38,7 +43,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-12-03T05:17:36+00:00",
+    "descargado": "2026-12-03T16:01:44+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -47,7 +52,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-12-03T05:17:59+00:00",
+    "descargado": "2026-12-03T16:02:04+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -56,7 +61,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-12-03T05:18:44+00:00",
+    "descargado": "2026-12-03T16:02:46+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -65,7 +70,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-12-03T05:19:08+00:00",
+    "descargado": "2026-12-03T16:03:11+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
@@ -196,7 +201,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-12-03T05:17:36+00:00",
+   "descargado": "2026-12-03T16:01:44+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -271,7 +276,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-12-03T05:17:59+00:00",
+   "descargado": "2026-12-03T16:02:04+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -400,7 +405,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-12-03T05:18:44+00:00",
+   "descargado": "2026-12-03T16:02:46+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -469,12 +474,12 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-12-03T05:19:08+00:00",
+   "descargado": "2026-12-03T16:03:11+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-12-03T05:20:27+00:00",
+  "generado": "2026-12-03T16:04:06+00:00",
   "etapa": "4-secciones-linderas-013",
   "alcance": [
    "013+",
@@ -710,14 +715,14 @@
    "tejido": {
     "leidos": 1386616,
     "sin_smp": 42978,
-    "en_alcance": 196496,
-    "sin_smp_por_posicion": 2232,
+    "en_alcance": 196490,
+    "sin_smp_por_posicion": 2226,
     "vacias": 17,
     "invalidas_descartadas": 52,
-    "por_posicion": 4719,
-    "sin_parcela": 64,
+    "por_posicion": 4707,
+    "sin_parcela": 76,
     "invalidas_corregidas": 13,
-    "parcelas_con_edificio": 28314,
+    "parcelas_con_edificio": 28307,
     "reasignados_lista": [
      {
       "smp_tejido": "009-010-015",
@@ -1122,7 +1127,7 @@
      {
       "smp_tejido": "011-060-016A",
       "smp_parcela": "011-060-013A",
-      "volumenes": 7
+      "volumenes": 6
      },
      {
       "smp_tejido": "011-063-013",
@@ -1197,7 +1202,7 @@
      {
       "smp_tejido": "013-003-936",
       "smp_parcela": "013-003-036",
-      "volumenes": 2
+      "volumenes": 1
      },
      {
       "smp_tejido": "013-004-024A",
@@ -1773,7 +1778,7 @@
      "028-010-022B",
      "028-050-011E"
     ],
-    "sin_tejido": 593,
+    "sin_tejido": 600,
     "sin_tejido_lista": [
      "009-009-024",
      "009-023-003",
@@ -1945,6 +1950,7 @@
      "015-162H-000",
      "015-162I-000",
      "015-162J-002",
+     "015-162K-001",
      "015-171-013A",
      "015-174-000",
      "015-175B-000",
@@ -1973,8 +1979,7 @@
      "017-051-020A",
      "017-052-001",
      "017-052-008",
-     "017-055-029",
-     "017-056-025"
+     "017-055-029"
     ],
     "codigo_sin_parcela": [
      "011-037-012F",
@@ -2000,21 +2005,34 @@
      "028-050-031B"
     ],
     "tejido_sin_parcela": [
+     "011-060-016A",
      "011-075-920A",
+     "013-003-936",
      "013-053-001B",
      "013-074-019A",
      "013-096-001X",
      "015-052-028",
      "015-086-009X",
+     "015-135-028",
      "015-162A-005B",
      "015-162A-043",
      "017-022-006I",
+     "017-066-925",
      "017-067-010G",
      "017-079-001N",
      "017-080-001Y",
      "017-100A-021",
-     "028-011-002X"
+     "019-076-907B",
+     "019-110-919A",
+     "028-011-002X",
+     "028-011-901A",
+     "028-060-026A",
+     "036-028-017B",
+     "036-063-906A",
+     "036-088-933B",
+     "036-114-901A"
     ],
+    "repetidas_lista": [],
     "campos": {
      "id": [
       1,
@@ -2138,13 +2156,13 @@
   "pmtiles": {
    "tippecanoe": "tippecanoe v2.79.0",
    "parcelas": {
-    "bytes": 6836853
+    "bytes": 6836842
    },
    "manzanas": {
     "bytes": 245343
    },
    "tejido": {
-    "bytes": 17329569
+    "bytes": 17328360
    }
   }
  },
@@ -2169,7 +2187,7 @@
     "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR"
    },
    "parcelas": {
-    "bytes": 6836853,
+    "bytes": 6836842,
     "teselas": 477,
     "zoom": [
      13,
@@ -2199,7 +2217,7 @@
     }
    },
    "tejido": {
-    "bytes": 17329569,
+    "bytes": 17328360,
     "teselas": 474,
     "zoom": [
      13,
@@ -2236,6 +2254,7 @@
     }
    }
   },
-  "fallas": []
+  "fallas": [],
+  "estado": "aprobado"
  }
 }
