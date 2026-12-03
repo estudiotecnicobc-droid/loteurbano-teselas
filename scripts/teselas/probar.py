@@ -50,6 +50,9 @@ def main():
         # sin SMP, cruza dos parcelas: 30 % en 022 y 70 % en 026A → va a 026A por superficie
         ({"altura": 7}, {"type": "Polygon", "coordinates": [[[x0 + 0.00037, y0 + 0.00005], [x0 + 0.00047, y0 + 0.00005], [x0 + 0.00047, y0 + 0.00015],
                                                               [x0 + 0.00037, y0 + 0.00015], [x0 + 0.00037, y0 + 0.00005]]]}),
+        # sin SMP, 36 % en 022, 44 % en 026A y 20 % en la calle: sin mayoría → se dibuja igual, marcado «compartido»
+        ({"altura": 8}, {"type": "Polygon", "coordinates": [[[x0 + 0.00035, y0 + 0.00012], [x0 + 0.00035, y0 - 0.00003], [x0 + 0.00046, y0 - 0.00003],
+                                                              [x0 + 0.00046, y0 + 0.00012], [x0 + 0.00035, y0 + 0.00012]]]}),
     ])
     escribir(os.path.join(ent, "manzanas.geojsonl"), [({"sm": "13-17"}, cuadro(x0, y0, 0.001)), ({"sm": "013-018"}, cuadro(x0, y0 + 0.001, 0.001)),
                                                      ({"sm": "014-001"}, cuadro(x0 + 0.00125, y0, 0.001)),    # sección lindera, cruzando la calle (≈ 25 m)
@@ -108,7 +111,9 @@ def main():
         "volumen sin SMP ubicado por posición": te["sin_smp_por_posicion"] == 2 and any(t["smp"] == "013-017-022" and t.get("ubicado") == 1 for t in tejido),
         "volumen que cruza dos parcelas va a la de mayor superficie": any(t["smp"] == "013-017-026A" and t.get("altura") == 7 and t.get("ubicado") == 1 for t in tejido),
         "volumen sin parcela debajo contado y listado": te["sin_parcela"] == 1 and pa["tejido_sin_parcela"] == ["013-017-077"],
-        "volumen sin SMP lejos descartado": te["en_alcance"] == 6,
+        "volumen sin SMP lejos descartado": te["en_alcance"] == 7,
+        "volumen sin mayoría: se dibuja y queda marcado como compartido": te.get("sin_smp_compartido") == 1
+                                                                          and any(t.get("altura") == 8 and t.get("compartido") == 1 for t in tejido),
         "parcela repetida: se dibuja una sola vez y se anota": pa["smp_repetido"] == 1 and pa.get("smp_repetido_misma_forma") == 1
                                                                and sum(1 for p in parcelas if p["properties"]["smp"] == "013-017-022") == 1
                                                                and pa["repetidas_lista"] == [{"smp": "013-017-022", "misma_forma": True}],
@@ -136,7 +141,7 @@ def main():
         "relevamiento: solo en 2019 y solo en 2025": tt.get("solo_2019") == 5 and tt.get("solo_2025") == 1,
         "relevamiento: forma distinta detectada": tt.get("geometria_distinta") == 1 and tt.get("geometria_muy_distinta") == 1 and tt.get("geometria_comparada") == 2,
         "relevamiento: Código sin U.E.": tt.get("codigo_sin_ue") == 1,
-        "relevamiento: edificios ubicados por posición": tt.get("vol_ubicados_por_posicion") == 3 and tt.get("vol_sin_resolver") == 2,
+        "relevamiento: edificios ubicados por posición": tt.get("vol_ubicados_por_posicion") == 4 and tt.get("vol_sin_resolver") == 2,
         "relevamiento: manzanas sin parcelas y parcela fuera de su manzana": tt.get("manzanas_sin_parcelas") == 2 and tt.get("parcela_fuera_de_su_manzana") == 1 and tt.get("parcela_sin_manzana", 0) == 0,
         "relevamiento: coordenadas del Código controladas": rl.get("forma_comparable") is True and rl.get("coordenadas_codigo", {}).get("resultado") == "coinciden",
         "relevamiento: RELEVAMIENTO.md": os.path.exists(os.path.join(rep_dir, "RELEVAMIENTO.md")),

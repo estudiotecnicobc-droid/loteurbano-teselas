@@ -249,6 +249,18 @@ class Ubicador:
                 mejor, mejor_a = i, a
         return self.smp[mejor] if mejor is not None and area and mejor_a / area > 0.5 else None
 
+    def parcela_por_punto(self, g):
+        """Parcela donde cae el punto interior del volumen (sin medir superficie): solo para no dejar de dibujar un
+        edificio sin SMP que se reparte entre dos parcelas sin mayoría; se marca como «compartido»."""
+        if not self.ok:
+            return None
+        try:
+            punto = shape(g).representative_point()
+        except Exception:  # noqa: BLE001
+            return None
+        dentro = list(self.arbol.query(punto, predicate="intersects"))
+        return self.smp[dentro[0]] if len(dentro) == 1 else None
+
 
 def en_alcance(clave, prefijos, todo):
     if not clave:
@@ -509,7 +521,12 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
                         extra["ubicado"] = 1
                         k = nuevo
                     elif not k:
-                        continue
+                        alt = ubicar.parcela_por_punto(g)  # sin mayoría: se dibuja igual, marcado como compartido
+                        if not alt:
+                            continue
+                        e_te["sin_smp_compartido"] += 1
+                        extra.update({"ubicado": 1, "compartido": 1})
+                        k = alt
                     else:
                         e_te["sin_parcela"] += 1
                 cons = 1 if str(_campo(p, "consolidad", "consolidado") or "") in ("1", "1.0", "True", "true", "S", "SI") else 0
