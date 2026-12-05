@@ -110,9 +110,12 @@ def main():
             "distritos": [" ".join(dc), " ".join(db)], "distritos_ok": dc == db,
             "catalogacion": [prot, cu.get("catalogado")], "catalogacion_ok": cat_c_si == cat_b_si,
             "tipo_mza": [e.get("tipica"), cu.get("tipo_mza")],
-            "tipo_mza_ok": str(e.get("tipica") or "").strip().upper() == str(cu.get("tipo_mza") or "").strip().upper(),
+            # Ciudad 3D marca la manzana típica con «T» y deja vacío si es atípica; BA Data dice TIPICA / ATIPICA (o ATIPICO)
+            "tipo_mza_ok": ("TIPICA" if str(e.get("tipica") or "").strip().upper() in ("T", "TIPICA") else "ATIPICA")
+                           == ("TIPICA" if str(cu.get("tipo_mza") or "").strip().upper() == "TIPICA" else "ATIPICA"),
             "rivolta": [e.get("rivolta"), cu.get("rivolta")], "rivolta_ok": NUM(e.get("rivolta")) == NUM(cu.get("rivolta")),
         }
+        r["c3d"] = {k: e.get(k) for k in ("unidad_edificabilidad", "distrito_especial", "catalogacion", "tipica", "rivolta", "superficie_parcela")}
         res.append(r)
         print(f"{smp}: forma {'ok' if r['forma_ok'] else r['forma_ok']} · " + " ".join(
             f"{k[:-3]} {'ok' if v else 'DIF'}" for k, v in r["datos"].items() if k.endswith("_ok")), flush=True)

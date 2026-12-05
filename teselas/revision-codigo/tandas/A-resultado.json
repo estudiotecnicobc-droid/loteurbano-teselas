@@ -25,7 +25,7 @@
    100
   ],
   "tipo_mza": [
-   0,
+   98,
    100
   ],
   "rivolta": [
@@ -65,7 +65,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -104,7 +104,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -143,7 +143,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -182,7 +182,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -221,7 +221,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -260,7 +260,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -299,7 +299,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -338,7 +338,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -377,7 +377,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -416,7 +416,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -455,7 +455,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -494,7 +494,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -533,7 +533,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -572,7 +572,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -611,7 +611,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -650,7 +650,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -689,7 +689,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -728,7 +728,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -767,7 +767,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -806,7 +806,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -845,7 +845,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -884,7 +884,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -923,7 +923,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -962,7 +962,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1001,7 +1001,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1040,7 +1040,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1079,7 +1079,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1157,7 +1157,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      1.0
@@ -1196,7 +1196,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1235,7 +1235,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1274,7 +1274,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1313,7 +1313,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1352,7 +1352,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1391,7 +1391,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1430,7 +1430,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1469,7 +1469,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1508,7 +1508,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1547,7 +1547,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1586,7 +1586,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1625,7 +1625,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1664,7 +1664,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1703,7 +1703,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1742,7 +1742,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1781,7 +1781,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1820,7 +1820,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1859,7 +1859,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1898,7 +1898,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1937,7 +1937,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -1976,7 +1976,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2015,7 +2015,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2054,7 +2054,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2093,7 +2093,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2132,7 +2132,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2171,7 +2171,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2210,7 +2210,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2249,7 +2249,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2288,7 +2288,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2327,7 +2327,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2366,7 +2366,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2405,7 +2405,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2444,7 +2444,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2483,7 +2483,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2522,7 +2522,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2561,7 +2561,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2600,7 +2600,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2678,7 +2678,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2717,7 +2717,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2756,7 +2756,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2795,7 +2795,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2834,7 +2834,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2873,7 +2873,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2912,7 +2912,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2951,7 +2951,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -2990,7 +2990,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3029,7 +3029,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3068,7 +3068,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3107,7 +3107,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3146,7 +3146,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3185,7 +3185,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      1,
      1.0
@@ -3224,7 +3224,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3263,7 +3263,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3302,7 +3302,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3341,7 +3341,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3380,7 +3380,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3419,7 +3419,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3458,7 +3458,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3497,7 +3497,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3536,7 +3536,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3575,7 +3575,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3614,7 +3614,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3653,7 +3653,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3692,7 +3692,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3731,7 +3731,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3770,7 +3770,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3809,7 +3809,7 @@
      "",
      "ATIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3848,7 +3848,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3887,7 +3887,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3926,7 +3926,7 @@
      "T",
      "TIPICA"
     ],
-    "tipo_mza_ok": false,
+    "tipo_mza_ok": true,
     "rivolta": [
      0,
      0.0
@@ -3934,5 +3934,6 @@
     "rivolta_ok": true
    }
   }
- ]
+ ],
+ "nota": "tipo_mza recalculado el 5/12 con la equivalencia T = TIPICA, vacío = ATIPICA (la primera versión comparaba el texto literal)."
 }
