@@ -1,0 +1,67 @@
+name: Fichas de muestra
+
+# Arma solo las fichas por manzana de teselas/muestra-fichas.json (banco de pruebas del modo respaldo de LoteUrbano)
+# y las guarda en teselas/muestra-fichas/ de la misma rama. No toca la release «ultima» ni R2.
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - teselas/muestra-fichas.json
+      - scripts/teselas/fichas.py
+      - .github/workflows/fichas-muestra.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fichas-muestra-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fichas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Semana (clave de la caché de descargas)
+        id: semana
+        run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Caché de descargas de BA Data (solo lectura)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/teselas
+          key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}
+          restore-keys: |
+            teselas-fuentes-${{ steps.semana.outputs.s }}-
+            teselas-fuentes-
+      - name: Herramientas (GDAL, Python)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gdal-bin
+          pip install --quiet shapely
+      - name: 0. Prueba con datos sintéticos
+        run: python3 scripts/teselas/probar.py
+      - name: 1. Descarga de BA Data
+        run: python3 scripts/teselas/bajar.py --cache .cache/teselas --salida trabajo/teselas
+      - name: 2. Recorte a las manzanas de la muestra
+        run: |
+          python3 -c "import json;m=json.load(open('teselas/muestra-fichas.json'))['manzanas'];json.dump({'etapa':'muestra-fichas','alcance':m},open('/tmp/alcance.json','w'))"
+          cp teselas/avance.json /tmp/avance.json; cp teselas/AVANCE.md /tmp/AVANCE.md
+          python3 scripts/teselas/armar.py --trabajo trabajo/teselas --alcance /tmp/alcance.json
+          cp /tmp/avance.json teselas/avance.json; cp /tmp/AVANCE.md teselas/AVANCE.md
+      - name: 3. Fichas
+        run: python3 scripts/teselas/fichas.py --trabajo trabajo/teselas --muestra teselas/muestra-fichas.json --corrida "muestra-${GITHUB_RUN_ID}"
+      - name: Guardar las fichas en la rama
+        run: |
+          rm -rf teselas/muestra-fichas
+          mkdir -p teselas/muestra-fichas
+          cp trabajo/teselas/fichas/*.json teselas/muestra-fichas/
+          python3 -c "import json;r=json.load(open('trabajo/teselas/fichas-reporte.json'));f=json.load(open('trabajo/teselas/fuentes.json'));json.dump({'reporte':r,'fuentes':{t:{'fecha_recurso':(v.get('recurso') or {}).get('modificado'),'descargado':v.get('descargado'),'licencia':v.get('licencia')} for t,v in f.get('temas',{}).items()}},open('teselas/muestra-fichas/_reporte.json','w'),ensure_ascii=False,indent=1)"
+          git config user.name "loteurbano-teselas"
+          git config user.email "teselas@loteurbano.com.ar"
+          git add teselas/muestra-fichas
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Fichas de muestra ${GITHUB_RUN_ID}"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

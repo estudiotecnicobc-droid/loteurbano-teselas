@@ -75,6 +75,8 @@ jobs:
           key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}-${{ github.run_id }}
       - name: 2. Recorte, unión por SMP y PMTiles
         run: python3 scripts/teselas/armar.py --trabajo trabajo/teselas --tippecanoe
+      - name: 2b. Fichas por manzana (modo respaldo de LoteUrbano)
+        run: python3 scripts/teselas/fichas.py --trabajo trabajo/teselas
       - name: 3. Verificación de los PMTiles
         run: python3 scripts/teselas/verificar.py --trabajo trabajo/teselas
       - name: 4. Preparar la salida (PMTiles y manifiesto)
@@ -118,6 +120,14 @@ jobs:
             aws s3 cp "$f" "$dest/$(basename "$f")" --endpoint-url "$R2_ENDPOINT" \
               --content-type application/vnd.pmtiles --cache-control "public, max-age=31536000, immutable" --only-show-errors
           done
+          # Fichas por manzana (miles de JSON chicos): se suben en paralelo con cp --recursive
+          if [ -d salida-r2/fichas ]; then
+            aws s3 cp salida-r2/fichas "$dest/fichas" --recursive --endpoint-url "$R2_ENDPOINT" \
+              --content-type application/json --cache-control "public, max-age=31536000, immutable" --only-show-errors
+            local_n=$(ls salida-r2/fichas | wc -l)
+            remoto_n=$(aws s3 ls "$dest/fichas/" --endpoint-url "$R2_ENDPOINT" | wc -l)
+            [ "$remoto_n" = "$local_n" ] || { echo "Fichas: en R2 hay $remoto_n y local $local_n; no se publica el manifiesto."; exit 1; }
+          fi
           # Control antes de mover el manifiesto de la raíz: cada archivo subido tiene que pesar lo mismo que el local.
           for f in salida-r2/*.pmtiles; do
             remoto=$(aws s3api head-object --bucket "$R2_BUCKET" --key "v/${CORRIDA}/$(basename "$f")" --endpoint-url "$R2_ENDPOINT" --query ContentLength --output text)

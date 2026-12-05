@@ -81,7 +81,9 @@
         "ensanche",
         "apertura",
         "alicuota",
-        "inc_uva_21"
+        "inc_uva_21",
+        "fot_em_1",
+        "dist_cpu_1"
       ]
     },
     "tejido": {

@@ -66,6 +66,13 @@ def main():
                         "descargado": v.get("descargado"), "licencia": v.get("licencia"), "sha256": v.get("sha256")} for t, v in temas.items()},
         "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano.",
     }
+    # Fichas por manzana (fichas.py): van solo a R2, en v/<corrida>/fichas/<SSS-MMM>.json
+    dir_fichas = os.path.join(a.trabajo, "fichas")
+    rep_fichas = cargar("fichas-reporte.json")
+    n_fichas = len([n for n in os.listdir(dir_fichas) if n.endswith(".json")]) if os.path.isdir(dir_fichas) else 0
+    if n_fichas:
+        manifiesto["fichas"] = {"carpeta": "fichas/", "formato": 1, "manzanas": n_fichas, "parcelas": rep_fichas.get("parcelas"),
+                                "bytes": rep_fichas.get("bytes"), "nombre": "<SSS-MMM>.json"}
     if en_repo:
         json.dump(manifiesto, open(os.path.join(destino, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     para_r2 = aprobado
@@ -75,11 +82,14 @@ def main():
         os.makedirs(d2, exist_ok=True)
         for n in archivos:
             shutil.copy2(os.path.join(pm, n), os.path.join(d2, n))
+        if n_fichas:
+            shutil.copytree(dir_fichas, os.path.join(d2, "fichas"))
         json.dump(manifiesto, open(os.path.join(d2, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     sin_rutas = {t: {k: v for k, v in e.items() if k != "archivo"} for t, e in temas.items()}
     json.dump({"manifiesto": manifiesto, "en_repositorio": en_repo, "para_r2": para_r2, "total_mb": round(total / 1e6, 2), "fuentes": sin_rutas, "reporte": reporte, "verificacion": verif},
               open(os.path.join(RAIZ, "teselas", "ultima-corrida.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"[publicar] {len(archivos)} archivos, {total / 1e6:.2f} MB → release: {'sí' if en_repo else 'no (pasa el tope o hubo fallas)'} · R2: {'listo' if para_r2 else 'no'}", flush=True)
+    print(f"[publicar] {len(archivos)} archivos, {total / 1e6:.2f} MB → release: {'sí' if en_repo else 'no (pasa el tope o hubo fallas)'} · R2: {'listo' if para_r2 else 'no'}"
+          f" · fichas: {n_fichas}", flush=True)
     sys.exit(0)
 
 

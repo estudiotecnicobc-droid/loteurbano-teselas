@@ -204,6 +204,20 @@ def main():
         "controles: una capa fuera de CABA frena la publicación": any("límites dentro de CABA" in x for x in f_fuera),
         "controles: un cruce Parcelas–Código roto frena la publicación": any("sin Código" in x for x in f_cruce),
     })
+    # fichas.py: una ficha por manzana con parcelas, Código y edificios, a partir de lo que dejó armar.py
+    import fichas
+    rf = fichas.generar(trab, "prueba")
+    f17 = json.load(open(os.path.join(trab, "fichas", "013-017.json"), encoding="utf-8"))
+    lote = next((p for p in f17["parcelas"] if p["smp"] == "013-017-021"), {})
+    chequeos.update({
+        "fichas: una por manzana con parcelas": rf["manzanas"] == 1 and sorted(os.listdir(os.path.join(trab, "fichas"))) == ["013-017.json"],
+        "fichas: polígono de la manzana y de cada parcela": f17["manzana"]["type"] == "Polygon" and all(p["g"] for p in f17["parcelas"]) and len(f17["parcelas"]) == 4,
+        "fichas: Código del lote, sin propiedades de las teselas": lote.get("p", {}).get("cu_uni_edif_1") == 17.2 and "foco" not in lote["p"] and "con_cu" not in lote["p"],
+        "fichas: edificios del Tejido con altura": sum(1 for e in f17["edificios"] if e["smp"] == "013-017-021") == 2 and any(e["h"] == 9.5 and e.get("c") == 1 for e in f17["edificios"]),
+        "fichas: atribución y formato": f17["formato"] == 1 and "BA Data" in f17["atribucion"] and f17["corrida"] == "prueba",
+        "fichas: coordenadas con 7 decimales": all(len(str(c).split(".")[-1]) <= 7 for c in f17["parcelas"][0]["g"]["coordinates"][0][0]),
+        "fichas: con muestra solo se escriben las pedidas": fichas.generar(trab, "prueba", ["013-099"])["manzanas"] == 0,
+    })
     import armar
     cuadrado = cuadro(x0, y0)["coordinates"]
     chequeos["geometría con una parte vacía (caja de la Ciudad)"] = armar.caja_ok({"coordinates": [[], cuadrado]}) and not armar.caja_ok({"coordinates": [[], [[]]]}) and not armar.caja_ok({"coordinates": []})
