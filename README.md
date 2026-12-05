@@ -26,6 +26,11 @@ La última corrida está en la release [`ultima`](../../releases/tag/ultima): un
      está en Parcelas (subdivisiones o renumeraciones posteriores, o volúmenes sin SMP) se ubican por posición en la
      parcela que los contiene: llevan `ubicado: 1` y, si tenían otro SMP, `smp_tejido`. Genera un PMTiles por tema con
      Tippecanoe (capa `default`, zoom 13 a 17).
+   - `fichas.py`: una ficha JSON por manzana (`fichas/<SSS-MMM>.json`) con el polígono de la manzana, cada parcela
+     con su polígono y sus atributos del Código Urbanístico, y los edificios del Tejido. Es lo que lee el modo
+     respaldo de LoteUrbano cuando Ciudad 3D o Catastro no responden. Van solo a R2 (`v/<corrida>/fichas/`), no a la
+     release, y el manifiesto las anuncia en `fichas`. El workflow «Fichas de muestra» arma solo las manzanas de
+     `teselas/muestra-fichas.json` y las guarda en `teselas/muestra-fichas/` (banco de pruebas).
    - `verificar.py`: zoom, peso, capas, y que el lote de control y sus edificios aparezcan en el zoom 17.
    - `publicar.py`: arma la carpeta `salida/` con los PMTiles y el `manifiesto.json`; el workflow la sube a la
      release `ultima`. Si la verificación falla o el total pasa de 20 MB, la release queda con la corrida anterior.

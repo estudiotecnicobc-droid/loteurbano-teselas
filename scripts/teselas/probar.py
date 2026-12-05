@@ -204,6 +204,43 @@ def main():
         "controles: una capa fuera de CABA frena la publicación": any("límites dentro de CABA" in x for x in f_fuera),
         "controles: un cruce Parcelas–Código roto frena la publicación": any("sin Código" in x for x in f_cruce),
     })
+    # fichas.py: una ficha por manzana con parcelas, Código y edificios, a partir de lo que dejó armar.py
+    import fichas
+    rf = fichas.generar(trab, "prueba")
+    f17 = json.load(open(os.path.join(trab, "fichas", "013-017.json"), encoding="utf-8"))
+    lote = next((p for p in f17["parcelas"] if p["smp"] == "013-017-021"), {})
+    chequeos.update({
+        "fichas: una por manzana con parcelas": rf["manzanas"] == 1 and sorted(os.listdir(os.path.join(trab, "fichas"))) == ["013-017.json", "_indice.json"],
+        "fichas: índice de manzanas por caja": (lambda c: c[0] <= x0 and c[1] <= y0 and c[2] >= x0 + 0.0006 and c[3] >= y0 + 0.0002)(
+            json.load(open(os.path.join(trab, "fichas", "_indice.json")))["cajas"]["013-017"]),
+        "fichas: polígono de la manzana y de cada parcela": f17["manzana"]["type"] == "Polygon" and all(p["g"] for p in f17["parcelas"]) and len(f17["parcelas"]) == 4,
+        "fichas: Código del lote, sin propiedades de las teselas": lote.get("p", {}).get("cu_uni_edif_1") == 17.2 and "foco" not in lote["p"] and "con_cu" not in lote["p"],
+        "fichas: edificios del Tejido con altura": sum(1 for e in f17["edificios"] if e["smp"] == "013-017-021") == 2 and any(e["h"] == 9.5 and e.get("c") == 1 for e in f17["edificios"]),
+        "fichas: atribución y formato": f17["formato"] == 1 and "BA Data" in f17["atribucion"] and f17["corrida"] == "prueba",
+        "fichas: coordenadas con 7 decimales": all(len(str(c).split(".")[-1]) <= 7 for c in f17["parcelas"][0]["g"]["coordinates"][0][0]),
+    })
+    # publicar.py con fichas: van a salida-r2/fichas comprimidas con gzip y el manifiesto las anuncia
+    import gzip as _gz
+    trab5 = os.path.join(tmp, "trab5"); os.makedirs(os.path.join(trab5, "pmtiles"))
+    for n in ("manzanas", "parcelas", "tejido"):
+        open(os.path.join(trab5, "pmtiles", f"{n}.pmtiles"), "wb").write(b"PMTiles")
+    shutil.copytree(os.path.join(trab, "fichas"), os.path.join(trab5, "fichas"))
+    shutil.copy(os.path.join(trab, "fichas-reporte.json"), os.path.join(trab5, "fichas-reporte.json"))
+    json.dump({"estado": "aprobado", "fallas": [], "temas": {n: {"zoom": [13, 17]} for n in ("manzanas", "parcelas", "tejido")}}, open(os.path.join(trab5, "verificacion.json"), "w"))
+    ruta_uc5 = os.path.join(RAIZ, "teselas", "ultima-corrida.json")
+    uc5 = open(ruta_uc5, encoding="utf-8").read() if os.path.exists(ruta_uc5) else None
+    try:
+        d5, d52 = os.path.join(tmp, "sal5"), os.path.join(tmp, "sal5r2")
+        subprocess.run([sys.executable, os.path.join(AQUI, "publicar.py"), "--trabajo", trab5, "--destino", d5, "--destino-r2", d52, "--corrida", "5-1-abc"], capture_output=True, text=True)
+        m5 = json.load(open(os.path.join(d52, "manifiesto.json")))
+        f5 = json.loads(_gz.decompress(open(os.path.join(d52, "fichas", "013-017.json"), "rb").read()))
+    finally:
+        if uc5 is not None:
+            open(ruta_uc5, "w", encoding="utf-8").write(uc5)
+    chequeos.update({
+        "publicar: las fichas van a R2 comprimidas y el manifiesto las anuncia": m5.get("fichas", {}).get("manzanas") == 1 and m5["fichas"]["compresion"] == "gzip" and f5["sm"] == "013-017",
+        "fichas: con muestra solo se escriben las pedidas": fichas.generar(trab, "prueba", ["013-099"])["manzanas"] == 0,
+    })
     import armar
     cuadrado = cuadro(x0, y0)["coordinates"]
     chequeos["geometría con una parte vacía (caja de la Ciudad)"] = armar.caja_ok({"coordinates": [[], cuadrado]}) and not armar.caja_ok({"coordinates": [[], [[]]]}) and not armar.caja_ok({"coordinates": []})
