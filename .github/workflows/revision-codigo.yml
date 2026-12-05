@@ -1,0 +1,54 @@
+# Revisión del Código Urbanístico de BA Data en toda la Ciudad y armado de las tandas dirigidas (A, B y C) para
+# comparar contra Ciudad 3D (scripts/teselas/revisar_codigo.py). No consulta al GCBA ni publica nada en R2 ni en el sitio.
+# Consumo estimado: 6 a 10 minutos de Actions (repositorio público: gratis). Tope: 30 minutos (REGLAS.md 5 quater).
+name: Revisión del Código
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - teselas/revision-codigo/pedido-revision.txt
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: revision-codigo-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  revision:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Semana (clave de la caché de descargas)
+        id: semana
+        run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Caché de descargas de BA Data (solo lectura)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/teselas
+          key: teselas-fuentes-${{ steps.semana.outputs.s }}-${{ hashFiles('scripts/teselas/fuentes.json') }}
+          restore-keys: |
+            teselas-fuentes-${{ steps.semana.outputs.s }}-
+            teselas-fuentes-
+      - name: Herramientas (GDAL, Python)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gdal-bin
+          pip install --quiet shapely
+      - name: 1. Descarga de BA Data
+        run: python3 scripts/teselas/bajar.py --cache .cache/teselas --salida trabajo/teselas
+      - name: 2. Revisión y tandas
+        run: python3 scripts/teselas/revisar_codigo.py --trabajo trabajo/teselas --salida teselas/revision-codigo --excluir teselas/revision-codigo/ya-comparadas.json
+      - name: Guardar en la rama
+        run: |
+          git config user.name "loteurbano-teselas"
+          git config user.email "teselas@loteurbano.com.ar"
+          git add teselas/revision-codigo
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Revisión del Código y tandas (${GITHUB_RUN_ID}) [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

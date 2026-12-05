@@ -1,0 +1,42 @@
+# Compara una tanda de 100 parcelas contra Ciudad 3D (scripts/teselas/tanda_c3d.py). La tanda se elige con la
+# primera palabra de teselas/revision-codigo/pedido-tanda.txt (A, B o C). Autorizado por el autor el 5/12/2026:
+# 3 tandas, una por día. Consumo: unos 200 pedidos a Ciudad 3D (1 por segundo) y 5 minutos de Actions por tanda.
+# Se frena sola si Ciudad 3D rechaza o no responde. Tope: 15 minutos (REGLAS.md 5 quater).
+name: Tanda contra Ciudad 3D
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - teselas/revision-codigo/pedido-tanda.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tanda-c3d-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  tanda:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Herramientas
+        run: pip install --quiet shapely
+      - name: Comparar
+        run: |
+          T=$(awk 'NR==1{print toupper($1)}' teselas/revision-codigo/pedido-tanda.txt)
+          case "$T" in A|B|C) ;; *) echo "Tanda desconocida: $T"; exit 1;; esac
+          python3 scripts/teselas/tanda_c3d.py --tanda "$T" --carpeta teselas/revision-codigo
+      - name: Guardar en la rama
+        if: always()
+        run: |
+          git config user.name "loteurbano-teselas"
+          git config user.email "teselas@loteurbano.com.ar"
+          git add teselas/revision-codigo/tandas
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Tanda contra Ciudad 3D (${GITHUB_RUN_ID}) [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
