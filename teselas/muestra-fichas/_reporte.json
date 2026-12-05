@@ -1,0 +1,38 @@
+{
+ "reporte": {
+  "generado": "2026-12-05T09:51:47+00:00",
+  "corrida": "muestra-47506036608",
+  "manzanas": 88,
+  "parcelas": 2566,
+  "edificios": 14276,
+  "bytes": 8343325,
+  "mayor": {
+   "sm": "040-041",
+   "bytes": 233210
+  },
+  "secciones": 53,
+  "indice_bytes": 4653
+ },
+ "fuentes": {
+  "parcelas": {
+   "fecha_recurso": "2019-04-23T16:54:33.315968",
+   "descargado": "2026-12-05T09:48:35+00:00",
+   "licencia": "CC-BY-2.5-AR"
+  },
+  "manzanas": {
+   "fecha_recurso": "2026-11-04T18:13:14.109799",
+   "descargado": "2026-12-05T09:48:55+00:00",
+   "licencia": "CC-BY-2.5-AR"
+  },
+  "codigo": {
+   "fecha_recurso": "2025-05-14T00:00:00",
+   "descargado": "2026-12-05T09:49:33+00:00",
+   "licencia": "CC-BY-2.5-AR"
+  },
+  "tejido": {
+   "fecha_recurso": "2020-12-22T00:00:00",
+   "descargado": "2026-12-05T09:49:54+00:00",
+   "licencia": "CC-BY-2.5-AR"
+  }
+ }
+}
