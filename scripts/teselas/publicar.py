@@ -10,7 +10,7 @@ tiene ese tope (el paso 6 del workflow los sube cuando están cargadas las clave
 
 Uso: python3 scripts/teselas/publicar.py --trabajo trabajo/teselas [--destino salida] [--destino-r2 salida-r2] [--tope-mb 20]
 """
-import argparse, hashlib, json, os, shutil, sys
+import argparse, gzip, hashlib, json, os, shutil, sys
 from datetime import datetime, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -72,7 +72,7 @@ def main():
     n_fichas = len([n for n in os.listdir(dir_fichas) if n.endswith(".json") and not n.startswith("_")]) if os.path.isdir(dir_fichas) else 0
     if n_fichas:
         manifiesto["fichas"] = {"carpeta": "fichas/", "formato": 1, "manzanas": n_fichas, "parcelas": rep_fichas.get("parcelas"),
-                                "bytes": rep_fichas.get("bytes"), "nombre": "<SSS-MMM>.json", "indice": "_indice.json"}
+                                "bytes": rep_fichas.get("bytes"), "nombre": "<SSS-MMM>.json", "indice": "_indice.json", "compresion": "gzip"}
     if en_repo:
         json.dump(manifiesto, open(os.path.join(destino, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     para_r2 = aprobado
@@ -83,7 +83,11 @@ def main():
         for n in archivos:
             shutil.copy2(os.path.join(pm, n), os.path.join(d2, n))
         if n_fichas:
-            shutil.copytree(dir_fichas, os.path.join(d2, "fichas"))
+            # comprimidas con gzip (unas 7 veces menos): R2 las sirve con Content-Encoding: gzip y el navegador las abre solo
+            os.makedirs(os.path.join(d2, "fichas"), exist_ok=True)
+            for n in os.listdir(dir_fichas):
+                with open(os.path.join(dir_fichas, n), "rb") as fe, open(os.path.join(d2, "fichas", n), "wb") as fs:
+                    fs.write(gzip.compress(fe.read(), 9, mtime=0))
         json.dump(manifiesto, open(os.path.join(d2, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     sin_rutas = {t: {k: v for k, v in e.items() if k != "archivo"} for t, e in temas.items()}
     json.dump({"manifiesto": manifiesto, "en_repositorio": en_repo, "para_r2": para_r2, "total_mb": round(total / 1e6, 2), "fuentes": sin_rutas, "reporte": reporte, "verificacion": verif},

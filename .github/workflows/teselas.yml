@@ -123,7 +123,7 @@ jobs:
           # Fichas por manzana (miles de JSON chicos): se suben en paralelo con cp --recursive
           if [ -d salida-r2/fichas ]; then
             aws s3 cp salida-r2/fichas "$dest/fichas" --recursive --endpoint-url "$R2_ENDPOINT" \
-              --content-type application/json --cache-control "public, max-age=31536000, immutable" --only-show-errors
+              --content-type application/json --content-encoding gzip --cache-control "public, max-age=31536000, immutable" --only-show-errors
             local_n=$(ls salida-r2/fichas | wc -l)
             remoto_n=$(aws s3 ls "$dest/fichas/" --endpoint-url "$R2_ENDPOINT" | wc -l)
             [ "$remoto_n" = "$local_n" ] || { echo "Fichas: en R2 hay $remoto_n y local $local_n; no se publica el manifiesto."; exit 1; }

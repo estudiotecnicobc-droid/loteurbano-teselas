@@ -218,6 +218,27 @@ def main():
         "fichas: edificios del Tejido con altura": sum(1 for e in f17["edificios"] if e["smp"] == "013-017-021") == 2 and any(e["h"] == 9.5 and e.get("c") == 1 for e in f17["edificios"]),
         "fichas: atribución y formato": f17["formato"] == 1 and "BA Data" in f17["atribucion"] and f17["corrida"] == "prueba",
         "fichas: coordenadas con 7 decimales": all(len(str(c).split(".")[-1]) <= 7 for c in f17["parcelas"][0]["g"]["coordinates"][0][0]),
+    })
+    # publicar.py con fichas: van a salida-r2/fichas comprimidas con gzip y el manifiesto las anuncia
+    import gzip as _gz
+    trab5 = os.path.join(tmp, "trab5"); os.makedirs(os.path.join(trab5, "pmtiles"))
+    for n in ("manzanas", "parcelas", "tejido"):
+        open(os.path.join(trab5, "pmtiles", f"{n}.pmtiles"), "wb").write(b"PMTiles")
+    shutil.copytree(os.path.join(trab, "fichas"), os.path.join(trab5, "fichas"))
+    shutil.copy(os.path.join(trab, "fichas-reporte.json"), os.path.join(trab5, "fichas-reporte.json"))
+    json.dump({"estado": "aprobado", "fallas": [], "temas": {n: {"zoom": [13, 17]} for n in ("manzanas", "parcelas", "tejido")}}, open(os.path.join(trab5, "verificacion.json"), "w"))
+    ruta_uc5 = os.path.join(RAIZ, "teselas", "ultima-corrida.json")
+    uc5 = open(ruta_uc5, encoding="utf-8").read() if os.path.exists(ruta_uc5) else None
+    try:
+        d5, d52 = os.path.join(tmp, "sal5"), os.path.join(tmp, "sal5r2")
+        subprocess.run([sys.executable, os.path.join(AQUI, "publicar.py"), "--trabajo", trab5, "--destino", d5, "--destino-r2", d52, "--corrida", "5-1-abc"], capture_output=True, text=True)
+        m5 = json.load(open(os.path.join(d52, "manifiesto.json")))
+        f5 = json.loads(_gz.decompress(open(os.path.join(d52, "fichas", "013-017.json"), "rb").read()))
+    finally:
+        if uc5 is not None:
+            open(ruta_uc5, "w", encoding="utf-8").write(uc5)
+    chequeos.update({
+        "publicar: las fichas van a R2 comprimidas y el manifiesto las anuncia": m5.get("fichas", {}).get("manzanas") == 1 and m5["fichas"]["compresion"] == "gzip" and f5["sm"] == "013-017",
         "fichas: con muestra solo se escriben las pedidas": fichas.generar(trab, "prueba", ["013-099"])["manzanas"] == 0,
     })
     import armar
