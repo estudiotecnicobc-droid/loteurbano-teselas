@@ -5,14 +5,14 @@
   "013-017-021",
   "041-135-021@250"
  ],
- "generado": "2026-12-03T18:38:23+00:00",
+ "generado": "2026-12-05T00:50:14+00:00",
  "secciones": {
   "001": {
    "parcelas": 1087,
    "con_cu": 1087,
    "con_tejido": 1051,
    "manzanas": 81,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "002": {
@@ -20,7 +20,7 @@
    "con_cu": 1159,
    "con_tejido": 1110,
    "manzanas": 78,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "003": {
@@ -28,7 +28,7 @@
    "con_cu": 1068,
    "con_tejido": 954,
    "manzanas": 155,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "004": {
@@ -36,7 +36,7 @@
    "con_cu": 1384,
    "con_tejido": 1331,
    "manzanas": 61,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "005": {
@@ -44,7 +44,7 @@
    "con_cu": 1778,
    "con_tejido": 1736,
    "manzanas": 94,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "006": {
@@ -52,7 +52,7 @@
    "con_cu": 1881,
    "con_tejido": 1677,
    "manzanas": 128,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "007": {
@@ -60,7 +60,7 @@
    "con_cu": 1477,
    "con_tejido": 1461,
    "manzanas": 58,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "008": {
@@ -68,7 +68,7 @@
    "con_cu": 1805,
    "con_tejido": 1770,
    "manzanas": 75,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "009": {
@@ -76,7 +76,7 @@
    "con_cu": 2369,
    "con_tejido": 2352,
    "manzanas": 82,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "010": {
@@ -84,7 +84,7 @@
    "con_cu": 2431,
    "con_tejido": 2373,
    "manzanas": 131,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "011": {
@@ -92,7 +92,7 @@
    "con_cu": 2105,
    "con_tejido": 2073,
    "manzanas": 88,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "012": {
@@ -100,7 +100,7 @@
    "con_cu": 1837,
    "con_tejido": 1780,
    "manzanas": 86,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "013": {
@@ -108,7 +108,7 @@
    "con_cu": 2803,
    "con_tejido": 2739,
    "manzanas": 103,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "014": {
@@ -116,7 +116,7 @@
    "con_cu": 1953,
    "con_tejido": 1764,
    "manzanas": 73,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "015": {
@@ -124,7 +124,7 @@
    "con_cu": 4323,
    "con_tejido": 4261,
    "manzanas": 193,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "016": {
@@ -132,7 +132,7 @@
    "con_cu": 1872,
    "con_tejido": 1805,
    "manzanas": 86,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "017": {
@@ -140,7 +140,7 @@
    "con_cu": 3669,
    "con_tejido": 3619,
    "manzanas": 113,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "018": {
@@ -148,7 +148,7 @@
    "con_cu": 3603,
    "con_tejido": 3252,
    "manzanas": 165,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "019": {
@@ -156,7 +156,7 @@
    "con_cu": 5393,
    "con_tejido": 5301,
    "manzanas": 198,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "020": {
@@ -164,7 +164,7 @@
    "con_cu": 2279,
    "con_tejido": 2230,
    "manzanas": 73,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "021": {
@@ -172,7 +172,7 @@
    "con_cu": 2008,
    "con_tejido": 1972,
    "manzanas": 129,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "022": {
@@ -180,7 +180,7 @@
    "con_cu": 2343,
    "con_tejido": 2205,
    "manzanas": 72,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "023": {
@@ -188,7 +188,7 @@
    "con_cu": 2905,
    "con_tejido": 2850,
    "manzanas": 170,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "024": {
@@ -196,7 +196,7 @@
    "con_cu": 3005,
    "con_tejido": 2945,
    "manzanas": 108,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "025": {
@@ -204,7 +204,7 @@
    "con_cu": 2470,
    "con_tejido": 2344,
    "manzanas": 133,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "026": {
@@ -212,7 +212,7 @@
    "con_cu": 1112,
    "con_tejido": 1045,
    "manzanas": 110,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "027": {
@@ -220,7 +220,7 @@
    "con_cu": 3482,
    "con_tejido": 3412,
    "manzanas": 170,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "028": {
@@ -228,7 +228,7 @@
    "con_cu": 2186,
    "con_tejido": 2146,
    "manzanas": 68,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "029": {
@@ -236,7 +236,7 @@
    "con_cu": 2193,
    "con_tejido": 2167,
    "manzanas": 128,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "030": {
@@ -244,7 +244,7 @@
    "con_cu": 3064,
    "con_tejido": 2892,
    "manzanas": 96,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "031": {
@@ -252,7 +252,7 @@
    "con_cu": 3879,
    "con_tejido": 3837,
    "manzanas": 118,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "032": {
@@ -260,7 +260,7 @@
    "con_cu": 3347,
    "con_tejido": 3283,
    "manzanas": 133,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "033": {
@@ -268,7 +268,7 @@
    "con_cu": 2845,
    "con_tejido": 2795,
    "manzanas": 112,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "034": {
@@ -276,7 +276,7 @@
    "con_cu": 2443,
    "con_tejido": 2331,
    "manzanas": 141,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "035": {
@@ -284,7 +284,7 @@
    "con_cu": 3561,
    "con_tejido": 3493,
    "manzanas": 129,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "036": {
@@ -292,7 +292,7 @@
    "con_cu": 5171,
    "con_tejido": 4956,
    "manzanas": 147,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "037": {
@@ -300,7 +300,7 @@
    "con_cu": 4471,
    "con_tejido": 4393,
    "manzanas": 166,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "038": {
@@ -308,7 +308,7 @@
    "con_cu": 7147,
    "con_tejido": 7078,
    "manzanas": 248,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "039": {
@@ -316,7 +316,7 @@
    "con_cu": 2294,
    "con_tejido": 2257,
    "manzanas": 104,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "040": {
@@ -324,7 +324,7 @@
    "con_cu": 6090,
    "con_tejido": 5767,
    "manzanas": 201,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "041": {
@@ -332,7 +332,7 @@
    "con_cu": 4643,
    "con_tejido": 4585,
    "manzanas": 167,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "042": {
@@ -340,7 +340,7 @@
    "con_cu": 2819,
    "con_tejido": 2751,
    "manzanas": 94,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "043": {
@@ -348,7 +348,7 @@
    "con_cu": 4488,
    "con_tejido": 4414,
    "manzanas": 198,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "044": {
@@ -356,7 +356,7 @@
    "con_cu": 5750,
    "con_tejido": 5574,
    "manzanas": 252,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "045": {
@@ -364,7 +364,7 @@
    "con_cu": 4161,
    "con_tejido": 4116,
    "manzanas": 160,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "046": {
@@ -372,7 +372,7 @@
    "con_cu": 3577,
    "con_tejido": 3480,
    "manzanas": 173,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "047": {
@@ -380,7 +380,7 @@
    "con_cu": 5241,
    "con_tejido": 5173,
    "manzanas": 204,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "048": {
@@ -388,7 +388,7 @@
    "con_cu": 6027,
    "con_tejido": 5880,
    "manzanas": 195,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "049": {
@@ -396,7 +396,7 @@
    "con_cu": 5197,
    "con_tejido": 4912,
    "manzanas": 202,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "050": {
@@ -404,7 +404,7 @@
    "con_cu": 1792,
    "con_tejido": 1686,
    "manzanas": 76,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "051": {
@@ -412,7 +412,7 @@
    "con_cu": 4558,
    "con_tejido": 4522,
    "manzanas": 146,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "052": {
@@ -420,7 +420,7 @@
    "con_cu": 1948,
    "con_tejido": 1863,
    "manzanas": 84,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "053": {
@@ -428,7 +428,7 @@
    "con_cu": 4415,
    "con_tejido": 4216,
    "manzanas": 168,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "054": {
@@ -436,7 +436,7 @@
    "con_cu": 7880,
    "con_tejido": 7644,
    "manzanas": 256,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "055": {
@@ -444,7 +444,7 @@
    "con_cu": 3921,
    "con_tejido": 3592,
    "manzanas": 195,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "056": {
@@ -452,7 +452,7 @@
    "con_cu": 1653,
    "con_tejido": 1253,
    "manzanas": 142,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "057": {
@@ -460,7 +460,7 @@
    "con_cu": 3908,
    "con_tejido": 3849,
    "manzanas": 126,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "058": {
@@ -468,7 +468,7 @@
    "con_cu": 248,
    "con_tejido": 209,
    "manzanas": 22,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "059": {
@@ -476,7 +476,7 @@
    "con_cu": 6465,
    "con_tejido": 6387,
    "manzanas": 194,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "060": {
@@ -484,7 +484,7 @@
    "con_cu": 4953,
    "con_tejido": 4878,
    "manzanas": 165,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "061": {
@@ -492,7 +492,7 @@
    "con_cu": 5078,
    "con_tejido": 4942,
    "manzanas": 201,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "062": {
@@ -500,7 +500,7 @@
    "con_cu": 6575,
    "con_tejido": 6489,
    "manzanas": 212,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "063": {
@@ -508,7 +508,7 @@
    "con_cu": 5095,
    "con_tejido": 5056,
    "manzanas": 171,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "064": {
@@ -516,7 +516,7 @@
    "con_cu": 3745,
    "con_tejido": 3539,
    "manzanas": 178,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "065": {
@@ -524,7 +524,7 @@
    "con_cu": 4363,
    "con_tejido": 4314,
    "manzanas": 146,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "066": {
@@ -532,7 +532,7 @@
    "con_cu": 2226,
    "con_tejido": 1617,
    "manzanas": 131,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "067": {
@@ -540,7 +540,7 @@
    "con_cu": 5645,
    "con_tejido": 5606,
    "manzanas": 169,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "068": {
@@ -548,7 +548,7 @@
    "con_cu": 270,
    "con_tejido": 48,
    "manzanas": 46,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "069": {
@@ -556,7 +556,7 @@
    "con_cu": 4011,
    "con_tejido": 3980,
    "manzanas": 124,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "070": {
@@ -564,7 +564,7 @@
    "con_cu": 6,
    "con_tejido": 3,
    "manzanas": 1,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "071": {
@@ -572,7 +572,7 @@
    "con_cu": 3042,
    "con_tejido": 2986,
    "manzanas": 121,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "072": {
@@ -580,7 +580,7 @@
    "con_cu": 6443,
    "con_tejido": 6403,
    "manzanas": 255,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "073": {
@@ -588,7 +588,7 @@
    "con_cu": 3358,
    "con_tejido": 3189,
    "manzanas": 106,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "074": {
@@ -596,7 +596,7 @@
    "con_cu": 5101,
    "con_tejido": 5059,
    "manzanas": 177,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "075": {
@@ -604,7 +604,7 @@
    "con_cu": 3351,
    "con_tejido": 3336,
    "manzanas": 121,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "076": {
@@ -612,7 +612,7 @@
    "con_cu": 5304,
    "con_tejido": 5177,
    "manzanas": 182,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "077": {
@@ -620,7 +620,7 @@
    "con_cu": 4798,
    "con_tejido": 4711,
    "manzanas": 176,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "078": {
@@ -628,7 +628,7 @@
    "con_cu": 2272,
    "con_tejido": 2160,
    "manzanas": 140,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "079": {
@@ -636,7 +636,7 @@
    "con_cu": 6072,
    "con_tejido": 6042,
    "manzanas": 202,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "080": {
@@ -644,7 +644,7 @@
    "con_cu": 3174,
    "con_tejido": 2853,
    "manzanas": 125,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "081": {
@@ -652,7 +652,7 @@
    "con_cu": 6776,
    "con_tejido": 6729,
    "manzanas": 198,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "082": {
@@ -660,7 +660,7 @@
    "con_cu": 3531,
    "con_tejido": 3418,
    "manzanas": 120,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "083": {
@@ -668,7 +668,7 @@
    "con_cu": 6694,
    "con_tejido": 6581,
    "manzanas": 299,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "084": {
@@ -676,7 +676,7 @@
    "con_cu": 337,
    "con_tejido": 275,
    "manzanas": 32,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "085": {
@@ -684,7 +684,7 @@
    "con_cu": 4383,
    "con_tejido": 4341,
    "manzanas": 138,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "087": {
@@ -692,7 +692,7 @@
    "con_cu": 5408,
    "con_tejido": 5347,
    "manzanas": 185,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "089": {
@@ -700,7 +700,7 @@
    "con_cu": 3028,
    "con_tejido": 2990,
    "manzanas": 114,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "091": {
@@ -708,7 +708,7 @@
    "con_cu": 2595,
    "con_tejido": 2549,
    "manzanas": 81,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "093": {
@@ -716,7 +716,7 @@
    "con_cu": 7315,
    "con_tejido": 7175,
    "manzanas": 274,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "095": {
@@ -724,7 +724,7 @@
    "con_cu": 1587,
    "con_tejido": 1442,
    "manzanas": 77,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "096": {
@@ -732,7 +732,7 @@
    "con_cu": 54,
    "con_tejido": 28,
    "manzanas": 21,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "097": {
@@ -740,7 +740,7 @@
    "con_cu": 60,
    "con_tejido": 25,
    "manzanas": 25,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   },
   "098": {
@@ -748,7 +748,7 @@
    "con_cu": 151,
    "con_tejido": 74,
    "manzanas": 60,
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "etapa": "5-ciudad"
   }
  },

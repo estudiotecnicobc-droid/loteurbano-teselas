@@ -8,8 +8,8 @@
    "013-017-021",
    "041-135-021@250"
   ],
-  "generado": "2026-12-03T18:43:42+00:00",
-  "corrida": "47175424427-1-d3e7967",
+  "generado": "2026-12-05T00:55:33+00:00",
+  "corrida": "47456817215-1-e0e165b",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
@@ -43,7 +43,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-12-03T18:36:17+00:00",
+    "descargado": "2026-12-05T00:48:07+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -52,7 +52,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-12-03T18:36:35+00:00",
+    "descargado": "2026-12-05T00:48:24+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -61,7 +61,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-12-03T18:37:09+00:00",
+    "descargado": "2026-12-05T00:48:59+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -70,7 +70,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-12-03T18:37:28+00:00",
+    "descargado": "2026-12-05T00:49:19+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
@@ -201,7 +201,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-12-03T18:36:17+00:00",
+   "descargado": "2026-12-05T00:48:07+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -276,7 +276,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-12-03T18:36:35+00:00",
+   "descargado": "2026-12-05T00:48:24+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -405,7 +405,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-12-03T18:37:09+00:00",
+   "descargado": "2026-12-05T00:48:59+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -474,12 +474,12 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-12-03T18:37:28+00:00",
+   "descargado": "2026-12-05T00:49:19+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-12-03T18:38:23+00:00",
+  "generado": "2026-12-05T00:50:14+00:00",
   "etapa": "5-ciudad",
   "alcance": [
    "*",
@@ -1766,6 +1766,8 @@
     "sin_smp": 110,
     "invalidas_corregidas": 1,
     "en_alcance": 317936,
+    "sin_ue_con_distrito": 37179,
+    "secciones": 93,
     "sin_codigo": 152,
     "sin_codigo_lista": [
      "003-086B-002",
@@ -2529,6 +2531,7 @@
      "077-024B-021"
     ],
     "repetidas_lista": [],
+    "sin_ue_ni_distrito_lista": [],
     "campos": {
      "id": [
       1,
@@ -2738,6 +2741,102 @@
    }
   },
   "fallas": [],
+  "avisos": [],
+  "controles": [
+   {
+    "control": "parcelas con SMP repetido",
+    "valor": 0,
+    "umbral": "≤ 0,1 % de las parcelas",
+    "ok": true
+   },
+   {
+    "control": "parcelas sin Código Urbanístico",
+    "valor": "152 (0.05%)",
+    "umbral": "≤ 0,5 %",
+    "ok": true
+   },
+   {
+    "control": "SMP repetidos en el Código",
+    "valor": 0,
+    "umbral": "≤ 0,1 %",
+    "ok": true
+   },
+   {
+    "control": "parcelas sin U.E. ni distrito especial",
+    "valor": "0 (0.00%)",
+    "umbral": "≤ 0,5 %",
+    "ok": true
+   },
+   {
+    "control": "edificios sin SMP que no se dibujan",
+    "valor": "3258 (0.23%)",
+    "umbral": "≤ 0,5 % de los leídos",
+    "ok": true
+   },
+   {
+    "control": "secciones con parcelas",
+    "valor": 93,
+    "umbral": "≥ 90",
+    "ok": true
+   },
+   {
+    "control": "manzanas: límites dentro de CABA",
+    "valor": [
+     -58.5304,
+     -34.7039,
+     -58.3351,
+     -34.5275
+    ],
+    "umbral": "dentro de la envolvente",
+    "ok": true
+   },
+   {
+    "control": "parcelas: límites dentro de CABA",
+    "valor": [
+     -58.5304,
+     -34.7038,
+     -58.3351,
+     -34.5275
+    ],
+    "umbral": "dentro de la envolvente",
+    "ok": true
+   },
+   {
+    "control": "tejido: límites dentro de CABA",
+    "valor": [
+     -58.5304,
+     -34.7002,
+     -58.3357,
+     -34.5318
+    ],
+    "umbral": "dentro de la envolvente",
+    "ok": true
+   },
+   {
+    "control": "parcelas: cambio respecto de la corrida anterior",
+    "valor": "317936 → 317936 (+0.00%)",
+    "umbral": "entre -1% y +5%",
+    "ok": true
+   },
+   {
+    "control": "manzanas: cambio respecto de la corrida anterior",
+    "valor": "12631 → 12631 (+0.00%)",
+    "umbral": "entre -1% y +5%",
+    "ok": true
+   },
+   {
+    "control": "tejido: cambio respecto de la corrida anterior",
+    "valor": "1383336 → 1383336 (+0.00%)",
+    "umbral": "entre -1% y +5%",
+    "ok": true
+   },
+   {
+    "control": "codigo: cambio respecto de la corrida anterior",
+    "valor": "318013 → 318013 (+0.00%)",
+    "umbral": "entre -1% y +5%",
+    "ok": true
+   }
+  ],
   "estado": "aprobado"
  }
 }
