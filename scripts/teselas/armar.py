@@ -329,6 +329,14 @@ def corto(v):
     return isinstance(v, (int, float, bool)) or (isinstance(v, str) and len(v) <= 80)
 
 
+def vacio_no(v):
+    """Verdadero si el campo trae un valor (no vacío, no cero, no «-»)."""
+    if v is None:
+        return False
+    t = str(v).strip()
+    return t not in ("", "0", "0.0", "-", "None", "null")
+
+
 def elegir_campos(props, campos, prefijo="", excluir=()):
     out = {}
     low = {k.lower(): k for k in props}
@@ -453,7 +461,7 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
 
     # Parcelas del alcance (se leen primero: los edificios que no cruzan por SMP se ubican por posición)
     parcelas, vistas, e_pa, por_sec = [], set(), est(), defaultdict(Counter)
-    indice_pa, repetidas = {}, []  # SMP → posición en «parcelas»; SMP repetidos (se queda la primera, como relevar.py)
+    indice_pa, repetidas, sin_norma = {}, [], []  # SMP → posición en «parcelas»; SMP repetidos (se queda la primera, como relevar.py)
     if "parcelas" in rutas:
         t = cfg["temas"]["parcelas"]
         for f in recorrer(rutas["parcelas"]):
@@ -552,11 +560,21 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
                 s["parcelas"] += 1
                 s["con_cu"] += k in cu
                 s["con_tejido"] += k in con_tejido
+                if k in cu:  # con Código pero sin unidad de edificabilidad: ¿lo explica un distrito especial (APH, U, AE…)?
+                    c = cu[k]
+                    if not any(vacio_no(c.get(f"cu_uni_edif_{i}")) for i in range(1, 5)):
+                        if any(vacio_no(c.get(f"cu_dist_{i}_{t}")) for i in range(1, 5) for t in ("grp", "esp")):
+                            e_pa["sin_ue_con_distrito"] += 1
+                        else:
+                            e_pa["sin_ue_ni_distrito"] += 1
+                            s["sin_norma"] += 1
+                            if len(sin_norma) < 200:
+                                sin_norma.append(k)
         sin_cu = sorted(vistas - set(cu))
         sin_te = sorted(vistas - set(con_tejido))
-        rep["temas"]["parcelas"] = {**e_pa, "sin_codigo": len(sin_cu), "sin_codigo_lista": sin_cu[:200], "sin_tejido": len(sin_te), "sin_tejido_lista": sin_te[:200],
+        rep["temas"]["parcelas"] = {**e_pa, "secciones": len([x for x in por_sec.values() if x.get("parcelas")]), "sin_codigo": len(sin_cu), "sin_codigo_lista": sin_cu[:200], "sin_tejido": len(sin_te), "sin_tejido_lista": sin_te[:200],
                                     "codigo_sin_parcela": sorted(set(cu) - vistas)[:200], "tejido_sin_parcela": sorted(set(con_tejido) - vistas)[:200],
-                                    "repetidas_lista": repetidas,
+                                    "repetidas_lista": repetidas, "sin_ue_ni_distrito_lista": sin_norma,
                                     "campos": esquema(rutas["parcelas"])}
         for fo in focos:
             if fo not in vistas:

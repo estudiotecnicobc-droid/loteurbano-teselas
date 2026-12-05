@@ -95,7 +95,21 @@ def main():
     for tema in REQUERIDOS:
         if tema not in out:
             fallas.append(f"falta {tema}.pmtiles")
-    json.dump({"temas": out, "fallas": fallas, "estado": "aprobado" if not fallas else "rechazado"}, open(os.path.join(a.trabajo, "verificacion.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # Controles de calidad de los datos (controles.py): comparan también con la corrida anterior publicada
+    avisos, tabla = [], []
+    ruta_rep = os.path.join(a.trabajo, "reporte.json")
+    if os.path.exists(ruta_rep):
+        sys.path.insert(0, AQUI)
+        from controles import controlar
+        ruta_ant = os.path.join(RAIZ, "teselas", "ultima-corrida.json")
+        anterior = json.load(open(ruta_ant, encoding="utf-8")) if os.path.exists(ruta_ant) else None
+        f2, avisos, tabla = controlar(json.load(open(ruta_rep, encoding="utf-8")), out, anterior)
+        fallas += f2
+        for c in tabla:
+            print(f"{'ok   ' if c['ok'] else 'NO   '} {c['control']}: {c['valor']} (umbral {c['umbral']})", flush=True)
+        for x in avisos:
+            print(f"AVISO {x}", flush=True)
+    json.dump({"temas": out, "fallas": fallas, "avisos": avisos, "controles": tabla, "estado": "aprobado" if not fallas else "rechazado"}, open(os.path.join(a.trabajo, "verificacion.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for f in fallas:
         print(f"FALLA {f}", flush=True)
     sys.exit(1 if fallas else 0)

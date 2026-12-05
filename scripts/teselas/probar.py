@@ -184,7 +184,26 @@ def main():
         "publicar: aprobado, con versión e intento y hash por archivo": bool(bien) and bien["corrida"] == "1-2-abc1234" and bien["validado"] is True
                                                                        and all(len(v.get("sha256") or "") == 64 for v in bien["archivos"].values()),
     })
+    # controles.py: una fuente cortada, una capa fuera de CABA o un cruce roto frenan la publicación
     sys.path.insert(0, AQUI)
+    from controles import controlar
+    base_rep = {"alcance": ["*"], "temas": {"parcelas": {"en_alcance": 300000, "sin_codigo": 100, "secciones": 93, "sin_ue_ni_distrito": 10},
+                                           "codigo": {"en_alcance": 300100, "duplicados": 0}, "manzanas": {"en_alcance": 12000},
+                                           "tejido": {"leidos": 1000000, "en_alcance": 990000, "sin_smp": 40000, "sin_smp_por_posicion": 38000, "sin_smp_compartido": 100}}}
+    pm_ok = {"parcelas": {"limites": [-58.53, -34.70, -58.34, -34.53]}}
+    anterior = {"reporte": json.loads(json.dumps(base_rep))}
+    cortado = json.loads(json.dumps(base_rep)); cortado["temas"]["parcelas"]["en_alcance"] = 150000
+    sin_cruce = json.loads(json.dumps(base_rep)); sin_cruce["temas"]["parcelas"]["sin_codigo"] = 5000
+    f_ok, _, _ = controlar(base_rep, pm_ok, anterior)
+    f_cortado, _, _ = controlar(cortado, pm_ok, anterior)
+    f_fuera, _, _ = controlar(base_rep, {"parcelas": {"limites": [-58.53, -34.70, -57.0, -34.53]}}, anterior)
+    f_cruce, _, _ = controlar(sin_cruce, pm_ok, anterior)
+    chequeos.update({
+        "controles: corrida normal sin fallas": f_ok == [],
+        "controles: la mitad de las parcelas frena la publicación": any("parcelas: cambio" in x for x in f_cortado),
+        "controles: una capa fuera de CABA frena la publicación": any("límites dentro de CABA" in x for x in f_fuera),
+        "controles: un cruce Parcelas–Código roto frena la publicación": any("sin Código" in x for x in f_cruce),
+    })
     import armar
     cuadrado = cuadro(x0, y0)["coordinates"]
     chequeos["geometría con una parte vacía (caja de la Ciudad)"] = armar.caja_ok({"coordinates": [[], cuadrado]}) and not armar.caja_ok({"coordinates": [[], [[]]]}) and not armar.caja_ok({"coordinates": []})
