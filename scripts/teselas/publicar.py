@@ -69,10 +69,10 @@ def main():
     # Fichas por manzana (fichas.py): van solo a R2, en v/<corrida>/fichas/<SSS-MMM>.json
     dir_fichas = os.path.join(a.trabajo, "fichas")
     rep_fichas = cargar("fichas-reporte.json")
-    n_fichas = len([n for n in os.listdir(dir_fichas) if n.endswith(".json")]) if os.path.isdir(dir_fichas) else 0
+    n_fichas = len([n for n in os.listdir(dir_fichas) if n.endswith(".json") and not n.startswith("_")]) if os.path.isdir(dir_fichas) else 0
     if n_fichas:
         manifiesto["fichas"] = {"carpeta": "fichas/", "formato": 1, "manzanas": n_fichas, "parcelas": rep_fichas.get("parcelas"),
-                                "bytes": rep_fichas.get("bytes"), "nombre": "<SSS-MMM>.json"}
+                                "bytes": rep_fichas.get("bytes"), "nombre": "<SSS-MMM>.json", "indice": "_indice.json"}
     if en_repo:
         json.dump(manifiesto, open(os.path.join(destino, "manifiesto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     para_r2 = aprobado

@@ -210,7 +210,9 @@ def main():
     f17 = json.load(open(os.path.join(trab, "fichas", "013-017.json"), encoding="utf-8"))
     lote = next((p for p in f17["parcelas"] if p["smp"] == "013-017-021"), {})
     chequeos.update({
-        "fichas: una por manzana con parcelas": rf["manzanas"] == 1 and sorted(os.listdir(os.path.join(trab, "fichas"))) == ["013-017.json"],
+        "fichas: una por manzana con parcelas": rf["manzanas"] == 1 and sorted(os.listdir(os.path.join(trab, "fichas"))) == ["013-017.json", "_indice.json"],
+        "fichas: índice de manzanas por caja": (lambda c: c[0] <= x0 and c[1] <= y0 and c[2] >= x0 + 0.0006 and c[3] >= y0 + 0.0002)(
+            json.load(open(os.path.join(trab, "fichas", "_indice.json")))["cajas"]["013-017"]),
         "fichas: polígono de la manzana y de cada parcela": f17["manzana"]["type"] == "Polygon" and all(p["g"] for p in f17["parcelas"]) and len(f17["parcelas"]) == 4,
         "fichas: Código del lote, sin propiedades de las teselas": lote.get("p", {}).get("cu_uni_edif_1") == 17.2 and "foco" not in lote["p"] and "con_cu" not in lote["p"],
         "fichas: edificios del Tejido con altura": sum(1 for e in f17["edificios"] if e["smp"] == "013-017-021") == 2 and any(e["h"] == 9.5 and e.get("c") == 1 for e in f17["edificios"]),

@@ -38,6 +38,26 @@ def geom(g):
     return {"type": g["type"], "coordinates": redondear(g["coordinates"])}
 
 
+def caja(*geoms):
+    """[oeste, sur, este, norte] de una o más geometrías (5 decimales, ≈ 1 m, redondeado hacia afuera)."""
+    xs, ys = [], []
+
+    def rec(c):
+        if c and isinstance(c[0], (int, float)):
+            xs.append(c[0]); ys.append(c[1])
+        else:
+            for x in c or []:
+                rec(x)
+    for g in geoms:
+        if g:
+            rec(g.get("coordinates"))
+    if not xs:
+        return None
+    f = 1e5
+    import math
+    return [math.floor(min(xs) * f) / f, math.floor(min(ys) * f) / f, math.ceil(max(xs) * f) / f, math.ceil(max(ys) * f) / f]
+
+
 def manzana_de(smp):
     return smp.rsplit("-", 1)[0]
 
@@ -134,10 +154,14 @@ def generar(trabajo, corrida, muestra=None):
     secciones = repartir(geo, tmp)
     rep["secciones"] = len(secciones)
     mayor = (0, None)
+    indice = {}
     for s in secciones:
         for sm, ficha in fichas_de_seccion(tmp, s, meta).items():
             if elegidas and sm not in elegidas:
                 continue
+            c = caja(ficha["manzana"], *[p["g"] for p in ficha["parcelas"]])
+            if c:
+                indice[sm] = c
             txt = json.dumps(ficha, ensure_ascii=False, separators=(",", ":"))
             with open(os.path.join(destino, f"{sm}.json"), "w", encoding="utf-8") as f:
                 f.write(txt)
@@ -149,6 +173,11 @@ def generar(trabajo, corrida, muestra=None):
             if b > mayor[0]:
                 mayor = (b, sm)
     rep["mayor"] = {"sm": mayor[1], "bytes": mayor[0]}
+    # índice de manzanas por caja: permite encontrar la ficha de un punto (una dirección geocodificada) sin el GCBA
+    if indice:
+        txt = json.dumps({"formato": FORMATO, "corrida": corrida, "atribucion": ATRIBUCION, "cajas": dict(sorted(indice.items()))}, ensure_ascii=False, separators=(",", ":"))
+        open(os.path.join(destino, "_indice.json"), "w", encoding="utf-8").write(txt)
+        rep["indice_bytes"] = len(txt.encode("utf-8"))
     shutil.rmtree(tmp, ignore_errors=True)
     json.dump(rep, open(os.path.join(trabajo, "fichas-reporte.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return rep
