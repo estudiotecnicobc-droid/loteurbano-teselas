@@ -8,8 +8,8 @@
    "013-017-021",
    "041-135-021@250"
   ],
-  "generado": "2026-12-05T00:55:33+00:00",
-  "corrida": "47456817215-1-e0e165b",
+  "generado": "2026-12-05T10:56:19+00:00",
+  "corrida": "47511022469-1-c395fff",
   "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR",
   "archivos": {
    "manzanas": {
@@ -21,8 +21,8 @@
     ]
    },
    "parcelas": {
-    "bytes": 65852744,
-    "sha256": "b9ca4decc4ea234f525d431dff60c288e0b5d684d53d0317d7155f5ada68422b",
+    "bytes": 66577108,
+    "sha256": "b4f797e5ac3e7fc0f756a6e7ead52a30f5f01cc7c83cf2a5d6cd196c80ae81cd",
     "zoom": [
      13,
      17
@@ -43,7 +43,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/parcelas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/parcelas/parcelas_catastrales.zip",
     "fecha_recurso": "2019-04-23T16:54:33.315968",
-    "descargado": "2026-12-05T00:48:07+00:00",
+    "descargado": "2026-12-05T10:47:30+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4"
    },
@@ -52,7 +52,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/manzanas",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/manzanas/manzanas_catastrales.zip",
     "fecha_recurso": "2026-11-04T18:13:14.109799",
-    "descargado": "2026-12-05T00:48:24+00:00",
+    "descargado": "2026-12-05T10:47:48+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165"
    },
@@ -61,7 +61,7 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/codigo-urbanistico",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/codigo-urbanistico/codigo-urbanistico.zip",
     "fecha_recurso": "2025-05-14T00:00:00",
-    "descargado": "2026-12-05T00:48:59+00:00",
+    "descargado": "2026-12-05T10:48:25+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c"
    },
@@ -70,16 +70,26 @@
     "catalogo": "https://data.buenosaires.gob.ar/dataset/tejido-urbano",
     "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/tejido-urbano/tejido.zip",
     "fecha_recurso": "2020-12-22T00:00:00",
-    "descargado": "2026-12-05T00:49:19+00:00",
+    "descargado": "2026-12-05T10:48:46+00:00",
     "licencia": "CC-BY-2.5-AR",
     "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2"
    }
   },
-  "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano."
+  "nota": "Solo datos publicados en BA Data. No incluye resultados de LoteUrbano.",
+  "fichas": {
+   "carpeta": "fichas/",
+   "formato": 1,
+   "manzanas": 12569,
+   "parcelas": 317936,
+   "bytes": 878143958,
+   "nombre": "<SSS-MMM>.json",
+   "indice": "_indice.json",
+   "compresion": "gzip"
+  }
  },
  "en_repositorio": false,
  "para_r2": true,
- "total_mb": 180.2,
+ "total_mb": 180.93,
  "fuentes": {
   "parcelas": {
    "paquete": "parcelas",
@@ -201,7 +211,7 @@
    ],
    "sha256": "dab304e864223078206e93f565cbab569e63dc8bc15de7a9d08d0143ecf00fb4",
    "bytes": 76993410,
-   "descargado": "2026-12-05T00:48:07+00:00",
+   "descargado": "2026-12-05T10:47:30+00:00",
    "licencia_ok": true
   },
   "manzanas": {
@@ -276,7 +286,7 @@
    ],
    "sha256": "8817fd1aec0aa2c367a395a74f6dc953bae4b9f2ae4b793975b107ad9dbe1165",
    "bytes": 1674988,
-   "descargado": "2026-12-05T00:48:24+00:00",
+   "descargado": "2026-12-05T10:47:48+00:00",
    "licencia_ok": true
   },
   "codigo": {
@@ -405,7 +415,7 @@
    ],
    "sha256": "409d2acb1ccebe8da65648eb7ec6c77e4509ffa40e665ab95ef3c1e17dc9993c",
    "bytes": 78949924,
-   "descargado": "2026-12-05T00:48:59+00:00",
+   "descargado": "2026-12-05T10:48:25+00:00",
    "licencia_ok": true
   },
   "tejido": {
@@ -454,9 +464,7 @@
      "modificado": "2021-05-10T00:00:00",
      "descripcion": "Edificación de la Ciudad especificada según altura y dividida por barrios.",
      "cdn": {
-      "last_modified": "Mon, 10 May 2021 16:46:53 GMT",
-      "bytes": 1087959837,
-      "etag": "\"520e51-40d8f31d-5c1fc86521940\""
+      "error": "HTTP Error 503: Service Unavailable"
      }
     },
     {
@@ -474,12 +482,12 @@
    ],
    "sha256": "236b942949f38be196af2d48c8e8c2666504238e8135b74a8f4f0a89d92acbd2",
    "bytes": 168706392,
-   "descargado": "2026-12-05T00:49:19+00:00",
+   "descargado": "2026-12-05T10:48:46+00:00",
    "licencia_ok": true
   }
  },
  "reporte": {
-  "generado": "2026-12-05T00:50:14+00:00",
+  "generado": "2026-12-05T10:49:41+00:00",
   "etapa": "5-ciudad",
   "alcance": [
    "*",
@@ -1762,11 +1770,12 @@
     }
    },
    "parcelas": {
+    "sin_ue_ni_distrito": 0,
+    "sin_ue_con_distrito": 37179,
     "leidos": 318046,
     "sin_smp": 110,
     "invalidas_corregidas": 1,
     "en_alcance": 317936,
-    "sin_ue_con_distrito": 37179,
     "secciones": 93,
     "sin_codigo": 152,
     "sin_codigo_lista": [
@@ -2642,7 +2651,7 @@
   "pmtiles": {
    "tippecanoe": "tippecanoe v2.79.0",
    "parcelas": {
-    "bytes": 65852744
+    "bytes": 66577108
    },
    "manzanas": {
     "bytes": 2972988
@@ -2673,7 +2682,7 @@
     "atribucion": "Datos: GCBA – BA Data, CC BY 2.5 AR"
    },
    "parcelas": {
-    "bytes": 65852744,
+    "bytes": 66577108,
     "teselas": 4532,
     "zoom": [
      13,

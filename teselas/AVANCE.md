@@ -1,6 +1,6 @@
 # Avance de las teselas propias
 
-Etapa: **5-ciudad** · alcance: *, 013-017-021, 041-135-021@250 · generado 2026-12-05T00:50:14+00:00
+Etapa: **5-ciudad** · alcance: *, 013-017-021, 041-135-021@250 · generado 2026-12-05T10:49:41+00:00
 
 | Sección | Parcelas | Con Código Urbanístico | Con edificio (Tejido) | Manzanas | Etapa | Fecha |
 |---|---:|---:|---:|---:|---|---|
