@@ -461,7 +461,9 @@ def armar(trabajo, alcance_json, entradas, tippecanoe):
 
     # Parcelas del alcance (se leen primero: los edificios que no cruzan por SMP se ubican por posición)
     parcelas, vistas, e_pa, por_sec = [], set(), est(), defaultdict(Counter)
-    indice_pa, repetidas, sin_norma = {}, [], []  # SMP → posición en «parcelas»; SMP repetidos (se queda la primera, como relevar.py)
+    indice_pa, repetidas, sin_norma = {}, [], []
+    e_pa["sin_ue_ni_distrito"] += 0  # que la cuenta figure en el reporte aunque sea 0
+    e_pa["sin_ue_con_distrito"] += 0  # SMP → posición en «parcelas»; SMP repetidos (se queda la primera, como relevar.py)
     if "parcelas" in rutas:
         t = cfg["temas"]["parcelas"]
         for f in recorrer(rutas["parcelas"]):

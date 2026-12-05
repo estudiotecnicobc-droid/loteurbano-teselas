@@ -41,8 +41,8 @@ def controlar(reporte, temas_pm, anterior=None):
     # 3. Parcelas sin unidad de edificabilidad ni distrito especial (las de APH, U, AE… tienen su propio régimen)
     if "sin_ue_ni_distrito" in pa or "sin_ue_con_distrito" in pa:
         sn = pa.get("sin_ue_ni_distrito", 0)
-        # Primera corrida con este control (4/12/2026): queda como aviso hasta conocer el valor real; después, falla.
-        control("parcelas sin U.E. ni distrito especial", f"{sn} ({_pct(sn, n_pa):.2%})", "≤ 0,5 %", _pct(sn, n_pa) <= 0.005, grave=False)
+        # Corrida 47456817215 (4/12/2026): 0 en toda la Ciudad (las 37.179 sin U.E. tienen distrito especial): pasa a falla.
+        control("parcelas sin U.E. ni distrito especial", f"{sn} ({_pct(sn, n_pa):.2%})", "≤ 0,5 %", _pct(sn, n_pa) <= 0.005)
 
     # 4. Edificios que no se pudieron ubicar y no se dibujan
     sin_dibujar = te.get("sin_smp", 0) - te.get("sin_smp_por_posicion", 0) - te.get("sin_smp_compartido", 0)
