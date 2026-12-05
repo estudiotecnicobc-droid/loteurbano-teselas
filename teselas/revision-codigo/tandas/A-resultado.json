@@ -1,0 +1,3938 @@
+{
+ "tanda": "A",
+ "consultado": "2026-12-05T13:40:27+00:00",
+ "fuente": "Ciudad 3D y Catastro (epok.buenosaires.gob.ar)",
+ "pedidos": 200,
+ "pedidas": 100,
+ "comparadas": 100,
+ "errores": [],
+ "frenado": null,
+ "resumen": {
+  "forma": [
+   100,
+   100
+  ],
+  "ue": [
+   100,
+   100
+  ],
+  "distritos": [
+   100,
+   100
+  ],
+  "catalogacion": [
+   90,
+   100
+  ],
+  "tipo_mza": [
+   0,
+   100
+  ],
+  "rivolta": [
+   99,
+   100
+  ]
+ },
+ "parcelas": [
+  {
+   "smp": "039-011-015E",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 295.4,
+    "sup_ba": 295.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U28",
+     "U28"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "060-102A-001",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 134.9,
+    "sup_ba": 134.9,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "013-054-013",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 132.1,
+    "sup_ba": 132.1,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9991,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH32",
+     "APH32"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "097-001R-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 5264.5,
+    "sup_ba": 5264.4,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U11 UP",
+     "U11 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "064-096B-011B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 3409.3,
+    "sup_ba": 3409.5,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "050-078B-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 130235.6,
+    "sup_ba": 130235.5,
+    "dif_sup_pct": -0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE41",
+     "EE41"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "009-066-019",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 192.3,
+    "sup_ba": 192.3,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "055-241-021B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 65.3,
+    "sup_ba": 65.3,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9989,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "080-083-026",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 696.9,
+    "sup_ba": 697.0,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "038-137A-025",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 249.3,
+    "sup_ba": 249.4,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "051-041-006",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 399.4,
+    "sup_ba": 399.6,
+    "dif_sup_pct": 0.04,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "089-096-001A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 344.0,
+    "sup_ba": 344.0,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "029-089B-001",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 397.2,
+    "sup_ba": 397.1,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE31",
+     "AE31"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "001-034-018",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 776.8,
+    "sup_ba": 776.8,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH51",
+     "APH51"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "008-056-009",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 104.9,
+    "sup_ba": 104.9,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH1",
+     "APH1"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "037-132-005",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 359.6,
+    "sup_ba": 359.5,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "031-074-021",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 239.0,
+    "sup_ba": 239.1,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "003-059-018D",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 934.2,
+    "sup_ba": 934.2,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE1314 APH51",
+     "AE1314 APH51"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "004-003-014",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 322.6,
+    "sup_ba": 322.5,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH114",
+     "APH114"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "023-122-006A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 696.6,
+    "sup_ba": 696.5,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "026-035B-020",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 194.7,
+    "sup_ba": 194.8,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH6",
+     "APH6"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "010-098-016",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 184.8,
+    "sup_ba": 184.7,
+    "dif_sup_pct": -0.03,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "035-089-017",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 330.8,
+    "sup_ba": 330.8,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U20",
+     "U20"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "076-068-012",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 92.3,
+    "sup_ba": 92.2,
+    "dif_sup_pct": -0.07,
+    "iou": 0.9991,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "018-059-026",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 340.5,
+    "sup_ba": 340.5,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH7",
+     "APH7"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "053-119B-010",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 163.3,
+    "sup_ba": 163.2,
+    "dif_sup_pct": -0.07,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH48",
+     "APH48"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "020-044-039B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 1530.5,
+    "sup_ba": 1530.5,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "074-116-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 10158.6,
+    "sup_ba": 10158.6,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE",
+     "EE"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "069-021-010B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 48.2,
+    "sup_ba": 48.3,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9991,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     1.0
+    ],
+    "rivolta_ok": false
+   }
+  },
+  {
+   "smp": "014-071-001A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 243.3,
+    "sup_ba": 243.3,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH114",
+     "APH114"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "011-086-017A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 646.8,
+    "sup_ba": 646.8,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "049-027-000E",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 818878.4,
+    "sup_ba": 818876.8,
+    "dif_sup_pct": -0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE47 UP",
+     "EE47 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "INTEGRAL",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "017-064C-015",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 374.5,
+    "sup_ba": 374.4,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "047-135-016D",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 300.6,
+    "sup_ba": 300.6,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "036-099-001B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 120.3,
+    "sup_ba": 120.3,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9991,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "083-122-010A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 255.1,
+    "sup_ba": 255.0,
+    "dif_sup_pct": -0.05,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH36",
+     "APH36"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "063-100F-026",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 248.6,
+    "sup_ba": 248.7,
+    "dif_sup_pct": 0.05,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U79 UF",
+     "U79 UF"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "048-109B-001G",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 1110.9,
+    "sup_ba": 1111.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH15",
+     "APH15"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "075-099-009",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 228.8,
+    "sup_ba": 228.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "073-014-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 12830.3,
+    "sup_ba": 12830.2,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "016-041-012",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 664.8,
+    "sup_ba": 664.7,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "072-142-011A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 249.6,
+    "sup_ba": 249.6,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "027-012-011",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 83.7,
+    "sup_ba": 83.7,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "033-033-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 10671.9,
+    "sup_ba": 10672.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "022-037-001A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 325.9,
+    "sup_ba": 325.9,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "025-002-013",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 225.2,
+    "sup_ba": 225.2,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "096-016-000D",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 9422.9,
+    "sup_ba": 9423.3,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UF",
+     "UF"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "041-002-006",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 511.1,
+    "sup_ba": 511.2,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH48",
+     "APH48"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "077-059-015",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 407.6,
+    "sup_ba": 407.7,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "067-074-034",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 146.3,
+    "sup_ba": 146.2,
+    "dif_sup_pct": -0.03,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "054-210-000E",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 6463.9,
+    "sup_ba": 6463.9,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH45",
+     "APH45"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "095-060B-010A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 186.6,
+    "sup_ba": 186.6,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "RUA",
+     "RUA"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "062-151B-014E",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 655.6,
+    "sup_ba": 655.5,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "059-166-008",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 257.1,
+    "sup_ba": 257.1,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "052-048-000A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 5360.3,
+    "sup_ba": 5360.0,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "057-078-010",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 115.0,
+    "sup_ba": 115.1,
+    "dif_sup_pct": 0.08,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "065-034-020G",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 300.1,
+    "sup_ba": 300.1,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "078-143-033",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 1761.7,
+    "sup_ba": 1761.6,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "032-076-044B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 97.2,
+    "sup_ba": 97.1,
+    "dif_sup_pct": -0.04,
+    "iou": 0.9989,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "061-169-008",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 187.7,
+    "sup_ba": 187.7,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U39",
+     "U39"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "034-064-014A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 963.0,
+    "sup_ba": 962.8,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "044-158-042",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 124.8,
+    "sup_ba": 124.8,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "015-077-002",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 293.4,
+    "sup_ba": 293.4,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH3",
+     "APH3"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "087-011B-000A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 6005.9,
+    "sup_ba": 6005.5,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "019-103-012",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 220.3,
+    "sup_ba": 220.3,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "024-095-024",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 85.7,
+    "sup_ba": 85.7,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "006-085-015",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 366.0,
+    "sup_ba": 365.9,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "007-047-021",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 452.4,
+    "sup_ba": 452.4,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "040-016D-019",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 135.2,
+    "sup_ba": 135.2,
+    "dif_sup_pct": -0.03,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH46",
+     "APH46"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "082-039-005B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 1990.8,
+    "sup_ba": 1990.9,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "046-117A-000D",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 6985.4,
+    "sup_ba": 6985.1,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AREADERENOVACION",
+     "AREADERENOVACION"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "021-099-003",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 440.1,
+    "sup_ba": 440.1,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH3",
+     "APH3"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "085-029-012",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 193.5,
+    "sup_ba": 193.5,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "098-005K-002A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 25100.6,
+    "sup_ba": 25100.1,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.01
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U11 UP",
+     "U11 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "093-037-027",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 139.0,
+    "sup_ba": 139.0,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U74",
+     "U74"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "028-056-050",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 145.6,
+    "sup_ba": 145.6,
+    "dif_sup_pct": -0.03,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "079-017A-023",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 74.7,
+    "sup_ba": 74.8,
+    "dif_sup_pct": 0.04,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U3E",
+     "U3E"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "030-074-029A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 475.7,
+    "sup_ba": 475.7,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "002-048-014C",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 553.9,
+    "sup_ba": 553.7,
+    "dif_sup_pct": -0.04,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH1",
+     "APH1"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "081-029-006C",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 6175.4,
+    "sup_ba": 6175.5,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "012-050-015",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 129.9,
+    "sup_ba": 129.8,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     1,
+     1.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "045-054-010B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 334.0,
+    "sup_ba": 334.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "042-093-015B",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 230.4,
+    "sup_ba": 230.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "005-003-012A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 782.9,
+    "sup_ba": 782.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH50",
+     "APH50"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "043-046-000A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 85774.4,
+    "sup_ba": 85774.4,
+    "dif_sup_pct": -0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UP",
+     "UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "091-049-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 14722.2,
+    "sup_ba": 14722.0,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "071-090A-005",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 823.8,
+    "sup_ba": 823.9,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH28",
+     "APH28"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "039-010-006C",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 489.1,
+    "sup_ba": 489.3,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U28",
+     "U28"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "060-104-005",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 641.1,
+    "sup_ba": 641.1,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "013-011-029",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 121.1,
+    "sup_ba": 121.1,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "097-017-000F",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 6918.2,
+    "sup_ba": 6917.8,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "P",
+     "P"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "064-059A-028",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 107.3,
+    "sup_ba": 107.4,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "050-118-017",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 334.2,
+    "sup_ba": 334.4,
+    "dif_sup_pct": 0.04,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "009-060-022H",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 136.2,
+    "sup_ba": 136.3,
+    "dif_sup_pct": 0.06,
+    "iou": 0.9991,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "055-241-021A",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 61.7,
+    "sup_ba": 61.7,
+    "dif_sup_pct": -0.02,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "080-067-011D",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 128.9,
+    "sup_ba": 128.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "038-137A-064",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 182.9,
+    "sup_ba": 183.0,
+    "dif_sup_pct": 0.04,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE91",
+     "EE91"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     2.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "051-089-004",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 303.4,
+    "sup_ba": 303.4,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "089-086-008D",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 250.3,
+    "sup_ba": 250.3,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     2.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  },
+  {
+   "smp": "029-111-000",
+   "motivo": null,
+   "forma": {
+    "sup_c3d": 10557.3,
+    "sup_ba": 10557.8,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE1",
+     "EE1"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   }
+  }
+ ]
+}
