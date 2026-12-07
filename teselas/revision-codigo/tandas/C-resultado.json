@@ -1,0 +1,7532 @@
+{
+ "tanda": "C",
+ "consultado": "2026-12-07T13:12:39+00:00",
+ "fuente": "Ciudad 3D y Catastro (epok.buenosaires.gob.ar)",
+ "pedidos": 200,
+ "pedidas": 100,
+ "comparadas": 100,
+ "errores": [],
+ "frenado": null,
+ "resumen": {
+  "forma": [
+   99,
+   99
+  ],
+  "ue": [
+   100,
+   100
+  ],
+  "distritos": [
+   98,
+   100
+  ],
+  "catalogacion": [
+   98,
+   100
+  ],
+  "tipo_mza": [
+   99,
+   100
+  ],
+  "rivolta": [
+   98,
+   100
+  ]
+ },
+ "parcelas": [
+  {
+   "smp": "017-024-010D",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 891.3,
+    "sup_ba": 891.3,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 895.2
+   }
+  },
+  {
+   "smp": "060-033B-000",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 59.4,
+    "sup_ba": 59.5,
+    "dif_sup_pct": 0.03,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 59.7
+   }
+  },
+  {
+   "smp": "020-040-010",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 241.8,
+    "sup_ba": 241.9,
+    "dif_sup_pct": 0.06,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 242.8
+   }
+  },
+  {
+   "smp": "068-123S-001",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 321.1,
+    "sup_ba": 321.0,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U56",
+     "U56"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 56"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 322.2
+   }
+  },
+  {
+   "smp": "028-010-013",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 270.5,
+    "sup_ba": 270.5,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 271.6
+   }
+  },
+  {
+   "smp": "033-004B-012",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 297.0,
+    "sup_ba": 296.9,
+    "dif_sup_pct": -0.04,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 298.4
+   }
+  },
+  {
+   "smp": "005-062B-000",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 571.4,
+    "sup_ba": 571.3,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "ESPACIOPUBLICO",
+     "ESPACIOPUBLICO"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Espacio Publico",
+      "distrito_especifico": "Espacio Publico"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 573.9
+   }
+  },
+  {
+   "smp": "057-001-007",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 190.0,
+    "sup_ba": 190.0,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     31.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 190.8
+   }
+  },
+  {
+   "smp": "035-070-012F",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 1185.0,
+    "sup_ba": 1185.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     1,
+     0.0
+    ],
+    "rivolta_ok": false
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 1,
+    "superficie_parcela": 1190.7
+   }
+  },
+  {
+   "smp": "072-035C-010",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 128.9,
+    "sup_ba": 129.0,
+    "dif_sup_pct": 0.06,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U3A",
+     "U3A"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U3 a"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 129.4
+   }
+  },
+  {
+   "smp": "065-052B-029F",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 147.9,
+    "sup_ba": 147.8,
+    "dif_sup_pct": -0.05,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "VIVIENDA COLECTIVA PASAJE MARCOARTU",
+     "proteccion": "ESTRUCTURAL",
+     "estado": "CPU/CUr",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 148.5
+   }
+  },
+  {
+   "smp": "091-100B-001C",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 104.3,
+    "sup_ba": 104.3,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 104.7
+   }
+  },
+  {
+   "smp": "034-044-004L",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 2344.9,
+    "sup_ba": 2344.9,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2354.0
+   }
+  },
+  {
+   "smp": "019-089-001",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 337.8,
+    "sup_ba": 337.8,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 339.4
+   }
+  },
+  {
+   "smp": "015-040-011",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 148.4,
+    "sup_ba": 148.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 149.1
+   }
+  },
+  {
+   "smp": "042-060-007A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 525.3,
+    "sup_ba": 525.3,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     31.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 527.5
+   }
+  },
+  {
+   "smp": "074-082-014A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 373.1,
+    "sup_ba": 373.0,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 374.5
+   }
+  },
+  {
+   "smp": "084-001K-001",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 1869.4,
+    "sup_ba": 1869.2,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U58",
+     "U58"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 58"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 1875.6
+   }
+  },
+  {
+   "smp": "089-005A-023",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 232.2,
+    "sup_ba": 232.2,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 233.2
+   }
+  },
+  {
+   "smp": "003-071-000A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 2398.4,
+    "sup_ba": 2398.2,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U10",
+     "U10"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 10"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2409.7
+   }
+  },
+  {
+   "smp": "053-123-007",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 283.2,
+    "sup_ba": 283.1,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     12.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 284.6
+   }
+  },
+  {
+   "smp": "011-010-004",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 238.6,
+    "sup_ba": 238.6,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     38.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 239.7
+   }
+  },
+  {
+   "smp": "055-270-000",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 442.7,
+    "sup_ba": 442.7,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "ESPACIOPUBLICO",
+     "ESPACIOPUBLICO"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Espacio Publico",
+      "distrito_especifico": "Espacio Publico"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 444.9
+   }
+  },
+  {
+   "smp": "044-102-000Q",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 441.8,
+    "sup_ba": 441.8,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9991,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "RUA",
+     "RUA"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "RUA",
+      "distrito_especifico": "RUA"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 443.6
+   }
+  },
+  {
+   "smp": "026-022A-005F",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 893.1,
+    "sup_ba": 893.2,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 896.6
+   }
+  },
+  {
+   "smp": "080-076A-005B",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 120.9,
+    "sup_ba": 120.9,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 121.3
+   }
+  },
+  {
+   "smp": "067-037D-001",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 103.1,
+    "sup_ba": 103.1,
+    "dif_sup_pct": -0.05,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U3B",
+     "U3B"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U3 b"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 103.6
+   }
+  },
+  {
+   "smp": "085-049B-019",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 131.3,
+    "sup_ba": 131.3,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 131.9
+   }
+  },
+  {
+   "smp": "062-036B-026",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 157.3,
+    "sup_ba": 157.3,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 157.9
+   }
+  },
+  {
+   "smp": "001-046-007A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 268.9,
+    "sup_ba": 268.8,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH51",
+     "APH51"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 51"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "GENERAL",
+     "estado": "LEY FIRME",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 270.1
+   }
+  },
+  {
+   "smp": "056-055Q-010",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 525.4,
+    "sup_ba": 525.3,
+    "dif_sup_pct": -0.03,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UBP52",
+     "U52"
+    ],
+    "distritos_ok": false,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UBP",
+      "distrito_especifico": "UBP 52"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 527.4
+   }
+  },
+  {
+   "smp": "095-051-017B",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 180.4,
+    "sup_ba": 180.3,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     31.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 181.1
+   }
+  },
+  {
+   "smp": "030-069-013",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 159.9,
+    "sup_ba": 159.9,
+    "dif_sup_pct": -0.03,
+    "iou": 0.9992,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 160.6
+   }
+  },
+  {
+   "smp": "054-047B-028A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 84.2,
+    "sup_ba": 84.2,
+    "dif_sup_pct": -0.02,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     12.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 84.6
+   }
+  },
+  {
+   "smp": "096-018-000",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 1634.3,
+    "sup_ba": 1634.4,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "ESPACIOPUBLICO",
+     "ESPACIOPUBLICO"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Espacio Publico",
+      "distrito_especifico": "Espacio Publico"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 1641.3
+   }
+  },
+  {
+   "smp": "041-150-001",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 192.9,
+    "sup_ba": 192.8,
+    "dif_sup_pct": -0.02,
+    "iou": 0.9995,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 193.9
+   }
+  },
+  {
+   "smp": "006-116-000A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 224.0,
+    "sup_ba": 224.1,
+    "dif_sup_pct": 0.06,
+    "iou": 0.9988,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U12",
+     "U12"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 12"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 224.9
+   }
+  },
+  {
+   "smp": "083-155-001A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 486.8,
+    "sup_ba": 486.8,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 489.1
+   }
+  },
+  {
+   "smp": "078-133-022",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 302.5,
+    "sup_ba": 302.6,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 303.6
+   }
+  },
+  {
+   "smp": "051-061-023B",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 79.7,
+    "sup_ba": 79.7,
+    "dif_sup_pct": -0.01,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 80.1
+   }
+  },
+  {
+   "smp": "024-095-013",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 136.3,
+    "sup_ba": 136.3,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 136.8
+   }
+  },
+  {
+   "smp": "029-077-002A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 470.4,
+    "sup_ba": 470.3,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9996,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE31",
+     "AE31"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 31"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 472.8
+   }
+  },
+  {
+   "smp": "047-084B-005A",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 121.0,
+    "sup_ba": 120.9,
+    "dif_sup_pct": -0.04,
+    "iou": 0.999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 121.5
+   }
+  },
+  {
+   "smp": "052-076-019H",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 102.7,
+    "sup_ba": 102.8,
+    "dif_sup_pct": 0.02,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 103.1
+   }
+  },
+  {
+   "smp": "021-105-002J",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 738.4,
+    "sup_ba": 738.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     38.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 741.9
+   }
+  },
+  {
+   "smp": "066-018-006",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 206.4,
+    "sup_ba": 206.5,
+    "dif_sup_pct": 0.03,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     12.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 207.2
+   }
+  },
+  {
+   "smp": "069-045B-001",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 217.5,
+    "sup_ba": 217.5,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 218.4
+   }
+  },
+  {
+   "smp": "002-026-008",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 206.0,
+    "sup_ba": 206.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH1",
+     "APH1"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 1"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "CAUTELAR",
+     "estado": "CPU/CUr",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 206.9
+   }
+  },
+  {
+   "smp": "050-121B-019",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 344.3,
+    "sup_ba": 344.4,
+    "dif_sup_pct": 0.04,
+    "iou": 0.9994,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     2.0
+    ],
+    "rivolta_ok": false
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     12.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 345.6
+   }
+  },
+  {
+   "smp": "022-003-012B",
+   "motivo": "esquina",
+   "forma": {
+    "sup_c3d": 114.0,
+    "sup_ba": 114.1,
+    "dif_sup_pct": 0.04,
+    "iou": 0.9993,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "RUA",
+     "RUA"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "RUA",
+      "distrito_especifico": "RUA"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 114.5
+   }
+  },
+  {
+   "smp": "023-153-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 24875.7,
+    "sup_ba": 24875.4,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH2 UP",
+     "UPAPH2"
+    ],
+    "distritos_ok": false,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 2"
+     },
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "GENERAL",
+     "estado": "DECRETO",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 24999.7
+   }
+  },
+  {
+   "smp": "026-012Q-001D",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 5653.4,
+    "sup_ba": 5653.5,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U41",
+     "U41"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 41"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 5675.8
+   }
+  },
+  {
+   "smp": "016-081A-012A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2638.1,
+    "sup_ba": 2637.8,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2648.9
+   }
+  },
+  {
+   "smp": "022-041-007E",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2952.4,
+    "sup_ba": 2952.2,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9997,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     38.0,
+     22.8,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2964.9
+   }
+  },
+  {
+   "smp": "012-074-006I",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3176.0,
+    "sup_ba": 3176.1,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     38.0,
+     38.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE27 APH114",
+     "AE27 APH114"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     38.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 1 14"
+     },
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 27"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Edificio Unitas",
+     "proteccion": "CAUTELAR",
+     "estado": "CPU/CUr",
+     "ley_3056": "SI",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3189.9
+   }
+  },
+  {
+   "smp": "024-034-006B",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 5030.8,
+    "sup_ba": 5030.7,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     1,
+     1.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 1,
+    "superficie_parcela": 5051.0
+   }
+  },
+  {
+   "smp": "057-076-010F",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3203.1,
+    "sup_ba": 3202.9,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3216.8
+   }
+  },
+  {
+   "smp": "021-082-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 7046.1,
+    "sup_ba": 7046.2,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UP",
+     "UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "PLAZA MARTIN DE ALZAGA",
+     "proteccion": "GENERAL",
+     "estado": "LEY INICIAL",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 7080.0
+   }
+  },
+  {
+   "smp": "005-068-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3913.0,
+    "sup_ba": 3913.2,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26 AE27",
+     "AE26 AE27"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 27"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Edificio Mercado del Plata",
+     "proteccion": "DESESTIMADO",
+     "estado": null,
+     "ley_3056": "NO",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 3930.4
+   }
+  },
+  {
+   "smp": "079-009-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 12751.3,
+    "sup_ba": 12751.0,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE",
+     "EE"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "EE",
+      "distrito_especifico": "EE"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 12805.7
+   }
+  },
+  {
+   "smp": "058-079B-001A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 13598.9,
+    "sup_ba": 13599.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U57",
+     "U57"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 57"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "",
+     "proteccion": "",
+     "estado": "",
+     "ley_3056": "",
+     "catalogacion": ""
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 13649.3
+   }
+  },
+  {
+   "smp": "095-054-005D",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3081.3,
+    "sup_ba": 3081.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     12.0,
+     12.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     12.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3093.9
+   }
+  },
+  {
+   "smp": "046-159A-009C",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 4770.2,
+    "sup_ba": 4770.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AREADERENOVACION",
+     "AREADERENOVACION"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Area de Renovacion",
+      "distrito_especifico": "Area de Renovacion"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 4788.6
+   }
+  },
+  {
+   "smp": "082-073I-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3775.7,
+    "sup_ba": 3775.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U6 UP",
+     "U6 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 6"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Barrio General Savio I y II",
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "NO",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 3788.8
+   }
+  },
+  {
+   "smp": "053-135B-001A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3715.1,
+    "sup_ba": 3715.2,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH48",
+     "APH48"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 48"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Subusina Estacion Coghlan, ex FCA",
+     "proteccion": "ESTRUCTURAL",
+     "estado": "LEY FIRME",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 3733.4
+   }
+  },
+  {
+   "smp": "071-054A-000G",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 7010.2,
+    "sup_ba": 7010.1,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE69",
+     "EE69"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "EE",
+      "distrito_especifico": "EE 69"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 7042.4
+   }
+  },
+  {
+   "smp": "039-015-000A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 4181.4,
+    "sup_ba": 4181.7,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH42",
+     "APH42"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 42"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "GENERAL",
+     "estado": "CPU/CUr",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 4201.8
+   }
+  },
+  {
+   "smp": "055-001C-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 99340.3,
+    "sup_ba": 99340.3,
+    "dif_sup_pct": 0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UP",
+     "UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     1.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 99827.5
+   }
+  },
+  {
+   "smp": "034-096-000D",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 6512.8,
+    "sup_ba": 6512.9,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 6538.4
+   }
+  },
+  {
+   "smp": "098-005I-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 6641.0,
+    "sup_ba": 6641.3,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U11",
+     "U11"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 11"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Hotel Hilton",
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "NO",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 6670.5
+   }
+  },
+  {
+   "smp": "007-003-014A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3059.3,
+    "sup_ba": 3059.1,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH50",
+     "APH50"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 50"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "GENERAL",
+     "estado": "CPU/CUr",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3073.2
+   }
+  },
+  {
+   "smp": "050-071B-000D",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 19750.5,
+    "sup_ba": 19750.8,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UP",
+     "UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 19826.4
+   }
+  },
+  {
+   "smp": "002-044-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 14462.5,
+    "sup_ba": 14462.5,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH1 UP",
+     "APH1 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 1"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Plaza de Mayo - Piramide de Mayo",
+     "proteccion": "GENERAL",
+     "estado": "CPU/CUr",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 14526.4
+   }
+  },
+  {
+   "smp": "008-064-001",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3732.8,
+    "sup_ba": 3733.1,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3748.1
+   }
+  },
+  {
+   "smp": "062-004-003B",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2540.0,
+    "sup_ba": 2540.2,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 2549.7
+   }
+  },
+  {
+   "smp": "063-030-001F",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3217.8,
+    "sup_ba": 3218.0,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3233.2
+   }
+  },
+  {
+   "smp": "049-168-005",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3255.8,
+    "sup_ba": 3255.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 3271.1
+   }
+  },
+  {
+   "smp": "030-061-001E",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 6097.2,
+    "sup_ba": 6097.7,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "ESPACIOPUBLICO",
+     "ESPACIOPUBLICO"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Espacio Publico",
+      "distrito_especifico": "Espacio Publico"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 6122.8
+   }
+  },
+  {
+   "smp": "047-165-000A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 25356.7,
+    "sup_ba": 25356.0,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UP",
+     "UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 25473.9
+   }
+  },
+  {
+   "smp": "054-068C-002",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 5028.6,
+    "sup_ba": 5028.6,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH45",
+     "APH45"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 45"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 5048.3
+   }
+  },
+  {
+   "smp": "042-062-001A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2526.2,
+    "sup_ba": 2526.4,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 2536.7
+   }
+  },
+  {
+   "smp": "074-127-000A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 30456.6,
+    "sup_ba": 30457.3,
+    "dif_sup_pct": 0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "ESPACIOPUBLICO",
+     "ESPACIOPUBLICO"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Espacio Publico",
+      "distrito_especifico": "Espacio Publico"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 30577.0
+   }
+  },
+  {
+   "smp": "031-106-005C",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 4624.3,
+    "sup_ba": 4624.2,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "CAUTELAR",
+     0.0
+    ],
+    "catalogacion_ok": false,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Iglesia San Gregorio Iluminador",
+     "proteccion": "CAUTELAR",
+     "estado": "LEY FIRME",
+     "ley_3056": "SI",
+     "catalogacion": "SINGULAR"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 4645.6
+   }
+  },
+  {
+   "smp": "033-007-038C",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2936.6,
+    "sup_ba": 2936.7,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2950.2
+   }
+  },
+  {
+   "smp": "093-187-000A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 7295.2,
+    "sup_ba": 7295.6,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     17.2,
+     17.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     17.2,
+     9.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 7326.3
+   }
+  },
+  {
+   "smp": "096-013-000D",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 16793.1,
+    "sup_ba": 16793.4,
+    "dif_sup_pct": 0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UF",
+     "UF"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UF",
+      "distrito_especifico": "UF"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 16864.0
+   }
+  },
+  {
+   "smp": "010-003A-036",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3984.1,
+    "sup_ba": 3984.2,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AREADERENOVACION",
+     "AREADERENOVACION"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "Area de Renovacion",
+      "distrito_especifico": "Area de Renovacion"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 3999.7
+   }
+  },
+  {
+   "smp": "068-116B-022",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 6511.5,
+    "sup_ba": 6511.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "UP",
+     "UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 6534.7
+   }
+  },
+  {
+   "smp": "085-004B-003A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 4067.7,
+    "sup_ba": 4068.0,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": false,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 4084.6
+   }
+  },
+  {
+   "smp": "097-001R-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 5264.5,
+    "sup_ba": 5264.4,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U11 UP",
+     "U11 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 11"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "ESTRUCTURAL",
+     "estado": "LEY FIRME",
+     "ley_3056": "NO",
+     "catalogacion": "SINGULAR"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 5288.2
+   }
+  },
+  {
+   "smp": "040-023B-001B",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3506.6,
+    "sup_ba": 3506.9,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Mercado del Progreso",
+     "proteccion": "ESTRUCTURAL",
+     "estado": "LEY FIRME",
+     "ley_3056": "SI",
+     "catalogacion": "SINGULAR"
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 3521.5
+   }
+  },
+  {
+   "smp": "083-067-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 30347.7,
+    "sup_ba": 30346.7,
+    "dif_sup_pct": -0.0,
+    "iou": 1.0,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH36 UP",
+     "APH36 UP"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "GENERAL",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 36"
+     },
+     {
+      "distrito_agrupado": "UP",
+      "distrito_especifico": "UP"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "GENERAL",
+     "estado": "LEY FIRME",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 30485.0
+   }
+  },
+  {
+   "smp": "018-093-001",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 3751.5,
+    "sup_ba": 3751.6,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     9.0,
+     9.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "AE26",
+     "AE26"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "AE",
+      "distrito_especifico": "AE 26"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 3766.6
+   }
+  },
+  {
+   "smp": "037-115-001",
+   "motivo": "gran predio",
+   "forma": null,
+   "forma_ok": null,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U66",
+     "U66"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 66"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2972.7
+   }
+  },
+  {
+   "smp": "056-113B-000V",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 33750.6,
+    "sup_ba": 33751.4,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.01
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "EE99",
+     "EE99"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "EE",
+      "distrito_especifico": "EE 99"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 33882.3
+   }
+  },
+  {
+   "smp": "038-036-012B",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2742.7,
+    "sup_ba": 2742.8,
+    "dif_sup_pct": 0.01,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     14.6,
+     14.6
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     14.6,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 2753.4
+   }
+  },
+  {
+   "smp": "013-095-001A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 2856.0,
+    "sup_ba": 2855.9,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9998,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     31.2,
+     31.2
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "",
+     ""
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "DESESTIMADO",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     31.2,
+     17.2,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "SANATORIO FINOCHIETTO",
+     "proteccion": "DESESTIMADO",
+     "estado": "NOTA CAAP",
+     "ley_3056": "SI",
+     "catalogacion": null
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 2869.0
+   }
+  },
+  {
+   "smp": "075-019D-000R",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 92845.4,
+    "sup_ba": 92846.0,
+    "dif_sup_pct": 0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U2A",
+     "U2A"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 2a"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 93293.5
+   }
+  },
+  {
+   "smp": "027-146T-000",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 9864.9,
+    "sup_ba": 9864.2,
+    "dif_sup_pct": -0.01,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     0.0,
+     0.0
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "U55",
+     "U55"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "",
+     0.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "",
+     "ATIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "U",
+      "distrito_especifico": "U 55"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": null,
+     "proteccion": null,
+     "estado": null,
+     "ley_3056": null,
+     "catalogacion": null
+    },
+    "tipica": "",
+    "rivolta": 0,
+    "superficie_parcela": 9916.0
+   }
+  },
+  {
+   "smp": "025-011-002A",
+   "motivo": "gran predio",
+   "forma": {
+    "sup_c3d": 7203.3,
+    "sup_ba": 7203.3,
+    "dif_sup_pct": -0.0,
+    "iou": 0.9999,
+    "centro_m": 0.0
+   },
+   "forma_ok": true,
+   "datos": {
+    "ue": [
+     22.8,
+     22.8
+    ],
+    "ue_ok": true,
+    "distritos": [
+     "APH22",
+     "APH22"
+    ],
+    "distritos_ok": true,
+    "catalogacion": [
+     "ESTRUCTURAL",
+     1.0
+    ],
+    "catalogacion_ok": true,
+    "tipo_mza": [
+     "T",
+     "TIPICA"
+    ],
+    "tipo_mza_ok": true,
+    "rivolta": [
+     0,
+     0.0
+    ],
+    "rivolta_ok": true
+   },
+   "c3d": {
+    "unidad_edificabilidad": [
+     22.8,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "distrito_especial": [
+     {
+      "distrito_agrupado": "APH",
+      "distrito_especifico": "APH 22"
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     },
+     {
+      "distrito_agrupado": "",
+      "distrito_especifico": ""
+     }
+    ],
+    "catalogacion": {
+     "denominacion": "Museo de Arte EspaÃ±ol Enrique Larreta (ex Casa de Enrique Larreta)",
+     "proteccion": "ESTRUCTURAL",
+     "estado": "CPU/CUr",
+     "ley_3056": "NO",
+     "catalogacion": "APH"
+    },
+    "tipica": "T",
+    "rivolta": 0,
+    "superficie_parcela": 7239.2
+   }
+  }
+ ]
+}
