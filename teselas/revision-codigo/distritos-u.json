@@ -1,0 +1,890 @@
+{
+ "generado": "2026-12-08T01:20:50+00:00",
+ "fuente": "Ciudad 3D (epok cur3d/seccion_edificabilidad)",
+ "frenado": null,
+ "tabla": {
+  "U 20": "U 20",
+  "U 85": "U 85",
+  "U 39": "U 39",
+  "U 28": "U 28",
+  "U3 a": "U3 a",
+  "U3 c": "U3 c",
+  "U 23": "U 23",
+  "U 89": "U 89",
+  "U3 e": "U3 e",
+  "U3 d": "U3 d",
+  "U 74": "U 74",
+  "U 8": "UBP 8",
+  "U 5": "U 5",
+  "U 34": "U 34",
+  "U3 b": "U3 b",
+  "U 31g": "UBP 31",
+  "U 84": "U 84",
+  "U 36": "U 36",
+  "U 52": "UBP 52",
+  "U 40": "UBP 40",
+  "U 56": "U 56",
+  "U 6": "U 6",
+  "U 9": "U 9",
+  "U 12": "U 12",
+  "U 60": "UBP 60",
+  "U 31a": "UBP 31",
+  "U 38": "U 38",
+  "U 11": "U 11",
+  "U 51": "UBP 51",
+  "U 31b": "UBP 31",
+  "U 1": "U 1",
+  "U 62": "UBP 62",
+  "U 2d": "U 2d",
+  "U 22": "U 22",
+  "U 45": "U 45",
+  "U 55": "U 55",
+  "U 63": "UBP 63",
+  "U 19": "U 19",
+  "U 69": "UBP 69",
+  "U 41": "U 41",
+  "U 92": "UBP 92",
+  "U 4": "U 4",
+  "U 57": "U 57",
+  "U 32": "U 32",
+  "U 33": "U 33",
+  "U 75": "U 75",
+  "U2 e": "U2 e",
+  "U 10": "U 10",
+  "U 43": "U 43",
+  "U 58": "U 58",
+  "U 17": "U 17",
+  "U2 b": "U2 b",
+  "U 42": "U 42",
+  "U 13": "U 13",
+  "U 61": "U 61",
+  "U 66": "U 66",
+  "U 31i": "UBP 31",
+  "U 73": "U 73",
+  "U 76": "U 76",
+  "U 46": "UBP 46",
+  "U 86": "U 86",
+  "U 14": "U 14",
+  "U 21": "U 21",
+  "U 26": "U 26",
+  "U 54": "UBP 54",
+  "U 2a": null,
+  "U 50": "UBP 50",
+  "U 68": "U 68",
+  "U 79": "U 79",
+  "U 15": "U 15",
+  "U 16": "U 16",
+  "U 35": "U 35",
+  "U 47": "UBP 47",
+  "U 53": "UBP 53",
+  "U 67": "U 67",
+  "U 44": "U 44",
+  "U 81": "U 81",
+  "U2 c": "U2 c",
+  "U 37": "U 37",
+  "U 65": "U 65",
+  "U 31j": "UBP 31",
+  "U 31m": "UBP 31",
+  "U 48": "UBP 48",
+  "U 49": "UBP 49",
+  "U 70": "UBP 70",
+  "U 71": "U 71",
+  "U 72": "U 72",
+  "U 77": "U 77",
+  "U 78": "U 78",
+  "U 80": "U 80",
+  "U 82": "U 82",
+  "U 83": "U 83",
+  "U 87": "U 87",
+  "U 88": "U 88"
+ },
+ "sin_resolver": [
+  "U 2a"
+ ],
+ "renombrados": {
+  "U 8": "UBP 8",
+  "U 31g": "UBP 31",
+  "U 52": "UBP 52",
+  "U 40": "UBP 40",
+  "U 60": "UBP 60",
+  "U 31a": "UBP 31",
+  "U 51": "UBP 51",
+  "U 31b": "UBP 31",
+  "U 62": "UBP 62",
+  "U 63": "UBP 63",
+  "U 69": "UBP 69",
+  "U 92": "UBP 92",
+  "U 31i": "UBP 31",
+  "U 46": "UBP 46",
+  "U 54": "UBP 54",
+  "U 50": "UBP 50",
+  "U 47": "UBP 47",
+  "U 53": "UBP 53",
+  "U 31j": "UBP 31",
+  "U 31m": "UBP 31",
+  "U 48": "UBP 48",
+  "U 49": "UBP 49",
+  "U 70": "UBP 70"
+ },
+ "detalle": {
+  "U 20": {
+   "smp": "033-068-001",
+   "parcelas": 3464,
+   "c3d": [
+    "U 20"
+   ],
+   "equivale": "U 20"
+  },
+  "U 85": {
+   "smp": "040-014A-001",
+   "parcelas": 2915,
+   "c3d": [
+    "U 85"
+   ],
+   "equivale": "U 85"
+  },
+  "U 39": {
+   "smp": "061-059-001",
+   "parcelas": 2362,
+   "c3d": [
+    "U 39"
+   ],
+   "equivale": "U 39"
+  },
+  "U 28": {
+   "smp": "037-044-010",
+   "parcelas": 2175,
+   "c3d": [
+    "U 28"
+   ],
+   "equivale": "U 28"
+  },
+  "U3 a": {
+   "smp": "072-034A-001",
+   "parcelas": 1682,
+   "c3d": [
+    "U3 a",
+    "AE 19"
+   ],
+   "equivale": "U3 a"
+  },
+  "U3 c": {
+   "smp": "044-013A-001",
+   "parcelas": 1539,
+   "c3d": [
+    "U3 c"
+   ],
+   "equivale": "U3 c"
+  },
+  "U 23": {
+   "smp": "025-074-001B",
+   "parcelas": 972,
+   "c3d": [
+    "U 23"
+   ],
+   "equivale": "U 23"
+  },
+  "U 89": {
+   "smp": "027-098-001A",
+   "parcelas": 834,
+   "c3d": [
+    "U 89"
+   ],
+   "equivale": "U 89"
+  },
+  "U3 e": {
+   "smp": "079-005A-001A",
+   "parcelas": 684,
+   "c3d": [
+    "U3 e"
+   ],
+   "equivale": "U3 e"
+  },
+  "U3 d": {
+   "smp": "040-001A-001",
+   "parcelas": 617,
+   "c3d": [
+    "U3 d"
+   ],
+   "equivale": "U3 d"
+  },
+  "U 74": {
+   "smp": "093-022-001A",
+   "parcelas": 610,
+   "c3d": [
+    "U 74"
+   ],
+   "equivale": "U 74"
+  },
+  "U 8": {
+   "smp": "066-002-028",
+   "parcelas": 594,
+   "c3d": [
+    "UBP 8"
+   ],
+   "equivale": "UBP 8"
+  },
+  "U 5": {
+   "smp": "082-118-001",
+   "parcelas": 470,
+   "c3d": [
+    "U 5"
+   ],
+   "equivale": "U 5"
+  },
+  "U 34": {
+   "smp": "053-083-001",
+   "parcelas": 466,
+   "c3d": [
+    "U 34"
+   ],
+   "equivale": "U 34"
+  },
+  "U3 b": {
+   "smp": "067-012A-001",
+   "parcelas": 420,
+   "c3d": [
+    "U3 b"
+   ],
+   "equivale": "U3 b"
+  },
+  "U 31g": {
+   "smp": "026-001C-000",
+   "parcelas": 401,
+   "c3d": [
+    "UBP 31"
+   ],
+   "equivale": "UBP 31"
+  },
+  "U 84": {
+   "smp": "023-023-001A",
+   "parcelas": 382,
+   "c3d": [
+    "U 84"
+   ],
+   "equivale": "U 84"
+  },
+  "U 36": {
+   "smp": "055-002-001",
+   "parcelas": 351,
+   "c3d": [
+    "U 36"
+   ],
+   "equivale": "U 36"
+  },
+  "U 52": {
+   "smp": "050-005B-000A",
+   "parcelas": 349,
+   "c3d": [
+    "UBP 52"
+   ],
+   "equivale": "UBP 52"
+  },
+  "U 40": {
+   "smp": "080-004C-001",
+   "parcelas": 223,
+   "c3d": [
+    "UBP 40"
+   ],
+   "equivale": "UBP 40"
+  },
+  "U 56": {
+   "smp": "068-123A-001",
+   "parcelas": 194,
+   "c3d": [
+    "U 56"
+   ],
+   "equivale": "U 56"
+  },
+  "U 6": {
+   "smp": "082-073C-000A",
+   "parcelas": 169,
+   "c3d": [
+    "U 6"
+   ],
+   "equivale": "U 6"
+  },
+  "U 9": {
+   "smp": "064-045B-000",
+   "parcelas": 132,
+   "c3d": [
+    "U 9"
+   ],
+   "equivale": "U 9"
+  },
+  "U 12": {
+   "smp": "006-044-001B",
+   "parcelas": 106,
+   "c3d": [
+    "U 12"
+   ],
+   "equivale": "U 12"
+  },
+  "U 60": {
+   "smp": "003-066B-001K",
+   "parcelas": 106,
+   "c3d": [
+    "UBP 60"
+   ],
+   "equivale": "UBP 60"
+  },
+  "U 31a": {
+   "smp": "044-002I-000",
+   "parcelas": 83,
+   "c3d": [
+    "UBP 31"
+   ],
+   "equivale": "UBP 31"
+  },
+  "U 38": {
+   "smp": "049-064-003D",
+   "parcelas": 75,
+   "c3d": [
+    "U 38"
+   ],
+   "equivale": "U 38"
+  },
+  "U 11": {
+   "smp": "097-001H-000",
+   "parcelas": 70,
+   "c3d": [
+    "U 11"
+   ],
+   "equivale": "U 11"
+  },
+  "U 51": {
+   "smp": "064-092A-000",
+   "parcelas": 67,
+   "c3d": [
+    "UBP 51"
+   ],
+   "equivale": "UBP 51"
+  },
+  "U 31b": {
+   "smp": "056-109J-001",
+   "parcelas": 63,
+   "c3d": [
+    "UBP 31"
+   ],
+   "equivale": "UBP 31"
+  },
+  "U 1": {
+   "smp": "078-001E-000A",
+   "parcelas": 58,
+   "c3d": [
+    "U 1"
+   ],
+   "equivale": "U 1"
+  },
+  "U 62": {
+   "smp": "098-063A-003",
+   "parcelas": 58,
+   "c3d": [
+    "UBP 62"
+   ],
+   "equivale": "UBP 62"
+  },
+  "U 2d": {
+   "smp": "076-071A-000A",
+   "parcelas": 51,
+   "c3d": [
+    "U 2d"
+   ],
+   "equivale": "U 2d"
+  },
+  "U 22": {
+   "smp": "078-064D-000",
+   "parcelas": 44,
+   "c3d": [
+    "U 22"
+   ],
+   "equivale": "U 22"
+  },
+  "U 45": {
+   "smp": "019-022-001",
+   "parcelas": 42,
+   "c3d": [
+    "U 45"
+   ],
+   "equivale": "U 45"
+  },
+  "U 55": {
+   "smp": "027-146A-000",
+   "parcelas": 41,
+   "c3d": [
+    "U 55"
+   ],
+   "equivale": "U 55"
+  },
+  "U 63": {
+   "smp": "049-158B-001",
+   "parcelas": 40,
+   "c3d": [
+    "UBP 63"
+   ],
+   "equivale": "UBP 63"
+  },
+  "U 19": {
+   "smp": "052-055A-000A",
+   "parcelas": 39,
+   "c3d": [
+    "U 19"
+   ],
+   "equivale": "U 19"
+  },
+  "U 69": {
+   "smp": "050-007G-001A",
+   "parcelas": 39,
+   "c3d": [
+    "UBP 69"
+   ],
+   "equivale": "UBP 69"
+  },
+  "U 41": {
+   "smp": "026-001A-025",
+   "parcelas": 31,
+   "c3d": [
+    "U 41"
+   ],
+   "equivale": "U 41"
+  },
+  "U 92": {
+   "smp": "006-084-002",
+   "parcelas": 28,
+   "c3d": [
+    "UBP 92"
+   ],
+   "equivale": "UBP 92"
+  },
+  "U 4": {
+   "smp": "044-128A-000J",
+   "parcelas": 26,
+   "c3d": [
+    "U 4"
+   ],
+   "equivale": "U 4"
+  },
+  "U 57": {
+   "smp": "058-079B-001A",
+   "parcelas": 24,
+   "c3d": [
+    "U 57"
+   ],
+   "equivale": "U 57"
+  },
+  "U 32": {
+   "smp": "097-001F-001",
+   "parcelas": 23,
+   "c3d": [
+    "U 32"
+   ],
+   "equivale": "U 32"
+  },
+  "U 33": {
+   "smp": "025-027-001",
+   "parcelas": 23,
+   "c3d": [
+    "U 33"
+   ],
+   "equivale": "U 33"
+  },
+  "U 75": {
+   "smp": "027-058-001",
+   "parcelas": 21,
+   "c3d": [
+    "U 75"
+   ],
+   "equivale": "U 75"
+  },
+  "U2 e": {
+   "smp": "044-189-000",
+   "parcelas": 20,
+   "c3d": [
+    "U2 e"
+   ],
+   "equivale": "U2 e"
+  },
+  "U 10": {
+   "smp": "003-069B-000",
+   "parcelas": 18,
+   "c3d": [
+    "U 10"
+   ],
+   "equivale": "U 10"
+  },
+  "U 43": {
+   "smp": "057-038B-000A",
+   "parcelas": 18,
+   "c3d": [
+    "U 43"
+   ],
+   "equivale": "U 43"
+  },
+  "U 58": {
+   "smp": "070-001E-001B",
+   "parcelas": 18,
+   "c3d": [
+    "U 58",
+    "UP"
+   ],
+   "equivale": "U 58"
+  },
+  "U 17": {
+   "smp": "050-005B-000B",
+   "parcelas": 17,
+   "c3d": [
+    "U 17"
+   ],
+   "equivale": "U 17"
+  },
+  "U2 b": {
+   "smp": "095-064A-001",
+   "parcelas": 16,
+   "c3d": [
+    "U2 b"
+   ],
+   "equivale": "U2 b"
+  },
+  "U 42": {
+   "smp": "038-074-018",
+   "parcelas": 15,
+   "c3d": [
+    "U 42"
+   ],
+   "equivale": "U 42"
+  },
+  "U 13": {
+   "smp": "003-062B-000",
+   "parcelas": 14,
+   "c3d": [
+    "U 13"
+   ],
+   "equivale": "U 13"
+  },
+  "U 61": {
+   "smp": "097-001X-000",
+   "parcelas": 11,
+   "c3d": [
+    "U 61"
+   ],
+   "equivale": "U 61"
+  },
+  "U 66": {
+   "smp": "037-115-001",
+   "parcelas": 11,
+   "c3d": [
+    "U 66"
+   ],
+   "equivale": "U 66"
+  },
+  "U 31i": {
+   "smp": "046-088B-003",
+   "parcelas": 10,
+   "c3d": [
+    "UBP 31"
+   ],
+   "equivale": "UBP 31"
+  },
+  "U 73": {
+   "smp": "096-020-000",
+   "parcelas": 10,
+   "c3d": [
+    "U 73"
+   ],
+   "equivale": "U 73"
+  },
+  "U 76": {
+   "smp": "015-014C-001E",
+   "parcelas": 10,
+   "c3d": [
+    "U 76"
+   ],
+   "equivale": "U 76"
+  },
+  "U 46": {
+   "smp": "034-084A-000",
+   "parcelas": 7,
+   "c3d": [
+    "UBP 46"
+   ],
+   "equivale": "UBP 46"
+  },
+  "U 86": {
+   "smp": "023-068-001A",
+   "parcelas": 7,
+   "c3d": [
+    "U 86"
+   ],
+   "equivale": "U 86"
+  },
+  "U 14": {
+   "smp": "015-184-000",
+   "parcelas": 6,
+   "c3d": [
+    "U 14",
+    "UF",
+    "UP"
+   ],
+   "equivale": "U 14"
+  },
+  "U 21": {
+   "smp": "076-137A-001",
+   "parcelas": 6,
+   "c3d": [
+    "U 21"
+   ],
+   "equivale": "U 21"
+  },
+  "U 26": {
+   "smp": "061-013D-000",
+   "parcelas": 6,
+   "c3d": [
+    "U 26"
+   ],
+   "equivale": "U 26"
+  },
+  "U 54": {
+   "smp": "034-001-015",
+   "parcelas": 6,
+   "c3d": [
+    "UBP 54"
+   ],
+   "equivale": "UBP 54"
+  },
+  "U 2a": {
+   "smp": "075-019D-000O",
+   "parcelas": 5,
+   "c3d": [],
+   "equivale": null
+  },
+  "U 50": {
+   "smp": "034-064-016E",
+   "parcelas": 5,
+   "c3d": [
+    "UBP 50"
+   ],
+   "equivale": "UBP 50"
+  },
+  "U 68": {
+   "smp": "003-066B-001M",
+   "parcelas": 5,
+   "c3d": [
+    "U 68"
+   ],
+   "equivale": "U 68"
+  },
+  "U 79": {
+   "smp": "063-100F-023",
+   "parcelas": 5,
+   "c3d": [
+    "U 79"
+   ],
+   "equivale": "U 79"
+  },
+  "U 15": {
+   "smp": "021-115A-001A",
+   "parcelas": 4,
+   "c3d": [
+    "U 15"
+   ],
+   "equivale": "U 15"
+  },
+  "U 16": {
+   "smp": "023-148B-001",
+   "parcelas": 4,
+   "c3d": [
+    "U 16"
+   ],
+   "equivale": "U 16"
+  },
+  "U 35": {
+   "smp": "043-010E-000",
+   "parcelas": 4,
+   "c3d": [
+    "U 35"
+   ],
+   "equivale": "U 35"
+  },
+  "U 47": {
+   "smp": "026-037A-000",
+   "parcelas": 4,
+   "c3d": [
+    "UBP 47"
+   ],
+   "equivale": "UBP 47"
+  },
+  "U 53": {
+   "smp": "026-028A-006A",
+   "parcelas": 4,
+   "c3d": [
+    "UBP 53"
+   ],
+   "equivale": "UBP 53"
+  },
+  "U 67": {
+   "smp": "006-064A-006A",
+   "parcelas": 4,
+   "c3d": [
+    "U 67",
+    "UP"
+   ],
+   "equivale": "U 67"
+  },
+  "U 44": {
+   "smp": "095-064A-000B",
+   "parcelas": 3,
+   "c3d": [
+    "U 44"
+   ],
+   "equivale": "U 44"
+  },
+  "U 81": {
+   "smp": "002-074-000",
+   "parcelas": 3,
+   "c3d": [
+    "U 81"
+   ],
+   "equivale": "U 81"
+  },
+  "U2 c": {
+   "smp": "058-053Q-000B",
+   "parcelas": 3,
+   "c3d": [
+    "U2 c"
+   ],
+   "equivale": "U2 c"
+  },
+  "U 37": {
+   "smp": "034-075A-021",
+   "parcelas": 2,
+   "c3d": [
+    "U 37"
+   ],
+   "equivale": "U 37"
+  },
+  "U 65": {
+   "smp": "028-066-001B",
+   "parcelas": 2,
+   "c3d": [
+    "U 65"
+   ],
+   "equivale": "U 65"
+  },
+  "U 31j": {
+   "smp": "058-058B-003",
+   "parcelas": 1,
+   "c3d": [
+    "UBP 31"
+   ],
+   "equivale": "UBP 31"
+  },
+  "U 31m": {
+   "smp": "050-007E-001",
+   "parcelas": 1,
+   "c3d": [
+    "UBP 31"
+   ],
+   "equivale": "UBP 31"
+  },
+  "U 48": {
+   "smp": "026-020-000C",
+   "parcelas": 1,
+   "c3d": [
+    "UBP 48"
+   ],
+   "equivale": "UBP 48"
+  },
+  "U 49": {
+   "smp": "026-015-001C",
+   "parcelas": 1,
+   "c3d": [
+    "UBP 49"
+   ],
+   "equivale": "UBP 49"
+  },
+  "U 70": {
+   "smp": "058-058B-001B",
+   "parcelas": 1,
+   "c3d": [
+    "UBP 70",
+    "EE"
+   ],
+   "equivale": "UBP 70"
+  },
+  "U 71": {
+   "smp": "020-032-000",
+   "parcelas": 1,
+   "c3d": [
+    "U 71"
+   ],
+   "equivale": "U 71"
+  },
+  "U 72": {
+   "smp": "006-006I-001V",
+   "parcelas": 1,
+   "c3d": [
+    "U 72"
+   ],
+   "equivale": "U 72"
+  },
+  "U 77": {
+   "smp": "055-219-001",
+   "parcelas": 1,
+   "c3d": [
+    "U 77"
+   ],
+   "equivale": "U 77"
+  },
+  "U 78": {
+   "smp": "015-162B-060",
+   "parcelas": 1,
+   "c3d": [
+    "U 78",
+    "UF"
+   ],
+   "equivale": "U 78"
+  },
+  "U 80": {
+   "smp": "075-071A-000",
+   "parcelas": 1,
+   "c3d": [
+    "U 80",
+    "UP",
+    "UF"
+   ],
+   "equivale": "U 80"
+  },
+  "U 82": {
+   "smp": "027-086-002D",
+   "parcelas": 1,
+   "c3d": [
+    "U 82"
+   ],
+   "equivale": "U 82"
+  },
+  "U 83": {
+   "smp": "023-069C-000",
+   "parcelas": 1,
+   "c3d": [
+    "U 83"
+   ],
+   "equivale": "U 83"
+  },
+  "U 87": {
+   "smp": "021-136D-000A",
+   "parcelas": 1,
+   "c3d": [
+    "U 87"
+   ],
+   "equivale": "U 87"
+  },
+  "U 88": {
+   "smp": "033-011C-000A",
+   "parcelas": 1,
+   "c3d": [
+    "U 88"
+   ],
+   "equivale": "U 88"
+  }
+ }
+}
