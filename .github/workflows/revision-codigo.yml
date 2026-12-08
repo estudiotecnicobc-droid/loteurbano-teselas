@@ -8,6 +8,7 @@ on:
     branches: ["claude/**"]
     paths:
       - teselas/revision-codigo/pedido-revision.txt
+      - teselas/revision-codigo/pedido-distritos-u.txt
   workflow_dispatch:
 
 permissions:
@@ -23,6 +24,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Semana (clave de la caché de descargas)
         id: semana
         run: echo "s=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
@@ -41,8 +44,16 @@ jobs:
           pip install --quiet shapely
       - name: 1. Descarga de BA Data
         run: python3 scripts/teselas/bajar.py --cache .cache/teselas --salida trabajo/teselas
+      - name: Qué se pidió
+        id: que
+        run: |
+          if git diff --name-only HEAD~1 HEAD | grep -q pedido-distritos-u.txt; then echo "u=1" >> "$GITHUB_OUTPUT"; fi
       - name: 2. Revisión y tandas
+        if: steps.que.outputs.u != '1'
         run: python3 scripts/teselas/revisar_codigo.py --trabajo trabajo/teselas --salida teselas/revision-codigo --excluir teselas/revision-codigo/ya-comparadas.json
+      - name: 2b. Distritos U contra Ciudad 3D (1 pedido por distrito, unos 95; autorizado por el autor el 8/12/2026)
+        if: steps.que.outputs.u == '1'
+        run: python3 scripts/teselas/distritos_u.py --trabajo trabajo/teselas --salida teselas/revision-codigo
       - name: Guardar en la rama
         run: |
           git config user.name "loteurbano-teselas"
