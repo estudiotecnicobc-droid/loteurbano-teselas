@@ -1,7 +1,7 @@
 """Tabla de equivalencias de los distritos U de BA Data con el nombre que usa hoy Ciudad 3D (8/12/2026).
 
 BA Data publica los distritos U con la forma anterior («U 40», «U3 a», «U 31g»); Ciudad 3D renombró algunos a «UBP …»
-(Urbanizaciones de Barrio Parque) y dejó el resto igual. Por cada distrito U distinto del Código se elige una parcela
+(barrios populares, Ley 6776) y dejó el resto igual. Por cada distrito U distinto del Código se elige una parcela
 (la primera, en orden de SMP, que lo tiene como distrito 1) y se le pregunta a Ciudad 3D: 1 pedido por distrito,
 1 por segundo, unos 95 en total. Se frena sola si Ciudad 3D rechaza o no responde.
 

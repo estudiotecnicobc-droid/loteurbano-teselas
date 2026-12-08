@@ -214,7 +214,7 @@ def main():
     L = [f"# Revisión del Código Urbanístico de BA Data en toda la Ciudad", "",
          f"Generado {rev['generado']} · parcelas {len(pa):,} · con Código {n:,} · Código repetido {dup} · "
          f"parcelas sin Código {len(sin_cu)} · Código sin parcela {len(cu_sin_pa)}".replace(",", "."), "",
-         "## Nombres de distrito con forma vieja (U + número, Ciudad 3D usa UBP)", ""]
+         "## Nombres de distrito con forma vieja (U + número, Ciudad 3D usa UBP en los barrios populares de la Ley 6776)", ""]
     L += [f"- {k}: {v}" for k, v in viejos.most_common()] or ["- ninguno"]
     L += ["", f"Total: {sum(viejos.values())} parcelas.", "", "## Combinaciones raras", ""]
     L += [f"- {k}: {len(v)} (ej.: {', '.join(v[:8])})" for k, v in raras.items()] or ["- ninguna"]
